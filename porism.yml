@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: descartes-geometry-1925
+scan: {provider: internet-archive, provider_id: "geometryofrenede0000davi_t0j4", sha256: 0279f877a4243586e7294bfd034dc4649b9ff76e19550bb1c1f81adf83de5060}
