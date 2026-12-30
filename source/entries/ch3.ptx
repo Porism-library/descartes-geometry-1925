@@ -1,8 +1,1496 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. On the construction of solid and supersolid problems -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>On the construction of solid and supersolid problems</title>
-    <p>
-        Not yet transcribed (printed pages 151-241).
-    </p>
+    <title>On the Construction of Solid and Supersolid Problems</title>
+    <!-- page 151 (PDF 173): the divisional title page, which prints only "BOOK THIRD". -->
+    <!-- As in Books I and II, the English translation and the 1637 facsimile, printed on -->
+    <!-- alternating pages, are given as two sections, each continuous, with a page comment where -->
+    <!-- each printed page begins; neither section title is a heading the scan prints in that form. -->
+
+    <!-- Original: the English heading on PDF 174, "Geometry / BOOK III", above the chapter title -->
+    <section xml:id="ch3-translation">
+        <title>Geometry. Book III</title>
+
+        <!-- page 152 (PDF 174) -->
+        <p>
+            While it is true that every curve which can be described by a continuous motion should be recognized in geometry, this does not mean that we should use at random the first one that we meet in the construction of a given problem. We should always choose with
+            <!-- page 155 (PDF 177) -->
+            care the simplest curve that can be used in the solution of a problem, but it should be noted that the simplest means not merely the one most easily described, nor the one that leads to the easiest demonstration or construction of the problem, but rather the one of the simplest class that can be used to determine the required quantity.
+        </p>
+        <p>
+            For example, there is, I believe, no easier method of finding any number of mean proportionals,<!-- Original: footnote [179] --><fn xml:id="ch3-fn-179">For the history of this problem, see Heath, <pubtitle>History</pubtitle>, Vol. I, p. 244, et seq.</fn>
+            nor one whose demonstration is clearer, than the one which employs the curves described by the instrument XYZ, previously explained.<!-- Original: footnote [180] --><fn xml:id="ch3-fn-180">See <xref ref="ch2-figure-instrument" text="custom">page 46</xref>.</fn>
+            Thus, if two mean proportionals between YA and YE be required, it is only necessary to describe
+            <!-- page 156 (PDF 178) -->
+            a circle upon YE as diameter cutting the curve AD in D, and YD is then one of the required mean proportionals. The demonstration becomes obvious as soon as the instrument is applied to YD, since YA (or YB) is to YC as YC is to YD as YD is to YE.
+        </p>
+        <p>
+            Similarly, to find four mean proportionals between YA and YG, or six between YA and YN, it is only necessary to draw the circle YFG, which determines by its intersection with AF the line YF, one of the four mean proportionals; or the circle YHN, which determines by its intersection with AH the line YH, one of the six mean proportionals, and so on.
+        </p>
+        <p>
+            But the curve AD is of the second class, while it is possible to find two mean proportionals by the use of the conic sections, which are curves of the first class.<!-- Original: footnote [181] --><fn xml:id="ch3-fn-181">If we let <m>x</m> and <m>y</m> represent the two mean proportionals between <m>a</m> and <m>b</m> we have <m>a:x=x:y=y:b</m>, whence <m>x^2=ay</m>; <m>y^2=bx</m>, and <m>xy=ab</m>. Therefore <m>x</m> and <m>y</m> may be found by determining the intersections of two parabolas or of a parabola and a hyperbola.</fn><fn xml:id="ch3-corrected-1">The original prints <m>z^2=ay</m>, an apparent misprint for <m>x^2=ay</m>. It follows from <m>a:x=x:y</m>, and the note names only <m>x</m> and <m>y</m>.</fn>
+            Again, four or six mean proportionals can be found by curves of lower classes than AF and AH respectively. It would therefore be a geometric error to use these curves. On the other hand, it would be a blunder to try vainly to construct a problem by means of a class of lines simpler than its nature allows.<!-- Original: footnote [182] --><fn xml:id="ch3-fn-182">Cf. Pappus, Book IV, Prop. 31, Vol. I, p. 273. See also Guisnée, <pubtitle>Application de l'Algèbre a la Géométrie</pubtitle>, Paris, 1733, p. 28, and L'Hospital, <pubtitle>Traité Analytique des Sections Coniques</pubtitle>, Paris, 1707, p. 400.<!-- The italic e of "de" and of the end of "Géométrie" is printed without its bar on PDF 178, like a c (as in many italic e's of the book); read as e. --></fn>
+        </p>
+        <p>
+            Before giving the rules for the avoidance of both these errors, some general statements must be made concerning the nature of equations. An equation consists of several terms, some known and some unknown, some of which are together equal to the rest; or rather, all of which taken together are equal to nothing; for this is often the best form to consider.<!-- Original: footnote [183] --><fn xml:id="ch3-fn-183">The advantage of this arrangement had been recognized by several writers before Descartes.</fn>
+        </p>
+        <!-- page 159 (PDF 181) -->
+        <p>
+            Every equation can have<!-- Original: footnote [184] --><fn xml:id="ch3-fn-184">It is worthy of note that Descartes writes <q>can have</q> (<q><foreign xml:lang="fr">peut-il y avoir</foreign></q>), not <q>must have,</q> since he is considering only real positive roots.</fn>
+            as many distinct roots (values of the unknown quantity)<!-- A raised dot stands after the bracket on PDF 181; read as a speck. --> as the number of dimensions of the unknown quantity in the equation.<!-- Original: footnote [185] --><fn xml:id="ch3-fn-185">That is, as the number denoting the degree of the equation.<!-- The comma after "That is" is faint on PDF 181. --></fn>
+            Suppose, for example, <m>x=2</m> or <m>x-2=0</m>, and again, <m>x=3</m>, or <m>x-3=0</m>. Multiplying together the two equations <m>x-2=0</m> and <m>x-3=0</m>, we have <m>x^2-5x+6=0</m>, or <m>x^2=5x-6</m>. This is an equation in which <m>x</m> has the value 2 and at the same time<!-- Original: footnote [186] --><fn xml:id="ch3-fn-186"><q><foreign xml:lang="fr">Tout ensemble,</foreign></q><mdash/>not quite the modern idea.</fn>
+            <m>x</m> has the value 3. If we next make <m>x-4=0</m> and multiply this by <m>x^2-5x+6=0</m>, we have <m>x^3-9x^2+26x-24=0</m> another equation, in which <m>x</m>, having three dimensions, has also three values, namely, 2, 3, and 4.
+        </p>
+        <p>
+            It often happens, however, that some of the roots are <term>false</term><!-- Original: footnote [187] --><fn xml:id="ch3-fn-187"><q><foreign xml:lang="fr">Racines fausses,</foreign></q> a term formerly used for <q>negative roots.</q> Fibonacci, for example, does not admit negative quantities as roots of an equation. <pubtitle>Scritti de Leonardo Pisano</pubtitle>, published by Boncompagni, Rome, 1857. Cardan recognizes them, but calls them <q><foreign xml:lang="la">æstimationes falsæ</foreign></q> or <q><foreign xml:lang="la">fictæ</foreign>,</q> and attaches no special significance to them. See Cardan, <pubtitle>Ars Magna</pubtitle>, Nurnberg, 1545, p. 2. Stifel called them <q><foreign xml:lang="la">Numeri absurdi</foreign>,</q> as also in Rudolff's <pubtitle>Coss</pubtitle><!-- "Coss" is set in roman on PDF 181. -->, 1545.</fn>
+            or <term>less than nothing</term>. Thus, if we suppose <m>x</m> to represent the defect<!-- Original: footnote [188] --><fn xml:id="ch3-fn-188"><q><foreign xml:lang="fr">Le défaut.</foreign></q> If <m>x=-5</m>, <m>-5</m> is the <q>defect</q> of 5, that is, the remainder when 5 is subtracted from zero.</fn>
+            of a quantity 5, we have <m>x+5=0</m> which, multiplied by <m>x^3-9x^2+26x-24=0</m>, yields <m>x^4-4x^3-19x^2+106x-120=0</m>, an equation having four roots, namely three true roots, 2, 3, and 4, and one false root, 5.<!-- Original: footnote [189] --><fn xml:id="ch3-fn-189">That is, three positive roots, 2, 3, and 4, and one negative root, <m>-5</m>.</fn>
+        </p>
+        <p>
+            It is evident from the above that the sum<!-- Original: footnote [190] --><fn xml:id="ch3-fn-190"><q><foreign xml:lang="fr">Somme,</foreign></q> the left member when the right member is zero; that is, what we represent by <m>f(x)</m> in the equation <m>f(x)=0</m>.</fn>
+            of an equation having several roots is always divisible by a binomial consisting of the unknown quantity diminished by the value of one of the true roots, or plus the value of one of the false roots. In this way,<!-- Original: footnote [191] --><fn xml:id="ch3-fn-191">That is, by performing the division.<!-- The comma after "That is" is faint on PDF 181. --></fn>
+            the degree of an equation can be lowered.
+        </p>
+        <p>
+            On the other hand, if the sum of the terms of an equation<!-- Original: footnote [192] --><fn xml:id="ch3-fn-192"><q><foreign xml:lang="fr">Si la somme d'un équation.</foreign></q></fn>
+            is not divisible by a binomial consisting of the unknown quantity plus or
+            <!-- page 160 (PDF 182) -->
+            minus some other quantity, then this latter quantity is not a root of the equation. Thus the<!-- Original: footnote [193] --><fn xml:id="ch3-fn-193">First member of the equation. Descartes always speaks of dividing the equation.</fn>
+            above equation <m>x^4-4x^3-19x^2+106x-120=0</m> is divisible by <m>x-2</m>, <m>x-3</m>, <m>x-4</m> and <m>x+5</m>,<!-- Original: footnote [194] --><fn xml:id="ch3-fn-194">Incorrectly given as <m>x-5</m> in some editions.</fn>
+            but is not divisible by <m>x</m> plus or minus any other quantity. Therefore the equation can have only the four roots, 2, 3, 4, and 5.<!-- Original: footnote [195] --><fn xml:id="ch3-fn-195">Where 5 would now be written <m>-5</m>. Descartes neither states nor explicitly assumes the fundamental theorem of algebra, namely, that every equation has at least one root.</fn>
+            We can determine also the number of true and false roots that any equation can have, as follows:<!-- Original: footnote [196] --><fn xml:id="ch3-fn-196">This is the well known <q><term>Descartes's Rule of Signs</term>.</q> It was known however, before his time, for Harriot had given it in his <pubtitle>Artis analyticae praxis</pubtitle>, London, 1631. Cantor says Descartes may have learned it from Cardan's writings, but was the first to state it as a general rule. See Cantor, Vol. II(1) pp. 496 and 725.</fn>
+            An equation can have as many true roots as it contains changes of sign, from <m>+</m> to <m>-</m> or from <m>-</m> to <m>+</m>; and as many false roots as the number of times two <m>+</m> signs or two <m>-</m> signs are found in succession.
+        </p>
+        <p>
+            Thus, in the last equation, since <m>+x^4</m> is followed by <m>-4x^3</m>, giving a change of sign from <m>+</m> to <m>-</m>, and <m>-19x^2</m> is followed by <m>+106x</m> and <m>+106x</m> by <m>-120</m>, giving two more changes, we know there are three true roots; and since <m>-4x^3</m> is followed by <m>-19x^2</m> there is one false root.
+        </p>
+        <p>
+            It is also easy to transform an equation so that all the roots that were false shall become true roots, and all those that were true shall become false. This is done by changing the signs of the second, fourth,
+            <!-- page 163 (PDF 185) -->
+            sixth, and all even terms, leaving unchanged the signs of the first, third, fifth, and other odd terms. Thus, if instead of
+            <md>
+                <mrow>+x^4-4x^3-19x^2+106x-120=0</mrow>
+            </md>
+            we write
+            <md>
+                <mrow>+x^4+4x^3-19x^2-106x-120=0</mrow>
+            </md>
+            we get an equation having one true root, 5, and three false roots, 2, 3, and 4.<!-- Original: footnote [197] --><fn xml:id="ch3-fn-197">In absolute value.</fn>
+        </p>
+        <p>
+            If the roots of an equation are unknown and it be desired to increase or diminish each of these roots by some known number, we must substitute for the unknown quantity throughout the equation, another quantity greater or less by the given number. Thus, if it be desired to increase by 3 the value of each root of the equation
+            <md>
+                <mrow>x^4+4x^3-19x^2-106x-120=0</mrow>
+            </md>
+            put <m>y</m> in the place of <m>x</m>, and let <m>y</m> exceed <m>x</m> by 3, so that <m>y-3=x</m>. Then for <m>x^2</m> put the square of <m>y-3</m>, or <m>y^2-6y+9</m>; for <m>x^3</m> put its cube, <m>y^3-9y^2+27y-27</m>; and for <m>x^4</m> put its fourth power,<!-- Original: footnote [198] --><fn xml:id="ch3-fn-198"><q><foreign xml:lang="fr">Son quarré de quarré,</foreign></q> that is, its fourth power.</fn>
+            or
+            <md>
+                <mrow>y^4-12y^3+54y^2-108y+81.</mrow>
+            </md>
+            Substituting these values in the above equation, and combining, we have
+            <!-- The page sets the sum with a rule under the five rows, the terms aligned by powers. -->
+            <md>
+                <mrow>\begin{array}{rrrrrl} y^4 \amp -\ 12y^3 \amp +\ 54y^2 \amp -\ 108y \amp +\ 81 \amp \\ \amp +\ 4y^3 \amp -\ 36y^2 \amp +\ 108y \amp -\ 108 \amp \\ \amp \amp -\ 19y^2 \amp +\ 114y \amp -\ 171 \amp \\ \amp \amp \amp -\ 106y \amp +\ 318 \amp \\ \amp \amp \amp \amp -\ 120 \amp \\ \hline y^4 \amp -\ 8y^3 \amp -\ y^2 \amp +\ 8y \amp \amp =0, \end{array}</mrow>
+            </md>
+            <!-- The mark of footnote [199] stands after "= 0," at the end of the display on PDF 185; a display cannot hold a footnote, so it is placed here. --><fn xml:id="ch3-fn-199">Descartes wrote this <m>y^4-8y^3-y^2+8y\ *\propto 0</m>, indicating by a star the absence of a term in a complete polynomial.</fn>
+            or
+            <md>
+                <mrow>y^3-8y^2-y+8=0,</mrow>
+            </md>
+            <!-- page 164 (PDF 186) -->
+            whose true root is now 8 instead of 5, since it has been increased by 3. If, on the other hand, it is desired to diminish by 3 the roots of the same equation, we must put <m>y+3=x</m> and <m>y^2+6y+9=x^2</m>, and so on. so<!-- As printed: a full stop after "and so on" and a lower-case "so" on PDF 186. --> that instead of <m>x^4+4x^3-19x^2-106x-120=0</m>, we have
+            <md>
+                <mrow>\begin{array}{rrrrrl} y^4 \amp +\ 12y^3 \amp +\ 54y^2 \amp +\ 108y \amp +\ 81 \amp \\ \amp +\ 4y^3 \amp +\ 36y^2 \amp +\ 108y \amp +\ 108 \amp \\ \amp \amp -\ 19y^2 \amp -\ 114y \amp -\ 171 \amp \\ \amp \amp \amp -\ 106y \amp -\ 318 \amp \\ \amp \amp \amp \amp -\ 120 \amp \\ \hline y^4 \amp +\ 16y^3 \amp +\ 71y^2 \amp -\ 4y \amp -\ 420 \amp =0. \end{array}</mrow>
+            </md>
+        </p>
+        <p>
+            It should be observed that increasing the true roots of an equation diminishes<!-- Original: footnote [200] --><fn xml:id="ch3-fn-200">In absolute value.</fn>
+            the false roots by the same amount; and on the contrary diminishing the true roots increases the false roots; while diminishing either a true or a false root by a quantity equal to it makes the root zero; and diminishing it by a quantity greater than the root renders a true root false or a false root true.<!-- Original: footnote [201] --><fn xml:id="ch3-fn-201">For example, the false root 5 diminished by 7 means <m>-(5-7)=+2</m>.</fn>
+            Thus by increasing the true root 5 by 3, we diminish each of the false roots, so that the root previously 4 is now only 1, the root previously 3 is zero, and the root previously 2 is now a true root, equal to 1, since <m>-2+3=+1</m>. This explains why the equation <m>y^3-8y^2-y+8=0</m> has only three roots,
+            <!-- page 167 (PDF 189) -->
+            two of them, 1 and 8, being true roots, and the third, also 1, being false; while the other equation <m>y^4+16y^3+71y^2-4y-420=0</m><fn xml:id="ch3-corrected-2">The original prints <m>-16y^3</m>, an apparent misprint for <m>+16y^3</m>. This is the equation obtained just before and used a few lines below, where the term is printed with a plus sign; its roots <m>2,-5,-6,-7</m> give <m>+16y^3</m>.</fn> has only one true root, 2, since <m>+5-3=+2</m>, and three false roots, 5, 6, and 7.
+        </p>
+        <p>
+            Now this method of transforming the roots of an equation without determining their values yields two results which will prove useful: First, we can always remove the second term of an equation by diminishing its true roots by the known quantity of the second term divided by the number of dimensions of the first term, if these two terms have opposite signs; or, if they have like signs, by increasing the roots by the same quantity.<!-- Original: footnote [202] --><fn xml:id="ch3-fn-202">That is, by diminishing the roots by a quantity equal to the coefficient of the second term divided by the exponent of the highest power of <m>x</m>, with the opposite sign.</fn>
+            Thus, to remove the second term of the equation <m>y^4+16y^3+71y^2-4y-420=0</m> I divide 16 by 4 (the exponent of <m>y</m> in <m>y^4</m>), the quotient being 4. I then make <m>z-4=y</m> and write
+            <md>
+                <mrow>\begin{array}{rrrrrl} z^4 \amp -\ 16z^3 \amp +\ 96z^2 \amp -\ 256z \amp +\ 256 \amp \\ \amp +\ 16z^3 \amp -\ 192z^2 \amp +\ 768z \amp -\ 1024 \amp \\ \amp \amp +\ 71z^2 \amp -\ 568z \amp +\ 1136 \amp \\ \amp \amp \amp -\ 4z \amp +\ 16 \amp \\ \amp \amp \amp \amp -\ 420 \amp \\ \hline z^4 \amp \amp -\ 25z^2 \amp -\ 60z \amp -\ 36 \amp =0. \end{array}</mrow>
+            </md>
+            The true root of this equation which was 2 is now 6, since it has been increased by 4, and the false roots, 5, 6, and 7, are only 1, 2, and 3,
+            <!-- page 168 (PDF 190) -->
+            since each has been diminished by 4. Similarly, to remove the second term<fn xml:id="ch3-corrected-3">The original prints <q>terms</q>, an apparent typo for <q>term</q>.</fn> of <m>x^4-2ax^3+(2a^2-c^2)x^2-2a^3x+a^4=0</m>; since <m>2a\div 4=\frac{1}{2}a</m> we must put <m>z+\frac{1}{2}a=x</m> and write
+            <!-- The page sets the five rows of the sum, a rule, and the total below it. -->
+            <md>
+                <mrow>\begin{array}{rrrrr} z^4 \amp +\ 2az^3 \amp +\ \frac{3}{2}a^2z^2 \amp +\ \frac{1}{2}a^3z \amp +\ \frac{1}{16}a^4 \\ \amp -\ 2az^3 \amp -\ 3a^2z^2 \amp -\ \frac{3}{2}a^3z \amp -\ \frac{1}{4}a^4 \\ \amp \amp +\ 2a^2z^2 \amp +\ 2a^3z \amp +\ \frac{1}{2}a^4 \\ \amp \amp -\ c^2z^2 \amp -\ ac^2z \amp -\ \frac{1}{4}a^2c^2 \\ \amp \amp \amp -\ 2a^3z \amp -\ a^4 \\ \amp \amp \amp \amp +\ a^4 \\ \hline \end{array}</mrow>
+                <mrow>z^4+\left(\frac{1}{2}a^2-c^2\right)z^2-(a^3+ac^2)z+\frac{5}{16}a^4-\frac{1}{4}a^2c^2=0.</mrow>
+            </md>
+            Having found the value of <m>z</m>, that of <m>x</m> is found by adding <m>\frac{1}{2}a</m>. Second, by increasing the roots by a quantity greater than any of the false roots<!-- Original: footnote [203] --><fn xml:id="ch3-fn-203">In absolute value.</fn>
+            we make all the roots true. When this is done, there will be no two consecutive <m>+</m> or <m>-</m> terms; and further, the known quantity of the third term will be greater than the square of half that of the second term. This can be done even when the false roots are unknown, since approximate values can always be obtained for them and the roots can then be increased by a quantity as large as or larger than is required. Thus, given,
+            <!-- page 171 (PDF 193) -->
+            <md>
+                <mrow>x^6+nx^5-6n^2x^4+36n^3x^3-216n^4x^2+1296n^5x-7776n^6=0,</mrow>
+            </md>
+            make <m>y-6n=x</m> and we have,
+            <!-- The page sets each column of coefficients with a right brace before its power, a rule, and the total below. -->
+            <md>
+                <mrow>\begin{array}{l} y^6\left.\begin{matrix}-36n\\+n\end{matrix}\right\}y^5\left.\begin{matrix}+540n^2\\-30n^2\\-6n^2\end{matrix}\right\}y^4\left.\begin{matrix}-4320n^3\\+360n^3\\+144n^3\\+36n^3\end{matrix}\right\}y^3\left.\begin{matrix}+19440n^4\\-2160n^4\\-1296n^4\\-648n^4\\-216n^4\end{matrix}\right\}y^2\left.\begin{matrix}-46656n^5\\+6480n^5\\+5184n^5\\+3888n^5\\+2592n^5\\+1296n^5\end{matrix}\right\}y\begin{matrix}+46656n^6\\-7776n^6\\-7776n^6\\-7776n^6\\-7776n^6\\-7776n^6\\-7776n^6\end{matrix} \\ \hline y^6-35ny^5+504n^2y^4-3780n^3y^3+15120n^4y^2-27216n^5y=0. \end{array}</mrow>
+            </md>
+            Now it is evident that <m>504n^2</m>, the known quantity<!-- Original: footnote [204] --><fn xml:id="ch3-fn-204">I. e., the coefficient.</fn>
+            of the third term, is larger than <m>\left(\frac{35}{2}n\right)^2</m>; that is, than the square of half that of the second term; and there is no case for which the true roots need be increased by a quantity larger in proportion to those given than for this one.
+        </p>
+        <p>
+            If it is undesirable to have the last term zero, as in this case, the roots must be increased just a little more, yet not too little, for the purpose. Similarly if it is desired to raise the degree of an equation, and also to have all its terms present, as if instead of <m>x^5-b=0</m>, we wish an equation of the sixth degree with no term zero, first, for <m>x^5-b=0</m> write <m>x^6-bx=0</m>, and letting <m>y-a=x</m> we have
+            <md>
+                <mrow>y^6-6ay^5+15a^2y^4-20a^3y^3+15a^4y^2-(6a^5+b)y+a^6+ab=0.</mrow>
+            </md>
+            It is evident that, however small the quantity <m>a</m>, every term of this equation must be present.
+        </p>
+        <!-- page 172 (PDF 194) -->
+        <p>
+            We can also multiply or divide all the roots of an equation by a given quantity, without first determining their values. To do this, suppose the unknown quantity when multiplied or divided by the given number to be equal to a second unknown quantity. Then multiply or divide the known quantity of the second term by the given quantity, that in the third term by the square of the given quantity, that in the fourth term by its cube, and so on, to the end.
+        </p>
+        <p>
+            This device is useful in changing fractional terms of an equation to whole numbers, and often<!-- Original: footnote [205] --><fn xml:id="ch3-fn-205">But not always. Compare the case mentioned on <xref ref="ch3-p-irrational" text="custom">page 175</xref>.</fn>
+            in rationalizing the terms. Thus, given <m>x^3-\sqrt{3}x^2+\frac{26}{27}x-\frac{8}{27\sqrt{3}}=0</m>, let there be required another equation in which all the terms are expressed in rational numbers. Let <m>y=x\sqrt{3}</m><fn xml:id="ch3-corrected-4">The original prints <m>y=\sqrt{3}</m>, an apparent misprint for <m>y=x\sqrt{3}</m>. The roots are multiplied by <m>\sqrt{3}</m>, as the coefficients that follow show, and the French has <m>y\propto x\sqrt{3}</m>.</fn><!-- The vinculum runs on past the 3 to the end of the line on PDF 194, with nothing under it. --> and multiply the second term by <m>\sqrt{3}</m>, the third by 3, and the last by <m>3\sqrt{3}</m>. The resulting equation is <m>y^3-3y^2+\frac{26}{9}y-\frac{8}{9}=0</m>. Next let it be required to replace this equation by another in which the known quantities are expressed only by whole numbers. Let <m>z=3y</m>. Multiplying 3 by 3, <m>\frac{26}{9}</m> by 9, and <m>\frac{8}{9}</m> by 27, we have
+            <md>
+                <mrow>z^3-9z^2+26z-24=0.</mrow>
+            </md>
+            The roots of this equation are 2, 3, and 4; and hence the roots of the
+            <!-- page 175 (PDF 197) -->
+            preceding equation are <m>\frac{2}{3}</m>, 1 and <m>\frac{4}{3}</m>, and those of the first equation are
+            <md>
+                <mrow>\frac{2}{9}\sqrt{3},\ \frac{1}{3}\sqrt{3}, \text{ and } \frac{4}{9}\sqrt{3}.</mrow>
+            </md>
+        </p>
+        <p xml:id="ch3-p-irrational">
+            This method can also be used to make the known quantity of any term equal to a given quantity. Thus, given the equation
+            <md>
+                <mrow>x^3-b^2x+c^3=0,</mrow>
+            </md>
+            let it be required to write an equation in which the coefficient of the third term,<!-- Original: footnote [206] --><fn xml:id="ch3-fn-206">Descartes wrote this equation <m>x\ *-bbx+c^3\propto 0</m>, the star showing, as explained on <xref ref="ch3-fn-199" text="custom">page 163</xref>, that a term is missing. Hence, he speaks of <m>-b^2x</m> as the third term.</fn><!-- CORRECTED 5 -->
+            namely <m>b^2</m>, shall be replaced by <m>3a^2</m>. Let
+            <md>
+                <mrow>y=x\sqrt{\frac{3a^2}{b^2}}</mrow>
+            </md>
+            and we have
+            <md>
+                <mrow>y^3-3a^2y+\frac{3a^3c^3}{b^3}\sqrt{3}=0.</mrow>
+            </md>
+        </p>
+        <p>
+            Neither the true nor the false roots are always real; sometimes they are <term>imaginary</term>;<!-- Original: footnote [207] --><fn xml:id="ch3-fn-207"><q><foreign xml:lang="fr">Mais quelquefois seulement imaginaires.</foreign></q> This is a rather interesting classification, signifying that we may have positive and negative roots that are imaginary. The use of the word <q>imaginary</q> in this sense begins here.</fn>
+            that is, while we can always conceive of as many roots for each equation as I have already assigned,<!-- Original: footnote [208] --><fn xml:id="ch3-fn-208">This seems to indicate that Descartes realized the fact that an equation of the <m>n</m>th degree has exactly <m>n</m> roots. Cf. Cantor, Vol. II(1), p. 724.</fn>
+            yet there is not always a definite quantity corresponding to each root so conceived of. Thus, while we may conceive of the equation <m>x^3-6x^2+13x-10=0</m><!-- The exponent of the first x is faint on PDF 197; read as 3. --> as having three roots, yet there is only one real root, 2, while the other two, however we may increase, diminish, or multiply them in accordance with the rules just laid down, remain always imaginary.
+        </p>
+        <p>
+            When the construction of a problem involves the solution of an equation in which the unknown quantity has three dimensions,<!-- Original: footnote [209] --><fn xml:id="ch3-fn-209">That is, a cubic equation.</fn>
+            the following steps must be taken:
+        </p>
+        <p>
+            First, if the equation contains some fractional coefficients,<!-- Original: footnote [210] --><fn xml:id="ch3-fn-210"><q><foreign xml:lang="fr">Nombres rompues,</foreign></q> the <q><foreign xml:lang="la">numeri fracti</foreign></q> of the medieval Latin writers and <q><foreign xml:lang="it">numeri rotti</foreign></q> of the Italians. The expression <q>broken numbers</q> was often used by early English writers.</fn>
+            change them to whole numbers by the method explained above;<!-- Original: footnote [211] --><fn xml:id="ch3-fn-211">That is, transform the equation into one having integral coefficients.</fn>
+            if it con-
+            <!-- page 176 (PDF 198) -->
+            tains surds, change them as far as possible into rational numbers, either by multiplication or by one of several other methods easy enough to find. Second, by examining in order all the factors of the last term, determine whether the left member of the equation is divisible<!-- Original: footnote [212] --><fn xml:id="ch3-fn-212"><q><foreign xml:lang="fr">Qui divise toute la somme.</foreign></q></fn>
+            by a binomial consisting of the unknown quantity plus or minus any one of these factors. If it is, the problem is plane, that is, it can be constructed by means of the ruler and compasses; for either the known quantity of the binomial is the required root<!-- Original: footnote [213] --><fn xml:id="ch3-fn-213">That is, the root that satisfies the conditions of the problem.</fn>
+            or else, having divided the left member of the equation by the binomial, the quotient is of the second degree, and from this quotient the root can be found as explained in the first book.<!-- Original: footnote [214] --><fn xml:id="ch3-fn-214">See <xref ref="ch1-p-ordinary" text="custom">page 13</xref>.<!-- ch1, page 13 (PDF 35): the solution of the quadratic by ruler and compasses begins with this paragraph. --></fn>
+        </p>
+        <p>
+            Given, for example, <m>y^6-8y^4-124y^2-64=0</m>.<!-- Original: footnote [215] --><fn xml:id="ch3-fn-215">Descartes considers this equation as a function of <m>y^2</m>.</fn>
+            The last term, 64, is divisible by 1, 2, 4, 8, 16, 32, and 64; therefore we must find whether the left member is divisible by <m>y^2-1</m>, <m>y^2+1</m>, <m>y^2-2</m>, <m>y^2+2</m>, <m>y^2-4</m>, and so on. We shall find that it is divisible by <m>y^2-16</m> as follows:
+            <!-- The page underlines the second and fourth rows term by term, sets the divisor -16 to the right of the second and third rows, and draws a heavy rule above the quotient. -->
+            <md>
+                <mrow>\begin{array}{rrrrl} +\ y^6 \amp -\ 8y^4 \amp -\ 124y^2 \amp -\ 64=0 \amp \\ \underline{-\ y^6} \amp \underline{-\ 8y^4} \amp \underline{-\ 4y^2} \amp \amp -\ 16 \\ 0 \amp -\ 16y^4 \amp -\ 128y^2 \amp \amp \\ \amp \underline{-\ 16} \amp \underline{-\ 16} \amp \amp \\ \hline +\amp y^4 +\ \amp 8y^2 +\ \amp 4=0 \amp \end{array}</mrow>
+            </md>
+            Beginning with the last term, I divide <m>-64</m> by <m>-16</m> which gives <m>+4</m>; write this in the quotient; multiply <m>+4</m> by <m>+y^2</m> which gives <m>+4y^2</m> and
+            <!-- page 179 (PDF 201) -->
+            write in the dividend (for the opposite sign from that obtained by the multiplication must always be used). Adding <m>-124y^2</m> and <m>-4y^2</m> I have <m>-128y^2</m>. Dividing this by <m>-16</m> I have <m>+8y^2</m> in the quotient, and multiplying by <m>y^2</m> I have <m>-8y^4</m> to be added to the corresponding term, <m>-8y^4</m>, in the dividend. This gives <m>-16y^4</m> which divided by <m>-16</m> yields <m>+y^4</m> in the quotient and <m>-y^6</m> to be added to <m>+y^6</m> which gives zero, and shows that the division is finished.
+        </p>
+        <p>
+            If, however, there is a remainder, or if any modified term is not exactly divisible by 16, then it is clear that the binomial is not a divisor.<!-- Original: footnote [216] --><fn xml:id="ch3-fn-216">This is evidently a modified form of our modern <q>synthetic division,</q> the basis of our <q>Remainder Theorem,</q> and of Horner's Method of solving numerical equations, a method known to the Chinese in the thirteenth century. See Cantor, Vol. II(1), pp. 279 and 287. See also Smith and Mikami, <pubtitle>History of Japanese Mathematics</pubtitle>, Chicago, 1914; Smith, I, 273.</fn>
+        </p>
+        <p>
+            Similarly, given
+            <md>
+                <mrow>y^6\left.\begin{matrix}+a^2\\-2c^2\end{matrix}\right\}y^4\left.\begin{matrix}-a^4\\+c^4\end{matrix}\right\}y^2\left.\begin{matrix}-a^6\\-2a^4c^2\\-a^2c^4\end{matrix}\right\}=0,</mrow>
+            </md>
+            the last term is divisible by <m>a</m>, <m>a^2</m>, <m>a^2+c^2</m>, <m>a^3+ac^2</m>, and so on, but only two of these need be considered, namely <m>a^2</m> and <m>a^2+c^2</m>. The others give a term in the quotient of lower or higher degree than the known quantity of the next to the last term, and thus render the division impossible.<!-- Original: footnote [217] --><fn xml:id="ch3-fn-217">This is not a general rule.</fn>
+            Note that I am here considering <m>y^6</m> as of the third degree, since there are no terms in <m>y^5</m>, <m>y^3</m>, or <m>y</m>. Trying the binomial
+            <md>
+                <mrow>y^2-a^2-c^2=0</mrow>
+            </md>
+            we find that the division can be performed as follows:
+            <!-- The page sets the division with braces gathering the coefficients of each power: the first two rows (the dividend and the subtracted -y^6 ...) under one brace ending "= 0" that also takes in -a^2c^4; the third and fourth rows (the remainders) with the divisor -a^2-c^2 to their right; the fifth row (-a^2-c^2, -a^2-c^2) underlined; a rule; and the quotient. -->
+            <md>
+                <mrow>\begin{array}{l} \begin{matrix}+y^6\\-y^6\end{matrix}\left.\begin{matrix}+a^2\\-2c^2\end{matrix}\right\}y^4\left.\begin{matrix}-a^4\\+c^4\end{matrix}\right\}y^2\left.\begin{matrix}-a^6\\-2a^4c^2\\-a^2c^4\end{matrix}\right\}=0 \\ 0\left.\begin{matrix}-2a^2\\+c^2\end{matrix}\right\}y^4\left.\begin{matrix}-a^4\\-a^2c^2\end{matrix}\right\}y^2\qquad -a^2-c^2 \\ -a^2-c^2\qquad -a^2-c^2 \\ \hline +y^4\left.\begin{matrix}+2a^2\\-c^2\end{matrix}\right\}y^2\left.\begin{matrix}+a^4\\+a^2c^2\end{matrix}\right\}=0, \end{array}</mrow>
+            </md>
+            <!-- page 180 (PDF 202) -->
+            This shows that <m>a^2+c^2</m> is the required root, which can easily be proved by multiplication.
+        </p>
+        <p>
+            But when no binomial divisor of the proposed equation can be found, it is certain that the problem depending upon it is solid,<!-- Original: footnote [218] --><fn xml:id="ch3-fn-218">That is, that it involves a conic or some higher curve.</fn>
+            and it is then as great a mistake to try to construct it by using only circles and straight lines as it is to use the conic sections to construct a problem requiring only circles; for any evidence of ignorance may be termed a mistake.
+        </p>
+        <p>
+            Again, given an equation in which the unknown quantity has four dimensions.<!-- Original: footnote [219] --><fn xml:id="ch3-fn-219">A biquadratic equation.</fn>
+            After removing any surds or fractions, see if a binomial having one term a factor of the last term of the expression will divide the left member. If such a binomial can be found, either the known quantity of the binomial is the required root, or,<!-- Original: footnote [220] --><fn xml:id="ch3-fn-220"><q>Either, or,</q> as in the original. It is like saying that the root of <m>x^2-a^2=0</m> is either <m>x=a</m> or <m>x=-a</m>.</fn>
+            after the division is performed, the resulting equation, which is of only three dimensions, must be treated in the same way. If no such binomial can be found, we must increase or diminish the roots so as to remove the second term, in the way already explained, and then reduce it to another of the third degree, in the following manner: Instead of
+            <md>
+                <mrow>x^4\pm px^2\pm qx\pm r=0</mrow>
+            </md>
+            write
+            <md>
+                <mrow>y^6\pm 2py^4+(p^2\pm 4r)y^2-q^2=0.</mrow>
+            </md>
+            <!-- The mark of footnote [221] stands after the display "= 0." on PDF 202. --><fn xml:id="ch3-fn-221">Descartes wrote substantially <q>Instead of <!-- The two formulas of this footnote are displays on PDF 202, the word "write" set at the left between them; a footnote cannot hold a display, so they are inline. --><m>+x^4*.\,pxx.\,qx.\,r\propto 0</m> write <m>+y^6.\,2py^4+(pp.\,4r)yy-qq\propto 0</m>.</q> The symbolism is characteristic of Descartes.</fn>
+            <!-- page 183 (PDF 205) -->
+            For the ambiguous<!-- Original: footnote [222] --><fn xml:id="ch3-fn-222">Descartes wrote <q><foreign xml:lang="fr">pour les signes <m>+</m> ou <m>-</m> que j'ai omis.</foreign></q></fn>
+            sign put <m>+2p</m> in the second expression if <m>+p</m> occurs in the first; but if <m>-p</m> occurs in the first, write <m>-2p</m> in the second; and on the contrary, put <m>-4r</m> if <m>+r</m>, and <m>+4r</m> if <m>-r</m> occurs; but whether the first expression contains <m>+q</m> or <m>-q</m> we always write <m>-q^2</m> and <m>+p^2</m> in the second, provided that <m>x^4</m> and <m>y^6</m> have the sign <m>+</m>; otherwise, we write <m>+q^2</m> and <m>-p^2</m>. For example, given
+            <md>
+                <mrow>x^4-4x^2-8x+35=0</mrow>
+            </md>
+            replace it by
+            <md>
+                <mrow>y^6-8y^4-124y^2-64=0.</mrow>
+            </md>
+            For since <m>p=-4</m>, we replace <m>2py^4</m> by <m>-8y^4</m>; and since <m>r=35</m>, we replace <m>(p^2-4r)y^2</m> by <m>(16-140)y^2</m> or <m>-124y^2</m>; and since <m>q=8</m>, we replace <m>-q^2</m> by <m>-64</m>.
+        </p>
+        <p>
+            Similarly, instead of
+            <md>
+                <mrow>x^4-17x^2-20x-6=0</mrow>
+            </md>
+            we must write
+            <md>
+                <mrow>y^6-34y^4+313y^2-400=0,</mrow>
+            </md>
+            for 34 is twice 17, and 313 is the square of 17 increased by four times 6, and 400 is the square of 20.
+        </p>
+        <p>
+            In the same way, instead of<fn xml:id="ch3-corrected-5">The original prints <m>-\frac{5}{16}a^4</m>, an apparent misprint for <m>+\frac{5}{16}a^4</m>. This is the equation found on page 168, restated with the plus sign on page 187; only with it does <m>p^2-4r</m> give the coefficient <m>c^4-a^4</m> of <m>y^2</m> that follows.</fn>
+            <md>
+                <mrow>+z^4+\left(\frac{1}{2}a^2-c^2\right)z^2-(a^3+ac^2)z+\frac{5}{16}a^4-\frac{1}{4}a^2c^2=0,</mrow>
+            </md>
+            we must write
+            <md>
+                <mrow>y^6+(a^2-2c^2)y^4+(c^4-a^4)y^2-a^6-2a^4c^2-a^2c^4=0;</mrow>
+            </md>
+            for
+            <md>
+                <mrow>p=\frac{1}{2}a^2-c^2,\ p^2=\frac{1}{4}a^4-a^2c^2+c^4,\ 4r=-\frac{5}{4}a^4+a^2c^2.</mrow>
+            </md>
+            And, finally,
+            <md>
+                <mrow>-q^2=-a^6-2a^4c^2-a^2c^4.</mrow>
+            </md>
+        </p>
+        <p>
+            When the equation has been reduced to three dimensions, the value of <m>y^2</m> is found by the method already explained. If this cannot be
+            <!-- page 184 (PDF 206) -->
+            done it is useless to pursue the question further, for it follows inevitably that the problem is solid. If, however, the value of <m>y^2</m> can be found, we can by means of it separate the preceding equation into two others, each of the second degree, whose roots will be the same as those of the original equation. Instead of <m>+x^4\pm px^2\pm qx\pm r=0</m>, write the two equations
+            <md>
+                <mrow>+x^2-yx+\frac{1}{2}y^2\pm\frac{1}{2}p\pm\frac{q}{2y}=0</mrow>
+            </md>
+            and
+            <md>
+                <mrow>+x^2+yx+\frac{1}{2}y^2\pm\frac{1}{2}p\pm\frac{q}{2y}=0.</mrow>
+            </md>
+            For the ambiguous signs write <m>+\frac{1}{2}p</m> in each new equation, when <m>p</m> has a positive sign, and <m>-\frac{1}{2}p</m> when <m>p</m> has a negative sign, but write <m>+\frac{q}{2y}</m> when we have <m>-yx</m>, and <m>-\frac{q}{2y}</m> when we have <m>+yx</m>, provided <m>q</m> has a positive sign, and the opposite when <m>q</m> has a negative sign. It is then easy to determine all the roots of the proposed equation, and consequently to construct the problem of which it contains the solution, by the exclusive use of circles and straight lines. For example, writing <m>y^6-34y^4+313y^2-400=0</m> instead of <m>x^4-17x^2-20x-6=0</m> we find that <m>y^2=16</m>; then, instead of the original equation
+            <md>
+                <mrow>+x^4-17x^2-20x-6=0</mrow>
+            </md>
+            write the two equations <m>+x^2-4x-3=0</m> and <m>+x^2+4x+2=0</m>. For, <m>y=4</m>, <m>\frac{1}{2}y^2=8</m>, <m>p=17</m>, <m>q=20</m>, and therefore
+            <md>
+                <mrow>+\frac{1}{2}y^2-\frac{1}{2}p-\frac{q}{2y}=-3</mrow>
+            </md>
+            and
+            <md>
+                <mrow>+\frac{1}{2}y^2-\frac{1}{2}p+\frac{q}{2y}=+2.</mrow>
+            </md>
+            <!-- page 187 (PDF 209) -->
+            Obtaining the roots of these two equations, we get the same results as if we had obtained the roots of the equation containing <m>x^4</m>, namely, one true root, <m>\sqrt{7}+2</m>, and three false ones, <m>\sqrt{7}-2</m>, <m>2+\sqrt{2}</m>, and <m>2-\sqrt{2}</m>. Again, given <m>x^4-4x^2-8x+35=0</m>, we have <m>y^6-8y^4-124y^2-64=0</m>, and since the root of the latter equation is 16, we must write <m>x^2-4x+5=0</m> and <m>x^2+4x+7=0</m>. For in this case,
+            <md>
+                <mrow>+\frac{1}{2}y^2-\frac{1}{2}p-\frac{q}{2y}=5</mrow>
+            </md>
+            and
+            <md>
+                <mrow>+\frac{1}{2}y^2-\frac{1}{2}p+\frac{q}{2y}=7.</mrow>
+            </md>
+            Now these two equations have no roots either true or false,<!-- Original: footnote [223] --><fn xml:id="ch3-fn-223">That is, all its roots are imaginary.</fn>
+            whence we know that the four roots of the original equation are imaginary; and that the problem whose solution depends upon this equation is plane, but that its construction is impossible, because the given quantities cannot be united.<!-- Original: footnote [224] --><fn xml:id="ch3-fn-224">That is, the given quantities cannot be taken together in the same problem.</fn>
+        </p>
+        <p>
+            Similarly, given
+            <md>
+                <mrow>z^4+\left(\frac{1}{2}a^2-c^2\right)z^2-(a^3+ac^2)z+\frac{5}{16}a^4-\frac{1}{4}a^2c^2=0,</mrow>
+            </md>
+            since we have found <m>y^2=a^2+c^2</m>, we must write
+            <md>
+                <mrow>z^2-\sqrt{a^2+c^2}\,z+\frac{3}{4}a^2-\frac{1}{2}a\sqrt{a^2+c^2}=0,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>z^2+\sqrt{a^2+c^2}\,z+\frac{3}{4}a^2+\frac{1}{2}a\sqrt{a^2+c^2}=0.</mrow>
+            </md>
+            <!-- page 188 (PDF 210) -->
+            For <m>y=\sqrt{a^2+c^2}</m> and <m>+\frac{1}{2}y^2+\frac{1}{2}p=\frac{3}{4}a^2</m>, and <m>\frac{q}{2y}=\frac{1}{2}a\sqrt{a^2+c^2}</m>, then we have
+            <md>
+                <mrow>z=\frac{1}{2}\sqrt{a^2+c^2}+\sqrt{-\frac{1}{2}a^2+\frac{1}{4}c^2+\frac{1}{2}a\sqrt{a^2+c^2}}</mrow>
+            </md>
+            or
+            <md>
+                <mrow>z=\frac{1}{2}\sqrt{a^2+c^2}-\sqrt{-\frac{1}{2}a^2+\frac{1}{4}c^2+\frac{1}{2}a\sqrt{a^2+c^2}}.</mrow>
+            </md>
+            Now we already have <m>z+\frac{1}{2}a=x</m>, and therefore <m>x</m>, the quantity in the search for which we have performed all these operations, is
+            <md>
+                <mrow>+\frac{1}{2}a+\sqrt{\frac{1}{4}a^2+\frac{1}{4}c^2}-\sqrt{\frac{1}{4}c^2-\frac{1}{2}a^2+\frac{1}{2}a\sqrt{a^2+c^2}}.</mrow>
+            </md>
+        </p>
+        <p>
+            To emphasize the value of this rule, I shall apply it to a problem. Given the square AD and the line BN, to prolong the side AC to E, so that EF, laid off from E on EB, shall be equal to NB.
+        </p>
+        <p>
+            Pappus showed that if BD is produced to G, so that <m>\mathrm{DG}=\mathrm{DN}</m>, and a circle is described on BG as diameter, the required point E will be the intersection of the straight line AC (produced) with the circumference of this circle.<!-- Original: footnote [225] --><fn xml:id="ch3-fn-225">Pappus Lib. VII, Prop. 72, Vol. II, p. 783. The following is in substance the proof given by Pappus. He first gives an elaborate proof of the following lemma: Given a square ABCD, and E a point in AC produced, EG perpendicular to BE at E, meeting BD produced in G, and F the point of intersection of BE and CD. Then <m>\mathrm{CD}^2+\mathrm{FE}^2=\overline{\mathrm{DG}}^2</m>.<!-- The full stop stands before the exponent of DG on PDF 210 ("DG.²"); CD and FE have no bar there. --> Then he proceeds as follows: By the construction given in the problem, <m>\overline{\mathrm{DN}}^2=\mathrm{BD}^2+\overline{\mathrm{BN}}^2</m>. By the lemma, <m>\overline{\mathrm{DG}}^2=\mathrm{CD}^2+\mathrm{FE}^2</m>. By construction, <m>\mathrm{BD}=\mathrm{CD}</m> and <m>\mathrm{DG}=\mathrm{DN}</m>. Therefore, <m>\mathrm{FE}=\mathrm{BN}</m>.</fn>
+        </p>
+        <p>
+            Those not familiar with this construction would not be likely to discover it, and if they applied the method suggested here they would never think of taking DG for the unknown quantity rather than CF or FD, since either of these would much more easily lead to an equa-
+            <!-- page 191 (PDF 213) -->
+            tion. They would thus get an equation which could not easily be solved without the rule which I have just explained.
+        </p>
+        <p>
+            For, putting <m>a</m> for BD or CD, <m>c</m> for EF and <m>x</m> for DF, we have <m>\mathrm{CF}=a-x</m>, and, since CF is to FE as FD is to BF, we have
+            <md>
+                <mrow>a-x:c=x:\mathrm{BF},</mrow>
+            </md>
+            whence <m>\mathrm{BF}=\frac{cx}{a-x}</m>. Now, in the right triangle BDF whose sides are <m>x</m> and <m>a</m>, <m>x^2+a^2</m>, the sum of their squares, is equal to the square of the hypotenuse, which is <m>\frac{c^2x^2}{x^2-2ax+a^2}</m><!-- No full stop after the fraction on PDF 213. --> Multiplying both sides by
+            <md>
+                <mrow>x^2-2ax+a^2</mrow>
+            </md>
+            we get the equation,
+            <md>
+                <mrow>x^4-2ax^3+2a^2x^2-2a^3x+a^4=c^2x^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>x^4-2ax^3+(2a^2-c^2)x^2-2a^3x+a^4=0,</mrow>
+            </md>
+            and by the preceding rule we know that its root, which is the length of the line DF, is
+            <md>
+                <mrow>\frac{1}{2}a+\sqrt{\frac{1}{4}a^2+\frac{1}{4}c^2}-\sqrt{\frac{1}{4}c^2-\frac{1}{2}a^2+\frac{1}{2}a\sqrt{a^2+c^2}}.</mrow>
+            </md>
+        </p>
+        <p>
+            If, on the other hand, we consider BF, CE, or BE as the unknown quantity, we obtain an equation of the fourth degree, but much easier to solve, and quite simply obtained.<!-- Original: footnote [226] --><fn xml:id="ch3-fn-226">Taking BF as the unknown quantity, the resulting equation is <!-- The equation is a display on PDF 213; a footnote cannot hold a display, so it is inline. --><m>x^4+2cx^3+(c^2-2a^2)x^2-2a^2cx-a^2c^2=0</m>. Rabuel, p. 487.</fn>
+        </p>
+        <p>
+            Again, if DG were used, the equation would be much more difficult to obtain, but its solution would be very simple. I state this simply to warn you that, when the proposed problem is not solid, if one method of attack yields a very complicated equation a much simpler one can usually be found by some other method.
+        </p>
+        <!-- page 192 (PDF 214) -->
+        <p>
+            I might add several different rules for the solution of cubic and biquadratic equations but they would be superfluous, since the construction of any plane problem can be found by means of those already given.
+        </p>
+        <p>
+            I could also add rules for equations of the fifth, sixth, and higher degrees, but I prefer to consider them all together and to state the following general rule:
+        </p>
+        <p>
+            First, try to put the given equation into the form of an equation of the same degree obtained by multiplying together two others, each of a lower degree. If, after all possible ways of doing this have been tried, none has been successful<fn xml:id="ch3-corrected-6">The original prints <q>sucessful</q>, an apparent typo for <q>successful</q>.</fn>, then it is certain that the given equation cannot be reduced to a simpler one; and, consequently, if it is of the third or fourth degree, the problem depending upon it is solid: if of the fifth or sixth, the problem is one degree more complex, and so on. I have also omitted here the demonstration of most of my statements, because they seem to me so easy that if you take the trouble to examine them systematically the demonstrations will present themselves to you and it will be of much more value to you to learn them in that way than by reading them.
+        </p>
+        <!-- page 195 (PDF 217) -->
+        <p>
+            Now, when it is clear that the proposed problem is solid, whether the equation upon which its solution depends is of the fourth degree or only of the third, its roots can always be found by any one of the three conic sections, or even by some part of one of them, however small, together with only circles and straight lines. I shall content myself with giving here a general rule for finding them all by means of a parabola, since that is in some respects the simplest of these curves.
+        </p>
+        <p>
+            First, remove the second term of the proposed equation, if this is not already zero, thus reducing it to the form <m>z^3=\pm apz\pm a^2q</m>, if the given equation is of the third degree, or <m>z^4=\pm apz^2\pm a^2qz\pm a^3r</m>, if it is of the fourth degree. By choosing <m>a</m> as the unit, the former may be written
+            <!-- page 196 (PDF 218) -->
+            <m>z^3=\pm pz\pm q</m> and the latter <m>z^4=\pm pz^2\pm qz\pm r</m>. Suppose that the parabola FAG (<xref ref="ch3-figure-parabola-cubic" text="custom">pages 194-198</xref>) is already described; let ACDKL be its axis, <m>a</m>, or 1 which equals 2AC, its latus rectum (C being within the parabola), and A its vertex. Lay off CD equal to <m>\frac{1}{2}p</m> so that the points D and A lie on the same side of C if the equation contains <m>+p</m> and on opposite sides if it contains <m>-p</m>. Then at the point D (or, if <m>p=0</m>, at C), erect DE perpendicular to CD, so that DE is equal to <m>\frac{1}{2}q</m>, and about E as center with AE as radius describe the circle FG, if the given equation is a cubic, that is, if <m>r</m> is zero.
+        </p>
+        <!-- page 199 (PDF 221) -->
+        <p>
+            If the equation contains <m>+r</m>, on one side of AE produced, lay off AR equal to <m>r</m>, and on the other side lay off AS equal to the latus rectum of the parabola, that is, to 1, and describe a circle on RS as diameter. Then if AH is drawn perpendicular to AE it will meet the circle RHS in the point H, through which the other circle FHG must pass.
+        </p>
+        <p>
+            If the equation contains <m>-r</m>, construct a circle upon AE as diameter and in it inscribe AI, a line equal to AH;<!-- Original: footnote [227] --><fn xml:id="ch3-fn-227">That is, draw a chord equal to AH.</fn>
+            then the first circle must pass through the point I.
+        </p>
+        <!-- page 200 (PDF 222) -->
+        <p>
+            Now the circle FG can cut or touch the parabola in 1, 2, 3, or 4 points; and if perpendiculars are drawn from these points upon the axis they will represent all the roots of the equation, both true and false. If the quantity <m>q</m> is positive the true roots will be those perpendiculars, such as FL, on the same side of the parabola, as E,<!-- Original: footnote [228] --><fn xml:id="ch3-fn-228">That is, on the same side of the axis of the parabola.</fn>
+            the center of the circle; while the others, as GK, will be the false roots. On the other hand, if <m>q</m> is negative, the true roots will be those on the opposite side, and the false or negative roots<!-- Original: footnote [229] --><fn xml:id="ch3-fn-229"><q><foreign xml:lang="fr">Les fausses ou moindres que rien.</foreign></q> This is the first time Descartes has directly used this synonym.</fn>
+            will be those on the same side as E, the center of the circle. If the circle neither cuts nor<!-- The r of "nor" is broken on PDF 222. --> touches the parabola at any point, it is an indication that the equation has neither a true nor a false root, but that all the roots are imaginary.<!-- Original: footnote [230] --><fn xml:id="ch3-fn-230">It may be noted that Descartes considers the cubic as a quartic having zero as one of its roots. Therefore, the circle always cuts the parabola at the vertex. It must then cut it in another point, since the cubic must have one real root. It may or may not cut it in two other points. It may cut it in two coincident points at the vertex, in which case the equation reduces to a quadratic.</fn>
+        </p>
+        <p>
+            This rule is evidently as general and complete as could possibly be desired. Its demonstration is also very easy. If the line GK thus constructed be represented by <m>z</m>, then AK is <m>z^2</m>, since by the nature of the parabola, GK is the mean proportional between AK and the latus rectum, which is 1. Then if AC or <m>\frac{1}{2}</m>, and CD or <m>\frac{1}{2}p</m>, be subtracted from AK, the remainder is DK or EM, which is equal to <m>z^2-\frac{1}{2}p-\frac{1}{2}</m> of which the square is
+            <md>
+                <mrow>z^4-pz^2-z^2+\frac{1}{4}p^2+\frac{1}{2}p+\frac{1}{4}.</mrow>
+            </md>
+            And since <m>\mathrm{DE}=\mathrm{KM}=\frac{1}{2}q</m>, the whole line <m>\mathrm{GM}=z+\frac{1}{2}q</m>, and the square of GM equals <m>z^2+qz+\frac{1}{4}q^2</m>. Adding these two squares we have
+            <md>
+                <mrow>z^4-pz^2+qz+\frac{1}{4}q^2+\frac{1}{4}p^2+\frac{1}{2}p+\frac{1}{4}</mrow>
+            </md>
+            <!-- page 203 (PDF 225) -->
+            for the square of GE, since GE is the hypotenuse of the right triangle EMG.
+        </p>
+        <p>
+            But GE is the radius of the circle FG and can therefore be expressed in another way. For since <m>\mathrm{ED}=\frac{1}{2}q</m>, and <m>\mathrm{AD}=\frac{1}{2}p+\frac{1}{2}</m>, and ADE is a right angle, we have
+            <md>
+                <mrow>\mathrm{EA}=\sqrt{\frac{1}{4}q^2+\frac{1}{4}p^2+\frac{1}{2}p+\frac{1}{4}}.</mrow>
+            </md>
+            Then, since HA is the mean proportional between AS or 1 and AR or <m>r</m>, <m>\mathrm{HA}=\sqrt{r}</m>; and since EAH is a right angle, the square of HE or of EG is
+            <md>
+                <mrow>\frac{1}{4}q^2+\frac{1}{4}p^2+\frac{1}{2}p+\frac{1}{4}+r,</mrow>
+            </md>
+            and we can form an equation from this expression and the one already
+            <!-- page 204 (PDF 226) -->
+            obtained. This equation will be of the form <m>z^4=pz^2-qz+r</m>, and therefore the line GK, or <m>z</m>, is the root of this equation, which was to be proved. If you will apply this method in all the other cases, with the proper changes of sign, you will be convinced of its usefulness, without my writing anything further about it.
+        </p>
+        <p>
+            Let us apply it to the problem of finding two mean proportionals between the lines <m>a</m> and <m>q</m>. It is evident that if we represent one of the mean proportionals by <m>z</m>, then <m>a:z=z:\frac{z^2}{a}=\frac{z^2}{a}:\frac{z^3}{a^2}</m>. Thus we have an equation between <m>q</m> and <m>\frac{z^3}{a^2}</m>, namely, <m>z^3=a^2q</m>.
+        </p>
+        <p>
+            Describe the parabola FAG with its axis along AC, and with AC equal to <m>\frac{1}{2}a</m>, that is, to half the latus rectum. Then erect CE equal to <m>\frac{1}{2}q</m> and perpendicular to AC at C, and describe the circle AF
+            <!-- page 207 (PDF 229) -->
+            about E as center, passing through A. Then FL and LA are the required mean proportionals.<!-- Original: footnote [231] --><fn xml:id="ch3-fn-231">This may be shown as follows: Draw FM <m>\perp</m> to EC; let <m>\mathrm{FL}=z</m>. From the nature of the parabola, <m>\overline{\mathrm{FL}}^2=a\,.\,\mathrm{AL}</m>; <m>\mathrm{AL}=\frac{z^2}{a}</m>; <m>\overline{\mathrm{EC}}^2+\overline{\mathrm{CA}}^2=\overline{\mathrm{EA}}^2</m>; <m>\mathrm{EM}^2+\mathrm{FM}^2=\overline{\mathrm{EF}}^2</m>; <m>\overline{\mathrm{EA}}^2=\frac{q^2}{4}+\frac{a^2}{4}</m>; <m>\overline{\mathrm{EM}}^2=(\mathrm{EC}-\mathrm{FL})^2=\left(\frac{1}{2}q-z\right)^2</m>; <m>\overline{\mathrm{FM}}^2=\overline{\mathrm{CL}}^2=(\mathrm{AL}-\mathrm{AC})^2=\left(\frac{z^2}{a}-\frac{a}{2}\right)^2</m>; <m>\overline{\mathrm{EF}}^2=\frac{q^2}{4}-qz+z^2+\frac{z^4}{a^2}-z^2+\frac{a^2}{4}</m>. But <m>\mathrm{EF}=\mathrm{EA}</m>. <!-- The next formula is a display on PDF 229; a footnote cannot hold a display, so it is inline. --><m>\therefore\ \frac{q^2}{4}+\frac{a^2}{4}=\frac{q^2}{4}-qz+z^2+\frac{z^4}{a^2}-z^2+\frac{a^2}{4}</m>, whence <m>z^3=a^2q</m>.</fn>
+        </p>
+        <p>
+            Again, let it be required to divide the angle NOP, or rather, the circular arc NQTP, into three equal parts. Let <m>\mathrm{NO}=1</m> be the radius of the circle, <m>\mathrm{NP}=q</m> be the chord subtending the given arc, and <m>\mathrm{NQ}=z</m> be the chord subtending one-third of that arc; then the equation is <m>z^3=3z-q</m>. For, drawing NQ, OQ and OT, and drawing QS parallel to TO, it is obvious that NO is to NQ as NQ is to QR as QR is to RS. Since <m>\mathrm{NO}=1</m> and <m>\mathrm{NQ}=z</m>, then <m>\mathrm{QR}=z^2</m> and <m>\mathrm{RS}=z^3</m>; and since NP or <m>q</m> lacks only RS or <m>z^3</m> of being three times NQ or <m>z</m>, we have <m>q=3z-z^3</m> or <m>z^3=3z-q</m>.<!-- Original: footnote [232] --><fn xml:id="ch3-fn-232"><!-- The footnote is set on PDF 229 as a column of lines, one statement to a line; joined here with the separating marks as printed. --><m>\angle\mathrm{NOQ}</m> is measured by arc NQ; <m>\angle\mathrm{QNS}</m> is measured by <m>\frac{1}{2}</m> arc QP or arc NQ; <m>\angle\mathrm{SQR}=\angle\mathrm{QOT}</m> is measured by arc QT or NQ; <m>\therefore\angle\mathrm{OQN}=\angle\mathrm{NQR}=\angle\mathrm{QSR}</m>. <m>\therefore\mathrm{NO}:\mathrm{NQ}=\mathrm{NQ}:\mathrm{QR}=\mathrm{QR}:\mathrm{RS}</m>. <m>\mathrm{QR}=z^2</m>; <m>\mathrm{RS}=z^3</m>. Let OT cut NP at M. <m>\mathrm{NP}=2\mathrm{NR}+\mathrm{MR}=2\mathrm{NQ}+\mathrm{MR}=2\mathrm{NQ}+\mathrm{MS}-\mathrm{RS}=2\mathrm{NQ}+\mathrm{QT}-\mathrm{RS}=3\mathrm{NQ}-\mathrm{RS}</m>. Or <m>q=3z-z^3</m>. Rabuel, p. 534.</fn>
+        </p>
+        <p>
+            Describe the parabola FAG so that CA, one-half its latus rectum, shall be equal to <m>\frac{1}{2}</m>; take <m>\mathrm{CD}=\frac{3}{2}</m> and the perpendicular <m>\mathrm{DE}=\frac{1}{2}q</m>; then describe the circle FA<m>g</m>G about E as center, passing through A. This circle cuts the parabola in three points, F, <m>g</m>, and G, besides the vertex, A. This shows that the given equation has three roots, namely, the two true roots, GK and <m>gk</m>, and one false root, FL.<!-- Original: footnote [233] --><fn xml:id="ch3-fn-233">G and <m>g</m> being on the opposite side of the axis from E, and F being on the same side.</fn>
+            The smaller
+            <!-- page 208 (PDF 230) -->
+            of the two roots, <m>gk</m>, must be taken as the length of the required line NQ, for the other root, GK, is equal to NV, the chord subtended by one-third the arc VNP,<!-- Original: footnote [234] --><fn xml:id="ch3-fn-234">For proof, see Rabuel, page 535.</fn>
+            which, together with the arc NQP constitutes the circle; and the false root, FL, is equal to the sum of QN and NV, as may easily be shown.<!-- Original: footnote [235] --><fn xml:id="ch3-fn-235"><!-- The figure of this footnote (ch3-figure-footnote-235) stands above it on PDF 230; it is placed after the paragraph that holds the footnote. The footnote's displays are set inline (a footnote cannot hold a display), in the order of the page, which sets several of them side by side. In this note k, m, g are lower-case italic points, distinct from K, M, G. -->Let <m>\mathrm{AB}=b</m>; <m>\mathrm{EB}=\mathrm{MR}=mk=\mathrm{NL}=c</m>; <m>\mathrm{AK}=t</m>; <m>\mathrm{A}k=s</m>; <m>\mathrm{AL}=r</m>; <m>\mathrm{KG}=y</m>; <m>kg=z</m>, <m>\mathrm{FL}=v</m>. Then <m>\mathrm{GM}=y+c</m>, <m>gm=z+c</m>, <m>\mathrm{FN}=v-c</m>, <m>\overline{\mathrm{GK}}^2=a\,.\,\mathrm{AK}</m>, <m>at=y^2</m>, <m>t=\frac{y^2}{a}</m>, <m>\overline{gk}^2=a\,.\,\mathrm{A}k</m>, <m>as=z^2</m>, <m>s=\frac{z^2}{a}</m>, <m>\overline{\mathrm{FL}}^2=a\,.\,\mathrm{AL}</m>, <m>ar=v^2</m>, <m>r=\frac{v^2}{a}</m>, <m>\mathrm{ME}=\mathrm{AB}-\mathrm{AK}=b-\frac{y^2}{a}</m>; <m>m\mathrm{E}=b-\frac{z^2}{a}</m>; <m>\mathrm{EN}=\frac{v^2}{a}-b</m>; <m>\overline{\mathrm{EG}}^2=\overline{\mathrm{EM}}^2+\overline{\mathrm{MG}}^2</m>; <m>\overline{\mathrm{EA}}^2=\overline{\mathrm{AB}}^2+\mathrm{BE}^2</m>; <m>\overline{\mathrm{EG}}^2=b^2-\frac{2by^2}{a}+\frac{y^4}{a^2}+y^2+2cy+c^2</m>; <m>2ab=\frac{y^3+2a^2c+a^2y}{y}</m>; <m>2ab=\frac{z^3+2a^2c+a^2z}{z}</m><!-- A heavy vertical bar stands between "=" and this fraction on PDF 230; read as a printer's mark. -->; <m>\frac{y^3+2a^2c+a^2y}{y}=\frac{z^3+2a^2c+a^2z}{z}</m>; <m>2a^2c=z^2y+zy^2</m>. Similarly, <m>2a^2c=v^2y-vy^2</m>; <m>z^2y+zy^2=v^2y-vy^2</m>; <m>v^2-z^2=vy+zy</m>; <m>v-z=y</m>; <m>v=y+z</m>; <m>\mathrm{FL}=\mathrm{KG}+kg</m>. Rabuel, p. 540.</fn>
+        </p>
+        <!-- Original: unnumbered and uncaptioned figure in footnote [235], page 208 (PDF 230) -->
+        <figure xml:id="ch3-figure-footnote-235">
+            <caption></caption>
+            <image source="ch3-figure-9" width="30%">
+                <description>
+                    <p>The figure for footnote [235]. A circle is cut by a parabola whose vertex A is at the top; the axis runs down from A through K, k, B and L. Horizontal lines join M to K and G near the top, m to k and g lower down, and F to N and L near the bottom; G and g lie on the right branch of the parabola and F on the left. E, the centre of the circle, stands left of B, joined to it by a short dashed line; a dashed vertical line through M, m, E and N runs parallel to the axis, and dashed lines join E to A, G, g, k and F.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            It is unnecessary for me to give other examples here, for all problems that are only solid can be reduced to such forms as not to require this rule for their construction except when they involve the finding of two mean proportionals or the trisection of an angle. This will be obvious if it is noted that the most difficult of these problems can be
+            <!-- page 211 (PDF 233) -->
+            expressed by equations of the third or fourth degree; that all equations of the fourth degree can be reduced to quadratic equations by means of other equations not exceeding the third degree; and finally, that the second terms of these equations can be removed; so that every such equation can be reduced to one of the following forms:
+            <md>
+                <mrow>z^3=-pz+q\qquad z^3=+pz+q\qquad z^3=+pz-q</mrow>
+            </md>
+            Now, if we have <m>z^3=-pz+q</m>, the rule, attributed by Cardan<!-- Original: footnote [236] --><fn xml:id="ch3-fn-236">Cardan; Liber X, Cap. XI, fol. 29: <q><foreign xml:lang="la">Scipio Ferreus Bononiensis iam annis ab hinc triginta fermè capitulum hoc inuenit, tradidit uero Anthonio Mariæ Florido Veneto, qui cũ in certamen cũ Nicolao Tartalea Brixellense aliquando uenisset, occasionem dedit, ut Nicolaus inuenerit &amp; ipse, qui cum nobis rogantibus tradidisset, suppressa demonstratione, freti hoc auxilio, demonstrationem quæsiuimus, eamque in modos, quod difficillimum fuit, redactam sic subjecimus.</foreign></q> <!-- New paragraph in the footnote; joined. --> See also Cantor, Vol. II (1), p. 444; Smith, Vol. II, p. 462.</fn><fn xml:id="ch3-corrected-7">The original prints <q>Nocolaus</q>, an apparent typo for <q>Nicolaus</q>.</fn><fn xml:id="ch3-corrected-8">The original prints <q>tradidisser</q>, an apparent typo for <q>tradidisset</q>.</fn><fn xml:id="ch3-corrected-9">The original prints <q>quæliuimus</q>, an apparent typo for <q>quæsiuimus</q>.</fn><fn xml:id="ch3-corrected-10">The original prints <q>diffcillimum</q>, an apparent typo for <q>difficillimum</q>.</fn>
+            to one Scipio Ferreus, gives us the root
+            <md>
+                <mrow>\sqrt[3]{\frac{1}{2}q+\sqrt{\frac{1}{4}q^2+\frac{1}{27}p^3}}-\sqrt[3]{-\frac{1}{2}q+\sqrt{\frac{1}{4}q^2+\frac{1}{27}p^3}}.</mrow>
+            </md>
+            <!-- The mark of footnote [237] stands after the display on PDF 233. --><fn xml:id="ch3-fn-237">Descartes wrote this: <!-- A display on PDF 233; a footnote cannot hold a display, so it is inline. --><m>\sqrt{C.+\frac{1}{2}q+\sqrt{\frac{1}{4}qq+\frac{1}{27}p^3}}+\sqrt{C.\,\frac{1}{2}q+\sqrt{\frac{1}{4}qq+\frac{1}{27}p^3}}</m>.<!-- The facsimile (PDF 232) has a sign between the two radicals that may be a broken minus; this note prints "+" there, and no sign before the second 1/2 q. --></fn>
+            Similarly, when we have <m>z^3=+pz+q</m> where the square of half the last term is greater than the cube of one-third the coefficient of the next to the last term, the corresponding rule gives us the root
+            <md>
+                <mrow>\sqrt[3]{\frac{1}{2}q+\sqrt{\frac{1}{4}q^2-\frac{1}{27}p^3}}+\sqrt[3]{\frac{1}{2}q-\sqrt{\frac{1}{4}q^2-\frac{1}{27}p^3}}.</mrow>
+            </md>
+        </p>
+        <p>
+            It is now clear that all problems of which the equations can be reduced to either of these two forms can be constructed without the use of the conic sections except to extract the cube roots of certain known quantities, which process is equivalent to finding two mean proportionals between such a quantity and unity. Again, if we have <m>z^3=+pz+q</m>, where the square of half the last term is not greater than the cube of one-third the coefficient of the next to the last term, describe the circle NQPV with radius NO equal to <m>\sqrt{\frac{1}{3}p}</m>, that is to the mean proportional between unity and one-third the known quantity <m>p</m>. Then take <m>\mathrm{NP}=\frac{3q}{p}</m>, that is, such that NP is to <m>q</m>, the other known
+            <!-- page 212 (PDF 234) -->
+            quantity, as 1 is to <m>\frac{1}{3}p</m>, and inscribe NP in the circle. Divide each of the two arcs NQP and NVP into three equal parts, and the required root is the sum of NQ, the chord subtending one-third the first arc, and NV, the chord subtending one-third of the second arc.<!-- Original: footnote [238] --><fn xml:id="ch3-fn-238">It may be noted that the equation <m>z^3=3z-q</m> may be obtained from the equation <m>z^3=3z+q</m> by transforming the latter into an equation whose roots have the opposite signs. Then the true roots of <m>z^3=3z-q</m> are the false roots of <m>z^3=3z+q</m> and vice-versa. Therefore <m>\mathrm{FL}=\mathrm{NQ}+\mathrm{NV}</m> is now the true root.</fn><fn xml:id="ch3-corrected-11">The original prints <m>\mathrm{NQ}+\mathrm{NP}</m>, an apparent misprint for <m>\mathrm{NQ}+\mathrm{NV}</m>. The text the note comments on makes the root the sum of NQ and NV, as page 208 does for the false root FL; NP is the given chord <m>q</m>.</fn>
+        </p>
+        <p>
+            Finally, suppose that we have <m>z^3=pz-q</m>. Construct the circle NQPV whose radius NO is equal to <m>\sqrt{\frac{1}{3}p}</m>, and let NP, equal to <m>\frac{3q}{p}</m>, be inscribed in this circle; then NQ, the chord of one-third the arc NQP, will be the first of the required roots, and NV, the chord of one-third the other arc, will be the second.
+        </p>
+        <p>
+            An exception must be made in the case in which the square of half the last term is greater than the cube of one-third the coefficient of the next to the last term;<!-- Original: footnote [239] --><fn xml:id="ch3-fn-239">The so-called <term>irreducible case</term>.</fn>
+            for then the line NP cannot be inscribed in the circle, since it is longer than the diameter. In this case, the two
+            <!-- page 215 (PDF 237) -->
+            roots that were true are merely imaginary, and the only real root is the one previously false, which according to Cardan's rule is
+            <md>
+                <mrow>\sqrt[3]{\frac{1}{2}q+\sqrt{\frac{1}{4}q^2-\frac{1}{27}p^3}}+\sqrt[3]{\frac{1}{2}q-\sqrt{\frac{1}{4}q^2-\frac{1}{27}p^3}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Furthermore it should be remarked that this method of expressing the roots by means of the relations which they bear to the sides of certain cubes whose contents only are known<!-- Original: footnote [240] --><fn xml:id="ch3-fn-240">Descartes here makes use of the geometrical conception of finding the cube root of a given quantity.</fn>
+            is in no respect clearer or simpler than the method of expressing them by means of the relations which they bear to the chords of certain arcs (or portions of circles), when arcs three times as long are known. And the roots of the cubic equations which cannot be solved by Cardan's method can be expressed as clearly as any others, or more clearly than the others, by the method given here.
+        </p>
+        <p>
+            For example, grant that we may consider a root of the equation <m>z^3=-qz+p</m> known, because we know that it is the sum of two lines of which one is the side of a cube whose volume is <m>\frac{1}{2}q</m> increased by the side of a square whose area is <m>\frac{1}{4}q^2-\frac{1}{27}p^3</m>, and the other is the side of another cube whose volume is the difference between <m>\frac{1}{2}q</m> and the side of a square whose area is <m>\frac{1}{4}q^2-\frac{1}{27}p^3</m>. This is as much knowledge of the roots as is furnished by Cardan's method. There is no doubt that the value of the root of the equation <m>z^3=+qz-p</m> is quite as well known and as clearly conceived when it is considered as the length of a chord inscribed in a circle of radius <m>\sqrt{\frac{1}{3}p}</m> and subtending an arc that is one-third the arc subtended by a chord of length <m>\frac{3q}{p}</m>.
+            <!-- The letters p and q are interchanged in the two equations of this paragraph and in what follows, as printed on PDF 237; the facsimile (PDF 236) has them so too. -->
+        </p>
+        <!-- page 216 (PDF 238) -->
+        <p>
+            Indeed, these terms are much less complicated than the others, and they might be made even more concise by the use of some particular symbol to express such chords,<!-- Original: footnote [241] --><fn xml:id="ch3-fn-241">This is another indication of the tendency of Descartes's age toward symbolism. This suggestion was never adopted.</fn>
+            just as the symbol <m>\sqrt[3]{\phantom{x}}</m><!-- Original: footnote [242] --><fn xml:id="ch3-fn-242">In Descartes's notation, <m>\sqrt{C.}</m></fn>
+            is used to represent the side of a cube.
+        </p>
+        <p>
+            By methods similar to those already explained, we can express the roots of any biquadratic equation, and there seems to me nothing further to be desired in the matter; for by their very nature these roots cannot be expressed in simpler terms, nor can they be determined by any construction<fn xml:id="ch3-corrected-12">The original prints <q>constuction</q>, an apparent typo for <q>construction</q>.</fn> that is at the same time easier and more general.
+        </p>
+        <p>
+            It is true that I have not yet stated my grounds for daring to declare a thing possible or impossible, but if it is remembered that in the method I use all problems which present themselves to geometers reduce to a single type, namely, to the question of finding the values of the roots of an equation, it will be clear that a list can be made of all the ways of finding the roots, and that it will then be easy to prove our method the simplest and most general. Solid problems in particular cannot, as I have already said, be constructed without the use of a curve more complex than the circle. This follows at once from the fact that they all reduce to two constructions, namely, to one in which two mean pro-
+            <!-- page 219 (PDF 241) -->
+            portionals are to be found between two given lines, and one in which two points are to be found which divide a given arc into three equal parts. Inasmuch as the curvature of a circle depends only upon a simple relation between the center and all points on the circumference, the circle can only be used to determine a single point between two extremes, as, for example, to find one mean proportional between two given lines or to bisect a given arc; while, on the other hand, since the curvature of the conic sections always depends upon two different things,<!-- Original: footnote [243] --><fn xml:id="ch3-fn-243">As, for example, the distance of any point from the two foci. Descartes does not say <q>all points on the circumference,</q> but <q><foreign xml:lang="fr">toutes ses parties.</foreign></q></fn>
+            it can be used to determine two different points.
+        </p>
+        <p>
+            For a similar reason, it is impossible that any problem of degree more complex than the solid, involving the finding of four mean proportionals or the division of an angle into five equal parts, can be constructed by the use of one of the conic sections.
+        </p>
+        <p>
+            I therefore believe that I shall have accomplished all that is possible when I have given a general rule for constructing problems by means of the curve described by the intersection of a parabola and a straight line, as previously explained;<!-- Original: footnote [244] --><fn xml:id="ch3-fn-244">See page 84<!-- XREF: ch2, page 84 (PDF 106), the curve described by the intersection of a moving parabola and a ruler (the first curve for Pappus's problem in five lines) -->.</fn>
+            for I am convinced that there is nothing of a simpler nature that will serve this purpose. You have seen, too, that this curve directly follows the conic sections in that question to which the ancients devoted so much attention, and whose solution presents in order all the curves that should be received into geometry.
+        </p>
+        <!-- page 220 (PDF 242) -->
+        <p>
+            When quantities required for the construction of these problems are to be found, you already know how an equation can always be formed that is of no higher degree than the fifth or sixth. You also know how by increasing the roots of this equation we can make them all true, and at the same time have the coefficient of the third term greater than the square of half that of the second term. Also, if it is not higher than the fifth degree it can always be changed into an equation of the sixth degree in which every term is present.
+        </p>
+        <p>
+            Now to overcome all these difficulties by means of a single rule, I shall consider all these directions applied and the equation thereby reduced to the form:
+            <md>
+                <mrow>y^6-py^5+qy^4-ry^3+sy^2-ty+u=0</mrow>
+            </md>
+            in which <m>q</m> is greater than the square of <m>\frac{1}{2}p</m>.
+        </p>
+        <!-- page 223 (PDF 245) -->
+        <p>
+            Produce BK indefinitely in both directions, and at B draw AB perpendicular to BK and equal to <m>\frac{1}{2}p</m>. In a separate plane<!-- Original: footnote [245] --><fn xml:id="ch3-fn-245">This does not mean in a fixed plane intersecting the first, but, for example, on another piece of paper.</fn>
+            describe the parabola CDF whose principal parameter is
+            <md>
+                <mrow>\sqrt{\frac{t}{\sqrt{u}}+q-\frac{1}{4}p^2}</mrow>
+            </md>
+            which we shall represent by <m>n</m>.
+        </p>
+        <p>
+            Now place the plane containing the parabola on that containing the lines AB and BK, in such a way that the axis DE of the parabola falls along the line BK. Take a point E such that <m>\mathrm{DE}=\frac{2\sqrt{u}}{pn}</m> and place a ruler so as to connect this point E and the point A of the lower plane. Hold the ruler so that it always connects these points, and slide the parabola up or down, keeping its axis always along BK. Then the
+            <!-- page 224 (PDF 246) -->
+            point C, the intersection of the parabola and the ruler, will describe the curve ACN, which is to be used in the construction of the proposed problem.
+        </p>
+        <p>
+            Having thus described the curve, take a point L in the line BK on the concave side of the parabola, and such that <m>\mathrm{BL}=\mathrm{DE}=\frac{2\sqrt{u}}{pn}</m>; then lay off on BK, toward B, LH equal to <m>\frac{t}{2n\sqrt{u}}</m>, and from H draw HI perpendicular to LH and on the same side as the curve ACN. Take HI equal to
+            <md>
+                <mrow>\frac{r}{2n^2}+\frac{\sqrt{u}}{n^2}+\frac{pt}{4n^2\sqrt{u}}</mrow>
+            </md>
+            which we may, for the sake of brevity, set equal to <m>\frac{m}{n^2}</m>. Join L and I, and describe the circle LPI on LI as diameter; then inscribe in this circle the line LP equal to <m>\sqrt{\frac{s+p\sqrt{u}}{n^2}}</m>. Finally, describe the circle PCN about I as center and passing through P. This circle will cut or touch the curve ACN in as many points as the equation has roots; and hence the perpendiculars CG, NR, QO, and so on, dropped from these points upon BK, will be the required roots. This rule never fails nor does it admit of any exceptions.
+        </p>
+        <p>
+            For if the quantity <m>s</m> were so large in proportion to the others, <m>p</m>, <m>q</m>, <m>r</m>, <m>t</m>, <m>u</m>, that the line LP was greater than the diameter of the circle
+            <!-- page 227 (PDF 249) -->
+            LI,<!-- Original: footnote [246] --><fn xml:id="ch3-fn-246">That is, the circle IPL, of which the diameter is <m>t</m>, <xref ref="ch3-figure-sixth-degree" text="custom">page 222</xref>.<!-- "the diameter is t" as printed on PDF 249; the diameter of the circle LPI is LI. Page 222 is the facsimile page of the figure. --></fn>
+            so that LP could not be inscribed in it, every root of the proposed equation would be imaginary; and the same would be true if the circle IP<!-- Original: footnote [247] --><fn xml:id="ch3-fn-247">That is, the circle PCN.</fn>
+            were so small that it did not cut the curve ACN at any point. The circle IP will in general cut the curve ACN in six different points, so that the equation can have six distinct roots.<!-- Original: footnote [248] --><fn xml:id="ch3-fn-248">The points determining these roots must be points of intersection of the circle with the main branch of the curve obtained, that is, of the branch ACN.</fn>
+            But if it cuts it in fewer points, this indicates that some of the roots are equal or else imaginary.
+        </p>
+        <!-- page 228 (PDF 250) -->
+        <p>
+            If, however, this method of tracing the curve ACN by the translation of a parabola seems to you awkward, there are many other ways of describing it. We might take AB and BL as before (<xref ref="ch3-figure-acn-points" text="custom">page 226</xref>), and BK equal to the latus rectum of the parabola, and describe the semicircle KST with its center in BK and cutting AB in some point S. Then from the point T where it ends, take TV toward K equal to BL and join S and V. Draw AC through A parallel to SV, and draw SC through S parallel to BK; then C, the intersection of AC and SC will be one point of the required curve. In this way we can find as many points of the curve as may be desired.
+        </p>
+        <!-- page 231 (PDF 253) -->
+        <p>
+            The demonstration of all this is very simple. Place the ruler AE and the parabola FD so that both pass through the point C. This can always be done, since C lies on the curve ACN which is described by the intersection of the parabola and the ruler. If we let <m>\mathrm{CG}=y</m>, GD will equal <m>\frac{y^2}{n}</m>, since the latus rectum <m>n</m> is to CG as CG is to GD. Then <m>\mathrm{DE}=\frac{2\sqrt{u}}{pn}</m>, and subtracting DE from GD we have <m>\mathrm{GE}=\frac{y^2}{n}-\frac{2\sqrt{u}}{pn}</m>. Since AB is to BE as CG is to GE, and AB is equal to <m>\frac{1}{2}p</m>, therefore <m>\mathrm{BE}=\frac{py}{2n}-\frac{\sqrt{u}}{ny}</m>. Now let C be a point on the curve generated by the intersection of the line SC, which is parallel to BK, and AC, which is parallel to SV. Let <m>\mathrm{SB}=\mathrm{CG}=y</m>, and <m>\mathrm{BK}=n</m>, the latus rectum of the parabola. Then <m>\mathrm{BT}=\frac{y^2}{n}</m>, for KB is to BS as BS is
+            <!-- page 232 (PDF 254) -->
+            to BT, and since <m>\mathrm{TV}=\mathrm{BL}=\frac{2\sqrt{u}}{pn}</m> we have <m>\mathrm{BV}=\frac{y^2}{n}-\frac{2\sqrt{u}}{pn}</m>. Also SB is to BV as AB is to BE, whence <m>\mathrm{BE}=\frac{py}{2n}-\frac{\sqrt{u}}{ny}</m> as before. It is evident, therefore, that one and the same curve is described by these two methods.
+        </p>
+        <p>
+            Furthermore, <m>\mathrm{BL}=\mathrm{DE}</m>, and therefore <m>\mathrm{DL}=\mathrm{BE}</m>; also <m>\mathrm{LH}=\frac{t}{2n\sqrt{u}}</m>
+            and
+            <md>
+                <mrow>\mathrm{DL}=\frac{py}{2n}-\frac{\sqrt{u}}{ny}</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>\mathrm{DH}=\mathrm{LH}+\mathrm{DL}=\frac{py}{2n}-\frac{\sqrt{u}}{ny}+\frac{t}{2n\sqrt{u}}.</mrow>
+            </md>
+            Also, since <m>\mathrm{GD}=\frac{y^2}{n}</m>,
+            <md>
+                <mrow>\mathrm{GH}=\mathrm{DH}-\mathrm{GD}=\frac{py}{2n}-\frac{\sqrt{u}}{ny}+\frac{t}{2n\sqrt{u}}-\frac{y^2}{n}</mrow>
+            </md>
+            which may be written
+            <md>
+                <mrow>\mathrm{GH}=\frac{-y^3+\frac{1}{2}py^2+\frac{ty}{2\sqrt{u}}-\sqrt{u}}{ny}</mrow>
+            </md>
+            and the square of GH is equal to
+            <md>
+                <mrow>\frac{y^6-py^5+\left(\frac{1}{4}p^2-\frac{t}{\sqrt{u}}\right)y^4+\left(2\sqrt{u}+\frac{pt}{2\sqrt{u}}\right)y^3+\left(\frac{t^2}{4u}-p\sqrt{u}\right)y^2-ty+u}{n^2y^2}</mrow>
+            </md>
+        </p>
+        <p>
+            Whatever point of the curve is taken as C, whether toward N or toward Q, it will always be possible to express the square of the segment of BH between the point H and the foot of the perpendicular from C to BH in these same terms connected by these same signs.
+        </p>
+        <!-- page 235 (PDF 257) -->
+        <p>
+            Again, <m>\mathrm{IH}=\frac{m}{n^2}</m>, <m>\mathrm{LH}=\frac{t}{2n\sqrt{u}}</m>, whence
+            <md>
+                <mrow>\mathrm{IL}=\sqrt{\frac{m^2}{n^4}+\frac{t^2}{4n^2u}},</mrow>
+            </md>
+            since the angle IHL is a right angle; and since
+            <md>
+                <mrow>\mathrm{LP}=\sqrt{\frac{s}{n^2}+\frac{p\sqrt{u}}{n^2}}</mrow>
+            </md>
+            and the angle IPL is a right angle,
+            <md>
+                <mrow>\mathrm{IC}=\mathrm{IP}=\sqrt{\frac{m^2}{n^4}+\frac{t^2}{4n^2u}-\frac{s}{n^2}-\frac{p\sqrt{u}}{n^2}}.</mrow>
+            </md>
+            Now draw CM perpendicular to IH, and
+            <md>
+                <mrow>\mathrm{IM}=\mathrm{HI}-\mathrm{HM}=\mathrm{HI}-\mathrm{CG}=\frac{m}{n^2}-y;</mrow>
+            </md>
+            whence the square of IM is <m>\frac{m^2}{n^4}-\frac{2my}{n^2}+y^2</m>.
+            <!-- page 236 (PDF 258) -->
+            Taking this from the square of IC there remains the square of CM, or
+            <md>
+                <mrow>\frac{t^2}{4n^2u}-\frac{s}{n^2}-\frac{p\sqrt{u}}{n^2}+\frac{2my}{n^2}-y^2,</mrow>
+            </md>
+            and this is equal to the square of GH, previously found. This may be written
+            <md>
+                <mrow>\frac{-n^2y^4+2my^3-p\sqrt{u}\,y^2-sy^2+\frac{t^2}{4u}y^2.}{n^2y^2}</mrow>
+            </md>
+            <!-- The full stop stands inside the numerator, after its last term, on PDF 258. -->
+            Now, putting
+            <md>
+                <mrow>\frac{t}{\sqrt{u}}y^4+qy^4-\frac{1}{4}p^2y^4</mrow>
+            </md>
+            for <m>n^2y^4</m>, and
+            <md>
+                <mrow>ry^3+2\sqrt{u}\,y^3+\frac{pt}{2\sqrt{u}}y^3</mrow>
+            </md>
+            for <m>2my^3</m>, and multiplying both members by <m>n^2y^2</m>, we have
+            <md>
+                <mrow>y^6-py^5+\left(\frac{1}{4}p^2-\frac{t}{\sqrt{u}}\right)y^4+\left(2\sqrt{u}+\frac{pt}{2\sqrt{u}}\right)y^3+\left(\frac{t^2}{4u}-p\sqrt{u}\right)y^2-ty+u</mrow>
+            </md>
+            equals
+            <md>
+                <mrow>\left(\frac{1}{4}p^2-q-\frac{t}{\sqrt{u}}\right)y^4+\left(r+2\sqrt{u}+\frac{pt}{2\sqrt{u}}\right)y^3+\left(\frac{t^2}{4u}-s-p\sqrt{u}\right)y^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>y^6-py^5+qy^4-ry^3+sy^2-ty+u=0,</mrow>
+            </md>
+            whence it appears that the lines CG, NR, QO, etc., are the roots of this equation.
+        </p>
+        <p>
+            If then it be desired to find four mean proportionals between the lines <m>a</m> and <m>b</m>, if we let <m>x</m> be the first, the equation is <m>x^5-a^4b=0</m> or <m>x^6-a^4bx=0</m>. Let <m>y-a=x</m>, and we get
+            <md>
+                <mrow>y^6-6ay^5+15a^2y^4-20a^3y^3+15a^4y^2-(6a^5+a^4b)y+a^6+a^5b=0.</mrow>
+            </md>
+            Therefore, we must take <m>\mathrm{AB}=3a</m>, and BK, the latus rectum of the
+            <!-- page 239 (PDF 261) -->
+            parabola must be
+            <md>
+                <mrow>\sqrt{\frac{6a^3+a^2b}{\sqrt{a^2+ab}}+6a^2}</mrow>
+            </md>
+            which I shall call <m>n</m>, and DE or BL will be
+            <md>
+                <mrow>\frac{2a}{3n}\sqrt{a^2+ab}.</mrow>
+            </md>
+            Then having described the curve ACN, we must have
+            <md>
+                <mrow>\mathrm{LH}=\frac{6a^3+a^2b}{2n\sqrt{a^2+ab}}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\mathrm{HI}=\frac{10a^3}{n^2}+\frac{a^2}{n^2}\sqrt{a^2+ab}+\frac{18a^4+3a^3b}{2n^2\sqrt{a^2+ab}},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\mathrm{LP}=\frac{a}{n}\sqrt{15a^2+6a\sqrt{a^2+ab}}.</mrow>
+            </md>
+            For the circle about I as center will pass through the point P thus found, and cut the curve in the two points C and N. If we draw the perpendiculars NR and CG, and subtract NR, the smaller, from CG, the greater, the remainder will be <m>x</m>, the first of the four required mean proportionals.<!-- Original: footnote [249] --><fn xml:id="ch3-fn-249">The two roots of the above equation in <m>y</m> are NR and CG. But we know that <m>a</m> is one of the roots of this equation, and therefore NR, the shorter length, must be <m>a</m>, and CG must be <m>y</m>. Then <m>x=y-a=\mathrm{CG}-\mathrm{NR}</m>, the first of the required mean proportionals. Rabuel, p. 580.</fn>
+        </p>
+        <p>
+            This method applies as well to the division of an angle into five equal parts, the inscription of a regular polygon of eleven or thirteen sides in a circle, and an infinity of other problems. It should be remarked, however, that in many of these problems it may happen that the circle cuts the parabola of the second class so obliquely<!-- Original: footnote [250] --><fn xml:id="ch3-fn-250">That is, makes so small an angle with it.</fn>
+            that it is hard to determine the exact point of intersection. In such cases this construction is not of practical value.<!-- Original: footnote [251] --><fn xml:id="ch3-fn-251">This is especially noticeable when there are six real positive roots.</fn>
+            The difficulty could easily be overcome by forming other rules analogous to these, which might be done in a thousand different ways.
+        </p>
+        <!-- page 240 (PDF 262) -->
+        <p>
+            But it is not my purpose to write a large book. I am trying rather to include much in a few words, as will perhaps be inferred from what I have done, if it is considered that, while reducing to a single construction all the problems of one class, I have at the same time given a method of transforming them into an infinity of others, and thus of solving each in an infinite number of ways; that, furthermore, having constructed all plane problems by the cutting of a circle by a straight line, and all solid problems by the cutting of a circle by a parabola; and, finally, all that are but one degree more complex by cutting a circle by a curve but one degree higher than the parabola, it is only necessary to follow the same general method to construct all problems, more and more complex, ad infinitum; for in the case of a mathematical progression, whenever the first two or three terms are given, it is easy to find the rest.
+        </p>
+        <p>
+            I hope that posterity will judge me kindly, not only as to the things which I have explained, but also as to those which I have intentionally omitted so as to leave to others the pleasure of discovery.
+        </p>
+        <!-- Original: "[THE END]", centred in small capitals on PDF 262 -->
+        <p>
+            [The End]
+        </p>
+    </section>
+
+    <!-- Original: the facsimile of the 1637 edition, "LA GEOMETRIE. LIVRE TROISIESME. De la -->
+    <!-- construction des Problesmes, qui sont Solides, ou plusque Solides." (1637 pages 369-413). -->
+    <!-- Its marginal notes in roman, which are the section titles of the 1637 table of contents, -->
+    <!-- are given as the titles of paragraphs divisions, each beginning at the paragraph the note -->
+    <!-- stands beside.  Running heads, signatures and catchwords left out.  Long s written as s; -->
+    <!-- u/v, i/j, tildes and æ as printed. -->
+    <section xml:id="ch3-facsimile" xml:lang="fr">
+        <title>La Geometrie. Livre troisiesme. De la construction des Problesmes, qui sont Solides, ou plusque Solides</title>
+
+        <!-- page 153 (PDF 175); 1637 page 369 -->
+        <paragraphs xml:id="ch3-fac-quelles-lignes">
+            <title>De quelles lignes courbes on peut se seruir en la construction de chasq; problesme</title>
+            <p>
+                Encore que toutes les lignes courbes, qui peuuent estre descrites par quelque mouuement regulier, doiuent estre receuës en la Geometrie, ce n'est pas a dire qu'il soit permis de se seruir indifferemment de la premiere qui se rencontre, pour la construction de chasque pro-
+                <!-- page 154 (PDF 176); 1637 page 370 -->
+                blesme: mais il faut auoir soin de choisir tousiours la plus simple, par laquelle il soit possible de le resoudre. Et mesme il est a remarquer, que par les plus simples on ne doit pas seulement entendre celles, qui peuuent le plus aysement estre descrites, ny celles qui rendent la construction, ou la demonstration du Problesme proposé plus facile, mais principalement celles, qui sont du plus simple genre, qui puisse seruir a determiner la quantité qui est cherchée.<!-- Two points follow "cherchée" on PDF 176, the second a speck; read as a full stop. -->
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-moyennes">
+            <title>Exemple touchant l'inuentiõ de plusieurs moyẽnes proprotionelles<!-- As printed: "propro-tionelles" in the margin of PDF 176, for "proportionelles". --></title>
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 370 (PDF 176), between the paragraph above and this one -->
+            <figure xml:id="ch3-figure-instrument">
+                <caption></caption>
+                <image source="ch3-figure-1" width="80%">
+                    <description>
+                        <p>Descartes's instrument of hinged rulers, printed again from Book II. The ruler YZ lies horizontal, carrying the points A, C, E, G and N; the ruler YX rises from Y to the upper right through B and H. Rulers perpendicular to one or the other alternate between them, from B down to C, from C up to D, from D down to E, and so on up to H. A large semicircle on YN passes through H; smaller arcs on YG and YE pass through F and D; the curves AD, AF and AH rise from near A, and dotted lines run from A toward the upper right.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Comme par exemple ie ne croy pas, qu'il y ait aucune façon plus facile, pour trouuer autant de moyennes proportionnelles, qu'on veut, ny dont la demonstration soit plus euidente, que d'y employer les lignes courbes, qui se descriuent par l'instrument XYZ cy dessus expliqué. Car voulant trouuer deux moyennes proportionnelles entre YA &amp; YE, il ne faut que descrire vn cercle, dont le diametre soit YE; &amp; pource que ce cercle coup-
+                <!-- page 157 (PDF 179); 1637 page 371 -->
+                pe la courbe AD au point D, YD est l'vne des moyennes proportionnelles cherchées. Dont la demonstration se voit a l'œil par la seule application de cet instrument sur la ligne YD. car comme YA, ou YB, qui luy est esgale est a YC; ainsi YC est a YD; &amp; YD a YE.
+            </p>
+            <p>
+                Toutdemesme pour trouuer quatre moyennes proportionelles entre YA &amp; YG; ou pour en trouuer six entre YA &amp; YN, il ne faut que tracer le cercle YFG, qui couppant AF au point F, determine la ligne droite YF, qui est l'vne de ces quatre proportionnelles; ou YHN, qui couppant AH au point H, determine YH l'vne des<!-- A mark like an accent stands over the e of "des" on PDF 179; read as a speck. --> six, &amp; ainsi des autres.
+            </p>
+            <p>
+                Mais pourceque la ligne courbe AD est du second genre, &amp; qu'on peut trouuer deux moyenes proportionelles par les sections coniques, qui sont du premier; &amp; aussy pourcequ'on peut trouuer quatre ou six moyenes proportionelles, par des lignes qui ne sont pas de genres<!-- A mark like an accent over the first e of "genres" on PDF 179; read as a speck. --> si composés, que sont AF, &amp; AH, ce seroit vne faute en Geometrie que de les y employer. Et c'est vne faute aussy d'autre costé de se trauailler inutilement a vouloir construire quelque problesme par vn genre de lignes plus simple, que sa nature ne permet.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-nature-equations">
+            <title>De la nature des Equatiõs</title>
+            <p>
+                Or affin que ie puisse icy donner quelques reigles, pour euiter l'vne &amp; l'autre de ces deux fautes, il faut que ie die quelque chose en general de la nature des Equations; c'est a dire des sommes composées de plusieurs termes<!-- A mark like an accent over the e of "ter-" on PDF 179; read as a speck. --> partie connus, &amp; partie inconnus, dont les vns sont esgaux aux autres, ou plutost qui considerés tous ensemble sont esgaux a rien. car ce sera souuent le meilleur de les considerer en cete sorte.
+            </p>
+        </paragraphs>
+
+        <!-- page 158 (PDF 180); 1637 page 372 -->
+        <paragraphs xml:id="ch3-fac-combien-racines">
+            <title>Combien il peut y auoir de racines en chasq; Equatiõ</title>
+            <p>
+                Scachés donc qu'en chasque Equation, autant que<!-- A speck over the u of "que" on PDF 180. --> la quantité inconnue a de dimensions, autant peut il y auoir de diuerses racines, c'est a dire de valeurs de cete quantité. car par exemple si on suppose <m>x</m> esgale a 2; oubien <m>x-2</m> esgal a rien; &amp; derechef <m>x\propto 3</m>; oubien <m>x-3\propto 0</m>; en multipliant ces deux equations<!-- A speck like a grave accent over the o of "equations" on PDF 180. --> <m>x-2\propto 0</m>, &amp; <m>x-3\propto 0</m>, l'vne par l'autre, on aura <m>xx-5x+6\propto 0</m>, oubien <m>xx\propto 5x-6</m>, qui est vne Equation en laquelle la quantité <m>x</m> vaut 2 &amp; tout ensemble vaut 3. Que si derechef on fait <m>x-4\propto 0</m>, &amp; qu'on multiplie cete somme par <m>xx-5x+6\propto 0</m>, on aura <m>x^3-9xx+26x-24\propto 0</m>, qui est vne autre Equation en laquelle <m>x</m> ayant trois dimensions a aussy trois valeurs, qui sont 2, 3, &amp; 4.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-fausses-racines">
+            <title>Quelles sont les fausses racines</title>
+            <p>
+                Mais<!-- The M of "Mais" is broken on PDF 180. --> souuent il arriue, que quelques vnes de ces racines sont <term>fausses</term>, ou <term>moindres que rien</term>. comme si on suppose que <m>x</m> designe aussy le defaut d'vne quantité, qui soit 5, on a <m>x+5\propto 0</m>, qui estant multipliée par <m>x^3-9xx+26x-24\propto 0</m> fait
+                <md>
+                    <mrow>x^4-4x^3-19xx+106x-120\propto 0</mrow>
+                </md>
+                pour vne equation en laquelle il y a quatre racines, a sçauoir trois vrayes qui sont 2, 3, 4, &amp; vne fausse qui est 5.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-diminuer-dimensions">
+            <title>Cõment on peut diminuer le nombre des dimensions d'vne Equation lorsqu'on connoist quelqu'vne de ses racines</title>
+            <p>
+                Et on voit euidemment de cecy, que la somme d'vne equation, qui contient plusieurs racines, peut tousiours estre diuisée par vn binóme composé de la quantité inconnuë, moins la valeur de l'vne des vrayes racines, laquelle que ce soit; ou plus la valeur de l'vne des faussés. Au moyen de quoy on diminue d'autant ses dimensions.
+            </p>
+        </paragraphs>
+
+        <!-- The marginal note at the head of 1637 page 373 (PDF 183) stands beside the continuation -->
+        <!-- of the paragraph that begins on the last line of page 372; the division begins with that paragraph. -->
+        <paragraphs xml:id="ch3-fac-examiner-valeur">
+            <title>Cõment on peut examiner si quelque quantité donnée est la valeur d'vne racine</title>
+            <p>
+                Et reciproquement que si la somme d'vne equation
+                <!-- page 161 (PDF 183); 1637 page 373 -->
+                ne peut estre diuisée par vn binóme composé de la quantité inconnue <m>+</m> ou <m>-</m> quelque autre quantité, cela tesmoigne que cete autre quantité n'est la valeur d'aucune de ses racines. Comme cete derniere
+                <md>
+                    <mrow>x^4-4x^3-19xx+106x-120\propto 0</mrow>
+                </md>
+                peut bien estre diuisée, par <m>x-2</m>, &amp; par <m>x-3</m>, &amp; par <m>x-4</m>, &amp; par <m>x+5</m>; mais non point par <m>x+</m> ou <m>-</m> aucune autre quantité. cequi monstre qu'elle ne peut auoir que les quatre racines 2, 3, 4, &amp; 5.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-combien-vrayes">
+            <title>Combien il peut y auoir de vrayes racines en chasque Equatiõ</title>
+            <p>
+                On connoist aussy de cecy combien il peut y auoir de vrayes racines, &amp; combien de fausses en chasque Equation. A sçauoir il y en peut auoir autant de vrayes, que les signes <m>+</m> &amp; <m>-</m> s'y trouuent de fois estre changés; &amp; autant de fausses qu'il s'y trouue de fois deux signes <m>+</m>, ou deux signes <m>-</m> qui s'entresuiuent. Comme en la derniere, a cause qu'aprés <m>+x^4</m> il y a <m>-4x^3</m>, qui est vn changement du signe <m>+</m> en <m>-</m>, &amp; aprés <m>-19xx</m> il y a <m>+106x</m>, &amp; aprés <m>+106x</m> il y a <m>-120</m> qui sont encore deux autres changemens, on connoist qu'il y a trois vrayes racines; &amp; vne fausse, a cause que les deux signes <m>-</m>, de <m>4x^3</m>, &amp; <m>19xx</m>, s'entresuiuent.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-fausses-vrayes">
+            <title>Cõment on fait que les fausses racines d'vne Equation deuienẽt vrayes, &amp; les vrayes fausses</title>
+            <p>
+                De plus il est aysé de faire en vne mesme Equation, que toutes les racines qui estoient fausses deuienent vrayes, &amp; par mesme moyen que toutes<!-- A speck over the o of "toutes" on PDF 183. --> celles qui estoiẽt vrayes deuienent fausses: a sçauoir en changeant tous les signes <m>+</m> ou <m>-</m> qui sont en la seconde, en la quatriesme, en la sixiesme, ou autres places qui se designent par les nombres pairs, sans changer ceux de la premiere, de la troisiesme, de la cinquiesme &amp; semblables qui se designent par les nombres
+                <!-- page 162 (PDF 184); 1637 page 374 -->
+                impairs. Comme si au lieu de
+                <md>
+                    <mrow>+x^4-4x^3-19xx+106x-120\propto 0</mrow>
+                </md>
+                on escrit
+                <md>
+                    <mrow>+x^4+4x^3-19xx-106x-120\propto 0</mrow>
+                </md>
+                on a vne Equation en laquelle il n'y a qu'vne vraye racine, qui est 5, &amp; trois fausses qui sont 2, 3, &amp; 4.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-augmenter-diminuer">
+            <title>Cõment on peut augmenter ou diminuer les racines d'vne Equation, sans les connoistre</title>
+            <p>
+                Que si sans connoistre la valeur des racines d'vne Equation, on la veut augmenter, ou diminuer de quelque quantité connuë, il ne faut qu'au lieu du terme inconnu en supposer vn autre, qui soit plus ou moins grand de cete mesme quantité, &amp; le substituer par tout en la place du premier.
+            </p>
+            <p>
+                Comme si on veut augmenter de 3 la racine de cete Equation
+                <md>
+                    <mrow>x^4+4x^3-19xx-106x-120\propto 0</mrow>
+                </md>
+                il faut prendre <m>y</m><!-- The y is broken on PDF 184, like a bracket. --> au lieu d'<m>x</m>, &amp; penser que cete quantité <m>y</m> est plus grande qu'<m>x</m> de 3, en sorte que <m>y-3</m> est esgal a <m>x</m>, &amp; au lieu d'<m>xx</m>, il faut mettre le quarré d'<m>y-3</m><!-- A point stands before the 3 on PDF 184; read as a speck. --> qui est <m>yy-6y+9</m> &amp; au lieu d'<m>x^3</m> il faut mettre son cube qui est <m>y^3-9yy+27y-27</m>, &amp; enfin au lieu d'<m>x^4</m> il faut mettre son quarré de quarré qui est <m>y^4-12y^3+54yy-108y+81</m>. Et ainsi descriuant la somme precedente en substituant par tout <m>y</m> au lieu d'<m>x</m> on a
+                <!-- The page sets the sum with a rule under the five rows, the terms aligned by powers. -->
+                <md>
+                    <mrow>\begin{array}{rrrrrl} y^4 \amp -\ 12y^3 \amp +\ 54yy \amp -\ 108y \amp +\ 81 \amp \\ \amp +\ 4y^3 \amp -\ 36yy \amp +\ 108y \amp -\ 108 \amp \\ \amp \amp -\ 19yy \amp +\ 114y \amp -\ 171 \amp \\ \amp \amp \amp -\ 106y \amp +\ 318 \amp \\ \amp \amp \amp \amp -\ 120 \amp \\ \hline y^4 \amp -\ 8y^3 \amp -\ 1yy \amp +\ 8y\,* \amp \amp \propto 0 \end{array}</mrow>
+                </md>
+                <!-- page 165 (PDF 187); 1637 page 375 -->
+                oubien <m>y^3-8yy-1y+8\propto 0</m>.
+                où la vraye racine qui estoit 5 est maintenant 8, a cause du nombre trois qui luy est adiousté.
+            </p>
+            <p>
+                Que si on veut au contraire diminuer de trois la racine de cete mesme Equation, il faut faire <m>y+3\propto x</m> &amp; <m>yy+6y+9\propto xx</m>.<!-- A speck like a comma stands between 6 and y on PDF 187. --> &amp; ainsi des autres de façon qu'au lieu de
+                <md>
+                    <mrow>x^4+4x^3-19xx-106x-120\propto 0</mrow>
+                </md>
+                on met<fn xml:id="ch3-corrected-13">The original prints <m>y_4</m>, the <m>4</m> set low, an apparent misprint for <m>y^4</m>. It is the fourth power of <m>y+3</m>, and the total below begins with <m>y^4</m>.</fn>
+                <md>
+                    <mrow>\begin{array}{rrrrrl} y^4 \amp +\ 12y^3 \amp +\ 54yy \amp +\ 108y \amp +\ 81 \amp \\ \amp +\ 4y^3 \amp +\ 36yy \amp +\ 108y \amp +\ 108 \amp \\ \amp \amp -\ 19yy \amp -\ 114y \amp -\ 171 \amp \\ \amp \amp \amp -\ 106y \amp -\ 318 \amp \\ \amp \amp \amp \amp -\ 120 \amp \\ \hline y^4 \amp +\ 16y^3 \amp +\ 71yy \amp -\ 4y \amp -\ 420 \amp \propto 0. \end{array}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-augmentant-vrayes">
+            <title>Qu'en augmentant les vrayes racines on diminue les fausses, &amp; au contraire</title>
+            <p>
+                Et il est a remarquer qu'en augmentant les vrayes racines d'vne Equation, on diminue les fausses de la mesme quantité; ou au contraire en diminuant les vrayes, on augmente les fausses. Et que si on diminue soit les vnes soit les autres, d'vne quantité qui leur soit esgale, elles deuienent nulles, &amp; que si c'est d'vne quantité qui les surpasse, de vrayes elles deuienent fausses, ou de fausses vrayes. Comme icy en augmentant de 3 la vraye racine qui estoit 5, on a diminué de 3 chascune des fausses, en sorte que celle qui estoit 4 n'est plus qu'1, &amp; celle qui estoit 3 est nulle, &amp; celle qui estoit 2 est deuenue vraye &amp; est 1, a cause que <m>-2+3</m> fait <m>+1</m>. c'est pourquoy en cete Equation <m>y^3-8yy-1y+8\propto 0</m> il ny a plus que 3 racines, entre lesquelles il y en a deux qui sont vrayes,
+                <!-- page 166 (PDF 188); 1637 page 376 -->
+                1, &amp; 8, &amp; vne fausse qui est aussy 1. &amp; en cete autre
+                <md>
+                    <mrow>y^4+16y^3+71yy-4y-420\propto 0</mrow>
+                </md>
+                il n'y en a qu'vne vraye qui est 2, a cause que <m>+5-3</m> fait <m>+2</m>, &amp; trois fausses qui sont 5, 6, &amp; 7.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-oster-second">
+            <title>Cõment on peut oster le second terme d'vne Equation</title>
+            <p>
+                Or par cete façon de changer la valeur des racines sans les connoistre, on peut faire deux choses, qui auront cy aprés quelque vsage: la premiere est qu'on peut tousiours oster le second terme de l'Equation qu'on examine, a sçauoir en diminuant les vrayes racines, de la quantité connuë de ce second terme diuisée par le nombre des dimensions du premier, si l'vn de ces deux termes estant marqué du signe <m>+</m>, l'autre est marqué du signe <m>-</m>; oubien en l'augmentant de la mesme quantité, s'ils ont tous deux le signe <m>+</m>, ou tous deux le signe <m>-</m>. Comme pour oster le second terme de la derniere Equatiõ qui est
+                <md>
+                    <mrow>y^4+16y^3+71yy-4y-420\propto 0</mrow>
+                </md>
+                ayant diuisé 16 par 4, a cause des 4 dimensions du terme <m>y^4</m><fn xml:id="ch3-corrected-14">The original prints <m>y_4</m>, the <m>4</m> set low, an apparent misprint for <m>y^4</m>. The term of four dimensions is <m>y^4</m>, the first term of the equation just above.</fn>, il vient derechef 4, c'est pourquoy ie fais <m>z-4\propto y</m>, &amp; i'escris
+                <md>
+                    <mrow>\begin{array}{rrrrrl} z^4 \amp -\ 16z^3 \amp +\ 96zz \amp -\ 256z \amp +\ 256 \amp \\ \amp +\ 16z^3 \amp -\ 192zz \amp +\ 768z \amp -\ 1024 \amp \\ \amp \amp +\ 71zz \amp -\ 568z \amp +\ 1136 \amp \\ \amp \amp \amp -\ 4z \amp +\ 16 \amp \\ \amp \amp \amp \amp -\ 420 \amp \\ \hline z^4 \amp * \amp -\ 25zz \amp -\ 60z \amp -\ 36 \amp \propto 0. \end{array}</mrow>
+                </md>
+                ou<!-- "ou" without its accent on PDF 188, as printed. --> la vraye racine qui estoit 2, est 6, a cause qu'elle est augmentée de 4; &amp; les fausses qui estoient 5, 6, &amp; 7, ne sont plus que 1, 2, &amp; 3, a cause qu'elles sont diminueés<!-- "diminueés" as printed on PDF 188, the accent on the second e. --> chascune de 4.
+            </p>
+            <p>
+                <!-- page 169 (PDF 191); 1637 page 377 -->
+                Tout de mesme si on veut oster le second terme de
+                <md>
+                    <mrow>x^4-2ax^3\begin{matrix}+2aa\\-cc\end{matrix}xx-2a^3x+a^4\propto 0,</mrow>
+                </md>
+                pourceque diuisant <m>2a</m> par 4 il vient <m>\frac{1}{2}a</m>; il faut faire <m>z+\frac{1}{2}a\propto x</m> &amp; escrire
+                <!-- In the rows of the sum the page writes each coefficient in the column of its power without repeating the power (-cc, -acc, +2a^3, -2a^3), as here. -->
+                <md>
+                    <mrow>\begin{array}{rrrrr} z^4 \amp +\ 2az^3 \amp +\ \frac{3}{2}aazz \amp +\ \frac{1}{2}a^3z \amp +\ \frac{1}{16}a^4 \\ \amp -\ 2az^3 \amp -\ 3aazz \amp -\ \frac{3}{2}a^3z \amp -\ \frac{1}{4}a^4 \\ \amp \amp +\ 2aazz \amp +\ 2a^3 \amp +\ \frac{1}{2}a^4 \\ \amp \amp -\ cc \amp -\ acc \amp -\ \frac{1}{4}aacc \\ \amp \amp \amp -\ 2a^3 \amp -\ a^4 \\ \amp \amp \amp \amp +\ a^4 \\ \hline \end{array}</mrow>
+                    <mrow>z^4\ *\ \begin{matrix}+\frac{1}{2}aa\\-cc\end{matrix}zz\begin{matrix}-a^3\\-acc\end{matrix}z\begin{matrix}+\frac{5}{16}a^4\\-\frac{1}{4}aacc\end{matrix}\propto 0</mrow>
+                </md>
+                <!-- UNREADABLE: PDF 191, the numerator of the fraction before a^3z in the second row is worn to a mark like a question mark; supplied as 3 (the English has -3/2 a^3z). The numerator of the last fraction, -1/4 aacc, is also worn, and its minus carries a dot; read as 1 and a minus. -->
+                &amp; si on trouue aprés la valeur de <m>z</m>, en luy adioustant <m>\frac{1}{2}a</m> on aura celle de <m>x</m>.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-fausses-deuienent-vrayes">
+            <title>Cõment on peut faire que toutes les fausses racines d'vne Equation deuienẽt vrayes, sans que les vrayes deuienẽt fausses</title>
+            <p>
+                La seconde chose, qui aura cy aprés quelque vsage, est, qu'on peut tousiours en augmentant la valeur des vrayes racines, d'vne quantité qui soit plus grande que n'est celle d'aucune des fausses, faire qu'elles deuienent toutes vrayes, en sorte qu'il n'y ait point deux signes <m>+</m>, ou deux signes <m>-</m> qui s'entresuiuent, &amp; outre cela que la quantité connuë du troisiesme terme soit plus grande, que le quarré de la moitié de celle du second. Car encore que cela se face, lorsque ces fausses racines sont inconnuës, il est aysé neanmoins de iuger a peu pré<!-- A point follows "pré" on PDF 191, perhaps a broken s. --> de leur grandeur, &amp; de prendre vne quantité, qui les surpasse d'autant, ou de plus, qu'il n'est requis a cet effect. Comme si on a
+                <!-- page 170 (PDF 192); 1637 page 378 -->
+                <md>
+                    <mrow>x^6+nx^5-6nnx^4+36n^3x^3-216n^4x^2+1296n^5x-7776n^6\propto 0.</mrow>
+                </md>
+                en faisant <m>y-6n\propto x</m>, on trouuera<!-- CORRECTED 16 -->
+                <!-- The page sets each column of coefficients with a right brace before its power, a rule, and the total below. -->
+                <md>
+                    <mrow>\begin{array}{l} y^6\left.\begin{matrix}-36n\\+n\end{matrix}\right\}y^5\left.\begin{matrix}+540nn\\-30nn\\-6nn\end{matrix}\right\}y^4\left.\begin{matrix}-4320n^3\\+360n^3\\+144n^3\\+36n^3\end{matrix}\right\}y^3\left.\begin{matrix}+19440n^4\\-2160n^4\\-1296n^4\\-648n^4\\-216n^4\end{matrix}\right\}yy\left.\begin{matrix}-46656n^5\\+6480n^5\\+5184n^5\\+3888n^5\\+2592n^5\\+1296n^5\end{matrix}\right\}y\begin{matrix}+46656n^6\\-7776n^6\\-7776n^6\\-7776n^6\\-7776n^6\\-7776n^6\end{matrix} \\ \hline y^6-35ny^5+504nny^4-3780n^3y^3+15120n^4y^2-27216n^5y\ *\propto 0. \end{array}</mrow>
+                </md>
+                <!-- The n of the last 1296n^5 is blotted on PDF 192; read as n^5. -->
+                Ou il est manifeste, que <m>504nn</m>, qui est la quantité connuë du troisiesme terme est plus grande, que le quarré de <m>\frac{35}{2}n</m>, qui est la moitié de celle du second. Et il n'y a point de cas, pour lequel la quantité, dont on augmente les vrayes racines, ait besoin a cet effect, d'estre plus grande, a proportion de celles qui sont données, que pour cetuy cy.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-places-remplies">
+            <title>Cõment on fait que toutes les places d'vne Equation soient remplies</title>
+            <p>
+                Mais a cause que le dernier terme s'y trouue nul, si on ne desire pas que cela soit, il faut encore augmenter tant soit peu la valeur des racines; Et ce ne sçauroit estre de si peu, que ce ne soit assés pour cet effect. Non plus que lorsqu'on veut accroistre le nombre des dimensions de quelque Equation, &amp; faire que toutes les places de ses termes soient remplies. Comme si au lieu de <m>x^5\ *\,*\,*\,*-6\propto 0</m><fn xml:id="ch3-reading-1">The original prints <m>-6</m>, perhaps a misprint for <m>-b</m>. The same equation is written <m>x^5\ *\ *\ *\ *-b\propto 0</m> two lines below, and its sixth-degree form has <m>-bx</m>. <url href="https://github.com/Porism-library/descartes-geometry-1925/issues/11" visual="the question on GitHub">See the question on GitHub</url></fn>, on veut auoir vne Equation, en laquelle la quantité inconnue ait six dimensions, &amp; dont aucun des termes ne soit nul, il faut premierement pour
+                <md>
+                    <mrow>x^5\ *\ \ *\ \ *\ \ *-b\propto 0 \text{ escrire}</mrow>
+                    <mrow>x^6\ *\ \ *\ \ *\ \ *-bx\ *\propto 0</mrow>
+                </md>
+                <!-- The 5 of x^5 in the first line stands low on PDF 192, like a subscript (an old-style figure that descends); read as the exponent. -->
+                puis ayant fait <m>y-a\propto x</m>, on aura
+                <md>
+                    <mrow>y^6-6ay^5+15aay^4-20a^3y^3+15a^4yy\begin{matrix}-6a^5y \amp +a^6\\-by \amp +ab\end{matrix}\propto 0</mrow>
+                </md>
+                <!-- On PDF 192 the 3 of 20a^3 stands low, like a subscript (an old-style figure that descends), read as the exponent; the exponent of 6a^5 is worn, read as 5. -->
+                Qu il est manifeste que tant petite que la quantité <m>a</m> soit
+                <!-- page 173 (PDF 195); 1637 page 379 -->
+                supposée toutes les places de l'Equation ne laissent pas d'estre remplies.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-multiplier-diuiser">
+            <title>Commẽt on peut multiplier ou diuiser les racines sans les connoistre</title>
+            <p>
+                De plus on peut, sans connoistre la valeur des vrayes racines d'vne Equation, les multiplier, ou diuiser toutes, par telle quantité connuë qu on veut. Cequi se fait en supposant que la quantité inconnuë estant multipliée, ou diuisée, par celle qui doit multiplier, ou diuiser les racines, est esgale a quelque autre. Puis multipliant, ou diuisant la quantité connuë du second terme, par cete mesme qui doit multiplier, ou diuiser les racines; &amp; par son quarré, celle du troisiesme; &amp; par son cube, celle du quatriesme; &amp; ainsi iusques au dernier.
+            </p>
+        </paragraphs>
+
+        <!-- The marginal note stands beside the sentence "Ce qui peut seruir ..." in the middle of the paragraph above; the paragraph is split there. -->
+        <paragraphs xml:id="ch3-fac-nombres-rompus">
+            <title>Cõment on reduist les nombres rompus d'vne Equation a des entiers</title>
+            <p>
+                Ce qui peut seruir pour reduire a des nombres entiers &amp; rationaux, les fractions, ou souuent aussy les nombres sours, qui se trouuent dans les termes des Equations. Comme si on a
+                <md>
+                    <mrow>x^3-\sqrt{3}\,xx+\frac{26}{27}x-\frac{8}{27\sqrt{3}}\propto 0,</mrow>
+                </md>
+                <!-- The 3 of x^3 stands low on PDF 195 (an old-style figure that descends); read as the exponent. -->
+                &amp; qu'on veuille en auoir vne autre en sa place, dont tous les termes s'expriment par des nombres rationaux; il faut supposer <m>y\propto x\sqrt{3}</m>, &amp; multiplier par <m>\sqrt{3}</m> la quantité connuë du second terme, qui est aussy <m>\sqrt{3}</m>, &amp; par son quarré qui est 3 celle du troisiesme qui est <m>\frac{26}{27}</m>, &amp; par son cube qui est <m>3\sqrt{3}</m> celle du dernier, qui est <m>\frac{8}{27\sqrt{3}}</m>, ce qui fait
+                <md>
+                    <mrow>y^3-3yy+\frac{26}{9}y-\frac{8}{9}\propto 0</mrow>
+                </md>
+                Puis si on en veut auoir encore vne autre en la place de celle cy, dont les quantités connuës ne s'expriment que par des nombres entiers; il faut supposer <m>z\propto 3y</m>, &amp; multipliant 3 par 3, <m>\frac{26}{9}</m> par 9, &amp; <m>\frac{8}{9}</m> par 27 on trouue
+                <m>z^3-9zz+26z-24\propto 0</m>, où les racines estant 2, 3, &amp; 4, on connoist de là que celles de l'autre d'auparauant
+                <!-- page 174 (PDF 196); 1637 page 380 -->
+                estoient <m>\frac{2}{3}</m>, 1, &amp; <m>\frac{4}{3}</m>, &amp; que celles de la premiere estoient <m>\frac{2}{9}\sqrt{3}</m>, <m>\frac{1}{3}\sqrt{3}</m>, &amp; <m>\frac{4}{9}\sqrt{3}</m>.<!-- The numerators of the first 2/3 and of 2/9 are worn on PDF 196; read as 2. -->
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-rendre-quantite">
+            <title>Cõment on rend la quantité connuë de l'vn des termes d'vne Equation esgale a telle autre qu'on veut</title>
+            <p>
+                Cete operation peut aussy seruir pour rendre la quantité connuë de quelqu'un des termes de l'Equatiõ esgale a quelque autre donnée, comme si ayant
+                <md>
+                    <mrow>x^3\ *\ -bbx+c^3\propto 0</mrow>
+                </md>
+                <!-- The final 0 of the display is worn on PDF 196, like an a; read as 0. -->
+                On veut auoir en sa place vne autre Equation, en laquelle la quantité connuë, du terme qui occupe la troisiesme place, a sçauoir celle qui est icy <m>bb</m>, soit <m>3aa</m>, il faut supposer <m>y\propto x\sqrt{\frac{3aa}{bb}}</m>; puis escrire <m>y^3\ *\ -3aay+\frac{3a^3c^3}{b^3}\sqrt{3}\propto 0</m>.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-reelles-imaginaires">
+            <title>Que les racines, tant vrayes que fausses peuuent estre reelles ou imaginaires</title>
+            <p>
+                Au reste tant les vrayes racines que les fausses ne sont pas tousiours reelles; mais quelquefois seulement <term>imaginaires</term>; c'est a dire qu'on peut bien tousiours en imaginer autant que iay dit en chasque Equation; mais qu'il n'y a quelquefois aucune quantité, qui corresponde a celles qu'on imagine. comme encore qu'on en puisse imaginer trois en celle cy, <m>x^3-6xx+13x-10\propto 0</m>, il n'y en a toutefois qu'vne reelle, qui est 2, &amp; pour les deux autres, quoy qu'on les augmente, ou diminue, ou multiplie en la façon que ie viens d'expliquer, on ne sçauroit les rendre autres qu'imaginaires.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-reduction-cubiques">
+            <title>La reduction des Equatiõs cubiques lorsque le problesme est plan<!-- The first e of "reduction" in the margin of PDF 196 is damaged. --></title>
+            <p>
+                Or quand pour trouuer la construction de quelque problesme, on vient a vne Equation, en laquelle la quantité inconnuë a trois dimensions; premierement si les quantités connuës, qui y sont, contienent quelques nombres rompus, il les faut reduire a d'autres entiers, par la multiplication tantost expliquée; Et s'ils en contienent de sours, il faut aussy les reduire a d'autres rationaux, autant qu'il sera possible, tant par cete mesme mul-
+                <!-- page 177 (PDF 199); 1637 page 381 -->
+                tiplication, que par diuers autres moyens, qui sont assés faciles a trouuer. Puis examinant par ordre toutes les quantités, qui peuuent diuiser sans fraction le dernier terme, il faut voir, si quelqu'vne d'elles, iointe auec la quantité inconnuë par le signe <m>+</m> ou <m>-</m>, peut composer vn binome, qui diuise toute la somme; &amp; si cela est le Problesme est plan, c'est a dire il peut estre construit auec la reigle &amp; de compas; Car oubien la quantité connuë de ce binosme est la racine cherchée; oubien l'Equation estant diuisée par luy, se reduist a deux dimensions, en sorte qu'on en peut trouuer aprés la racine, par ce qui a esté dit au premier liure.
+            </p>
+            <p>
+                Par exemple si on a
+                <md>
+                    <mrow>y^6-8y^4-124y^2-64\propto 0.</mrow>
+                </md>
+                le dernier terme, qui est 64, peut estre diuisé sans fraction par 1, 2, 4, 8, 16, 32, &amp; 64; C'est pourquoy il faut examiner par ordre si cete Equation ne peut point estre diuisée par quelqu'vn des binomes, <m>yy-1</m> ou <m>yy+1</m>, <m>yy-2</m> ou <m>yy+2</m>, <m>yy-4</m> &amp;c. &amp; on trouue qu'elle peut l'estre par <m>yy-16</m>, en cete sorte.
+                <!-- The page underlines some terms of the second and third rows, sets the divisor -16 under a short rule to the right of the second row, and draws a rule above the quotient. -->
+                <md>
+                    <mrow>\begin{array}{rrrrl} +\ y^6 \amp -\ 8y^4 \amp -\ 124yy \amp -\ 64\propto 0 \amp \\ -\ 1y^6 \amp \underline{-\ 8y^4} \amp \underline{-\ 4yy} \amp \amp \overline{-\ 16} \\ 0 \amp -\ \underline{16y^4} \amp -\ \underline{12}8yy \amp \amp \\ \amp 16 \amp 16 \amp \amp \\ \hline +\amp y^4+\ \amp 8yy \amp +\ 4\propto 0. \amp \end{array}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-diuiser-binome">
+            <title>La facon de diuiser vne Equation par vn binome qui contiẽt sa racine</title>
+            <p>
+                Ie commence par le dernier terme, &amp; diuise <m>-64</m> par <m>-16</m>, ce qui fait <m>+4</m>, que i'escris dans le quotient, puis ie multiplie <m>+4</m> par <m>+yy</m>, ce qui fait <m>+4yy</m>; c'est pourquoy i'escris <m>-4yy</m> en la somme, qu'il faut diuiser. car il y
+                <!-- page 178 (PDF 200); 1637 page 382 -->
+                faut tousiours escrire le signe <m>+</m> ou <m>-</m> tout contraire a celuy que produist la multiplication. &amp; ioignant <m>-124yy</m> auec <m>-4yy</m>, iay <m>-128yy</m>, que ie diuise derechef par <m>-16</m>, &amp; iay <m>+8yy</m>, pour mettre dans le quotient &amp; en le multipliant par <m>yy</m>, iay <m>-8y^4</m>, pour ioindre auec le terme qu'il faut diuiser, qui est aussy <m>-8y^4</m>, &amp; ces deux ensemble font <m>-16y^4</m>, que ie diuise par <m>-16</m>, ce qui fait <m>+1y^4</m> pour le quotient, &amp; <m>-1y^6</m><fn xml:id="ch3-corrected-15">The original prints <m>-1y_6</m>, the <m>6</m> set low, an apparent misprint for <m>-1y^6</m>. It is joined with <m>+1y^6</m> to make 0.</fn> pour ioindre auec <m>+1y^6</m>, cequi fait 0, &amp; monstre que la diuision est acheuée. Mais s'il estoit resté quelque quantité, oubien qu'on n'eust pû diuiser sans fraction quelqu'vn des termes precedens, on eust par la reconnu, quelle ne pouuoit estre faite.
+            </p>
+            <p>
+                Tout de mesme si on a <m>y^6\begin{matrix}+aa\\-2cc\end{matrix}y^4\begin{matrix}-a^4\\+c^4\end{matrix}yy\begin{matrix}-a^6\\-2a^4cc\\-aac^4\end{matrix}\propto 0</m>.
+                le dernier terme se peut diuiser sans fraction par <m>a</m>, <m>aa</m>, <m>aa+cc</m>, <m>a^3+acc</m>, &amp; semblables. Mais il n'y en a que deux qu'on ait besoin de considerer, a sçauoir <m>aa</m> &amp; <m>aa+cc</m>; car les autres donnant plus ou moins de dimensions dans le quotient, qu'il n'y en a en la quantité connuë du penultiesme terme, empescheroient que la diuision ne s'y pûst faire. Et notés, que ie ne conte icy les dimensions d'<m>y^6</m>, que pour trois, a cause qu'il ny a point d'<m>y^5</m>, ny d'<m>y^3</m>, ny d'<m>y</m> en toute la somme. Or en examinant le binóme <m>yy-aa-cc\propto 0</m><!-- The second minus sign is worn on PDF 200, like an equals sign; read as minus. -->, on trouue que la diuision se peut faire par luy en cete sorte.
+                <!-- The page underlines the second row term by term, sets the divisor -aa-cc under a rule to its right, writes the remainders -aacc and -aa-cc under a rule, and draws a rule above the quotient. A dot stands under the y of the second row. -->
+                <md>
+                    <mrow>\begin{array}{l} +y^6\begin{matrix}+aa\\-2cc\end{matrix}y^4\begin{matrix}-a^4\\+c^4\end{matrix}yy\begin{matrix}-a^6\\-2a^4cc\\-aac^4\end{matrix}\propto 0, \\ \underline{-y^6}\ \begin{matrix}-2aa\\ \underline{+cc}\end{matrix}\quad\begin{matrix}-a^4\\ \underline{-aacc}\end{matrix}\quad \overline{-aa-cc} \\ \qquad -aacc\quad -aa-cc \\ \hline \qquad +y^4\begin{matrix}+2aa\\-cc\end{matrix}yy\begin{matrix}+a^4\\+aacc\end{matrix}\propto 0. \end{array}</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 181 (PDF 203); 1637 page 383 -->
+                Ce qui monstre que la racine cherchée est <m>aa+cc</m>. Et la preuue en est aysée a faire par la multiplication.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-problesmes-solides">
+            <title>Quels problesmes sont solides, lorsque l'Equation est cubique</title>
+            <p>
+                Mais lorsqu'on ne trouue aucun binóme, qui puisse ainsi diuiser toute la somme de l'Equation proposée, il est certain que le Problesme qui en depend est solide. Et ce n'est pas vne moindre faute aprés cela, de tascher a le construire sans y employer que des cercles &amp; des lignes droites, que ce seroit d'employer des sections coniques a construire ceux ausquels on n'a besoin que de cercles. car enfin tout ce qui tesmoigne quelque ignorance s'appele faute.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-quatre-dimensions">
+            <title>La reduction des Equations qui ont quatre dimẽsions, lorsque le problesme est plan. Et quels sont ceux qui sont solides</title>
+            <p>
+                Que si on a vne Equation dont la quantité inconnuë ait quatre dimensions, il faut en mesme façon, aprés en auoir osté les nombres sours, &amp; rompus, s'il y en a, voir si on pourra trouuer quelque binóme, qui diuise toute la somme, en le composant de l'vne des quantités, qui diuisent sans fraction le dernier terme. Et si on en trouue vn, oubien la quantité connuë de ce binóme est la racine cherchée; ou<fn xml:id="ch3-corrected-16">The original prints <q>on</q>, an apparent typo for <q>ou</q>.</fn> du moins aprés cete diuision, il ne reste en l'Equation, que trois dimensions, en suite dequoy il faut derechef l'examiner en la mesme sorte. Mais lorsqu'il ne se trouue point de tel binóme, il faut en augmentant, ou diminuant la valeur de la racine, oster le second terme de la somme, en la façon tantost expliquée. Et aprés la reduire a vne autre, qui ne contiene que trois dimensions. Cequi se fait en cete sorte.
+                <md>
+                    <mrow>\text{Au lieu de } +x^4\ *\ .\,pxx\ .\,qx\ .\,r\propto 0,</mrow>
+                    <mrow>\text{il faut escrire } +y^6\,.\,2py^4\begin{matrix}+pp\\.\,4r\end{matrix}yy-qq\propto 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Et pour les signes <m>+</m> ou <m>-</m> que iay omis, s'il y a
+                <!-- page 182 (PDF 204); 1637 page 384 -->
+                eu <m>+p</m> en la precedente Equation, il faut mettre en cellecy <m>+2p</m>, ou s'il y a eu <m>-p</m>, il faut mettre <m>-2p</m>. &amp; au contraire s'il y a eu <m>+r</m>, il faut mettre <m>-4r</m>, ou s'il y a eu <m>-r</m>, il faut mettre <m>+4r</m>. &amp; soit qu'il y ait eu <m>+q</m>, ou <m>-q</m>, il faut tousiours mettre <m>-qq</m>, &amp; <m>+pp</m>. au moins si on suppose que <m>x^4</m>, &amp; <m>y^6</m> sont marqués du signes <m>+</m>, car ce seroit tout le contraire si on y supposoit le signe <m>-</m>.
+            </p>
+            <p>
+                Par exemple si on a <m>+x^4\ *-4xx-8x+35\propto 0</m> il faut escrire en son lieu <m>y^6-8y^4-124yy-64\propto 0</m>. car la quantité que iay, nommée <m>p</m> estant <m>-4</m>, il faut mettre <m>-8y^4</m> pour <m>2py^4</m>. &amp; celle, que iay nommée <m>r</m> estant 35, il faut mettre <m>\begin{matrix}+16\\-140\end{matrix}yy</m>, c'est a dire <m>-124yy</m>, au lieu de <m>\begin{matrix}+pp\\-4r\end{matrix}yy</m>. &amp; enfin <m>q</m> estant 8, il faut mettre <m>-64</m>, pour <m>-qq</m>. Toutdemesme au lieu de <m>+x^4\ *-17xx-20x-6\propto 0</m>. il faut escrire <m>+y^6-34y^4+313yy-400\propto 0</m>. Car 34 est double de 17, &amp; 313 en est le quarré ioint au quadruple de 6, &amp; 400 est le quarré de 20.
+            </p>
+            <p>
+                Tout de mesme aussy au lieu de
+                <md>
+                    <mrow>+z^4\ *\ \begin{matrix}+\frac{1}{2}aa\\-cc\end{matrix}zz\begin{matrix}-a^3\\-acc\end{matrix}z\begin{matrix}+\frac{5}{16}a^4\\-\frac{1}{4}aacc\end{matrix}\propto 0,</mrow>
+                </md>
+                <!-- The star after z^4 is printed on PDF 204 as a dot, perhaps a broken star; written as the star Descartes uses for a missing term. -->
+                Il faut escrire<!-- CORRECTED 20 -->
+                <md>
+                    <mrow>y^6\begin{matrix}+aa\\-2cc\end{matrix}y\begin{matrix}-a^4\\+c^4\end{matrix}yy\begin{matrix}-a^6\\-2a^4cc\\-aac^4\end{matrix}\propto 0.</mrow>
+                </md>
+                <!-- A stroke stands under y^6 on PDF 204. -->
+                Car <m>p</m> est <m>+\frac{1}{2}aa-cc</m>, &amp; <m>pp</m>, est <m>\frac{1}{4}a^4-aacc+c^4</m>, &amp; <m>4r</m> est <m>-\frac{5}{4}a^4+aacc</m>, &amp; enfin <m>-qq</m> est <m>-a^6-2a^4cc-aac^4</m>.
+            </p>
+            <p>
+                Aprés que l'Equation est ainsi reduite a trois dimensions, il faut chercher la valeur d'<m>yy</m> par la methode desia expliquée; Et si celle ne peut estre trouuée, on n'a point
+                <!-- page 185 (PDF 207); 1637 page 385 -->
+                besoin de passer outre; car il suit de là infalliblement, que le problesme est solide. Mais si on la trouue, on peut diuiser par son moyen la precedente Equation en deux autres<fn xml:id="ch3-corrected-17">The original prints <q>antres</q>, an apparent typo for <q>autres</q>.</fn>, en chascune desquelles la quantité inconnuë n'aura que deux dimensions, &amp; dont les racines seront les mesmes que les sienes. A sçauoir, au lieu de
+                <md>
+                    <mrow>+x^4\ *\,.\,pxx\,.\,qx\,.\,r\propto 0,</mrow>
+                </md>
+                il faut escrire ces deux autres
+                <md>
+                    <mrow>+xx-yx+\frac{1}{2}yy\,.\,\frac{1}{2}p\,.\,\frac{q}{2y}\propto 0, \text{ \&amp;}</mrow>
+                    <mrow>+xx+yx+\frac{1}{2}yy\,.\,\frac{1}{2}p\,.\,\frac{q}{2y}\propto 0.</mrow>
+                </md>
+                <!-- The bar of q/2y in the first line is faint on PDF 207. -->
+            </p>
+            <p>
+                Et pour les signes <m>+</m> &amp; <m>-</m> que iay omis, s'il y a <m>+p</m> en l'Equation precedente, il faut mettre <m>+\frac{1}{2}p</m> en chascune de celles cy; &amp; <m>-\frac{1}{2}p</m>, s'il y a en l'autre <m>-p</m>. Mais<!-- The M is broken on PDF 207. --> il faut mettre <m>+\frac{q}{2y}</m>, en celle où il y a <m>-yx</m>; &amp; <m>-\frac{q}{2y}</m>, en celle où il y a <m>+yx</m>, lorsqu'il y a <m>+q</m> en la premiere. Et au contraire s'il y a <m>-q</m>, il faut mettre <m>-\frac{q}{2y}</m>, en celle où il y a <m>-yx</m>; &amp; <m>+\frac{q}{2y}</m>, en celle où il y a <m>+yx</m>. En suite dequoy il est aysé de connoistre toutes les racines de l'Equation proposée, &amp; par consequent de construire le problesme, dont elle contient la solution, sans y employer que des cercles, &amp; des lignes droites.
+            </p>
+            <p>
+                Par exemple a cause que faisant <m>y^6-34y^4+313yy-400\propto 0</m>, pour <m>x^4\ *-17xx-20x-6\propto 0</m><fn xml:id="ch3-corrected-18">The original prints <m>x_4</m>, the <m>4</m> set low, an apparent misprint for <m>x^4</m>. It is the quartic <m>x^4-17x^2-20x-6=0</m>, written with <m>x^4</m> a line below.</fn>, on trouue que <m>yy</m> est 16, on doit<!-- The t of "doit" is broken on PDF 207, like an i. --> au lieu de cete Equation <m>+x^4\ *-17xx-20x-6\propto 0</m><fn xml:id="ch3-corrected-19">The original prints <m>-20x</m> twice, an apparent misprint for <m>-20x</m> once. It is the equation of the line above, which has one term <m>-20x</m>; with <m>q=20</m> the factors <m>xx-4x-3</m> and <m>xx+4x+2</m> that follow multiply to it.</fn>, escrire ces deux
+                <!-- page 186 (PDF 208); 1637 page 386 -->
+                autres <m>+xx-4x-3\propto 0</m>. Et <m>+xx+4x+2\propto 0</m>. car <m>y</m> est 4, <m>\frac{1}{2}yy</m> est 8, <m>p</m> est 17, &amp; <m>q</m> est 20, de façonque <m>+\frac{1}{2}yy-\frac{1}{2}p-\frac{q}{2y}</m> fait <m>-3</m>, &amp; <m>+\frac{1}{2}yy-\frac{1}{2}p+\frac{q}{2y}</m> fait <m>+2</m>. Et tirant les racines de ces deux Equations, on trouue toutes les mesmes, que si on les tiroit de celle où est <m>x^4</m>, a sçauoir on en trouue vne vraye, qui est <m>\sqrt{7}+2</m>, &amp; trois fausses, qui sont <m>\sqrt{7}-2</m>, <m>2+\sqrt{2}</m>, &amp; <m>2-\sqrt{2}</m>.
+                Ainsi ayant <m>x^4-4xx-8x+35\propto 0</m>, pourceque la racine de <m>y^6-8y^4-124yy-64\propto 0</m><fn xml:id="ch3-corrected-20">The original prints <m>+64</m>, an apparent misprint for <m>-64</m>. This is the equation found on pages 382 and 384 for <m>x^4-4xx-8x+35\propto 0</m>, whose last term is <m>-qq=-64</m>.</fn>, est derechef 16, il faut escrire
+                <md>
+                    <mrow>xx-4x+5\propto 0, \text{ \&amp; } xx+4x+7\propto 0.</mrow>
+                </md>
+                Car icy <m>+\frac{1}{2}yy-\frac{1}{2}p-\frac{q}{2y}</m> fait 5, &amp; <m>+\frac{1}{2}yy-\frac{1}{2}p+\frac{q}{2y}</m> fait 7. Et pourcequ'on ne trouue aucune racine, ny vraye, ny fausse, en ces deux dernieres Equations, on connoist de là que les quatre de l'Equation dont elles procedent sont imaginaires; &amp; que le Problesme, pour lequel on l'a trouuée, est plan de sa nature; mais qu'il ne sçauroit en aucune façon estre construit, a cause que les quantités données ne peuuent se ioindre.
+            </p>
+            <p>
+                Tout de mesme ayant
+                <md>
+                    <mrow>z^4\ *\ \left.\begin{matrix}+\frac{1}{2}aa\\-cc\end{matrix}\right\}zz\left.\begin{matrix}-a^3\\-acc\end{matrix}\right\}z\begin{matrix}+\frac{5}{16}a^4\\-\frac{1}{4}aacc\end{matrix}\propto 0,</mrow>
+                </md>
+                pourcequ'on trouue <m>aa+cc</m> pour <m>yy</m>, il faut escrire
+                <md>
+                    <mrow>zz-\sqrt{aa+cc}\,z+\frac{3}{4}aa-\frac{1}{2}a\sqrt{aa+cc}\propto 0, \text{ \&amp;}</mrow>
+                    <mrow>zz+\sqrt{aa+cc}\,z+\frac{3}{4}aa+\frac{1}{2}a\sqrt{aa+cc}\propto 0.</mrow>
+                </md>
+                Car <m>y</m> est <m>\sqrt{aa+cc}</m>, &amp; <m>+\frac{1}{2}yy+\frac{1}{2}p</m> est <m>\frac{3}{4}aa</m>, &amp; <m>\frac{q}{2y}</m> est <m>\frac{1}{2}a\sqrt{aa+cc}</m>.
+                <!-- UNREADABLE: PDF 208, the numerator of each of the three fractions before aa (twice in the two equations, once after "est") is worn (at 800 dpi only a hook remains; at 150 dpi it looks like a 2); supplied as 3, as the English (PDF 209) has 3/4. -->
+                D'où on connoist que la valeur de <m>z</m>
+                <!-- page 189 (PDF 211); 1637 page 387 -->
+                est <m>\frac{1}{2}\sqrt{aa+cc}+\sqrt{-\frac{1}{2}aa+\frac{1}{4}cc+\frac{1}{2}a\sqrt{aa+cc}}</m>, oubien <m>\frac{1}{2}\sqrt{aa+cc}-\sqrt{-\frac{1}{2}aa+\frac{1}{4}cc+\frac{1}{2}a\sqrt{aa+cc}}</m>. Et pourceque nous auions fait cy dessus <m>z+\frac{1}{2}a\propto x</m>, nous apprenons que la quantité <m>x</m>, pour la connoissance de laquelle nous auons fait toutes ces operations, est
+                <md>
+                    <mrow>+\frac{1}{2}a+\sqrt{\frac{1}{4}aa+\frac{1}{4}cc}-\sqrt{\frac{1}{4}cc-\frac{1}{2}aa+\frac{1}{2}a\sqrt{aa+cc}}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-exemple-reductions">
+            <title>Exemple de l'vsage de ces reductions</title>
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 387 (PDF 211), above the paragraph beside which this marginal note stands -->
+            <figure xml:id="ch3-figure-pappus-square">
+                <caption></caption>
+                <image source="ch3-figure-2" width="55%">
+                    <description>
+                        <p>Pappus's problem of the square. The square has A at the upper left, C at the upper right, B at the lower left and D at the lower right. The side BA is continued up to N, and BD is continued to the right, dotted, to G. A semicircle on the diameter BG rises from B, passes above the square, and comes down through E to G; the dotted line from C to the right meets it at E. A straight line from E runs down to the left, crossing CD at F, and continues dotted to B; a dotted diagonal joins N to D.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Mais affiñ<!-- A mark like a tilde over the n of "affin" on PDF 211. --> qu'on puisse mieux connoistre l'vtilité de cete reigle il faut que ie l'applique a quelq; Problesme.
+            </p>
+            <p>
+                Si le quarré AD, &amp; la ligne BN estant donnés, il faut prolonger le costé AC iusques a E, en sorte qu'EF, tirée d'E vers B, soit esgale a NB. On apprent de Pappus, qu'ayant premierement prolongé BD iusques à G, en sorte que DG soit esgale à DN, &amp; ayant descrit vn cercle dont le diametre soit BG, si on prolonge la ligne droite AC, elle rencontrera la circonference de ce cercle au point E, qu'on demandoit. Mais pour ceux qui ne sçauroiẽt<fn xml:id="ch3-corrected-21">The original prints <q>sçauroiet</q>, an apparent typo for <q>sçauroiẽt</q>.</fn> point cete cõstruction elle seroit assés difficile à rencõtrer, &amp; en la cherchãt par la methode icy proposée, ils ne s'auiseroiẽt iamais de prẽdre DG pour la quãtité inconnuë, mais plutost CF, ou FD, a cause que ce
+                <!-- page 190 (PDF 212); 1637 page 388 -->
+                sont elles qui conduisent le plus aysement a l'Equatiõ: &amp; lors ils en trouueroiẽt vne qui ne seroit pas facile a demesler, sans la reigle que ie viens d'expliquer. Car posant <m>a</m> pour BD ou CD, &amp; <m>c</m> pour EF, &amp; <m>x</m> pour DF, on a <m>\mathrm{CF}\propto a-x</m>, &amp; cõme CF ou <m>a-x</m>, est à FE ou <m>c</m>, ainsi FD ou <m>x</m>, est a BF, qui par consequent est <m>\frac{cx}{a-x}</m>. Puis a cause du triangle rectangle BDF, dont les costés sont l'vn <m>x</m> &amp; l'autre <m>a</m>, leurs quarrés, qui sont <m>xx+aa</m>, sont esgaux a celuy de la baze; qui est <m>\frac{ccxx}{xx-2ax+aa}</m>, de façon que multipliant le tout par <m>xx-2ax+aa</m>, on trouue que l'Equation est <m>x^4-2ax^3+2aaxx-2a^3x+a^4\propto ccxx</m>, oubien <m>x^4-2ax^3\begin{matrix}+2aa\\-cc\end{matrix}xx-2a^3x+a^4\propto 0</m>. Et on connoist par les reigles precedentes, que sa racine, qui est la longeur de la ligne DF, est <m>\frac{1}{2}a+\sqrt{\frac{1}{4}aa+\frac{1}{4}cc}-\sqrt{\frac{1}{4}cc-\frac{1}{2}aa+\frac{1}{2}a\sqrt{aa+cc}}</m>.
+            </p>
+            <p>
+                Que si on posoit BF, ou CE, ou BE pour la quantité inconnuë, on viendroit derechef à vne Equation, en laquelle il y auroit 4 dimensions, mais qui seroit plus aysée a démesler, &amp; on y viendroit assés aysement; au lieu que si c'estoit DG qu'on supposast, on viendroit beaucoup plus difficilement a l'Equation, mais aussy elle seroit tres simple. Ceque ie mets icy pour vous auertir, que lorsque le Problesme proposé n'est point solide, si en le cherchant par vn chemin on vient a vne Equation fort composée, on peut ordinairement venir a vne plus simple, en le cherchant par vn autre.
+            </p>
+            <p>
+                Ie pourrois encore aiouster diuerses reigles pour démesler les Equations, qui vont au Cube, ou au Quarre
+                <!-- page 193 (PDF 215); 1637 page 389 -->
+                de quarré, mais elles seroient superfluës; car lorsque les Problesmes sont plans, on en peut tousiours trouuer la construction par celles cy.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-regle-generale">
+            <title>Regle generale pour reduire les Equatiõs qui passent le quarré de quarré</title>
+            <p>
+                Ie pourrois aussy en adiouster d autres pour les Equations qui montent iusques au sursolide, ou au Quarré de cube, ou au delà, mais i'ayme mieux les comprendre toutes en vne, &amp; dire en general, que lorsqu'on a tasché de les reduire a mesme forme, que celles d'autant de dimensions, qui vienent de la multiplication de deux autres qui en ont moins, &amp; qu'ayant dénombré tous les moyens, par lesquels cete multiplication est possible, la chose n'a pû succeder par aucun, on doit s'assurer qu'elles ne sçauroient estre reduites a de plus simples. En sorte que si la quantité inconnuë a 3 ou<fn xml:id="ch3-corrected-22">The original prints <q>on</q> in <q>3 on 4</q>, an apparent typo for <q>ou</q>.</fn> 4 dimensions, le Problesme pour lequel on la cherche est solide; &amp; si elle en a 5, ou<fn xml:id="ch3-corrected-23">The original prints <q>on</q> in <q>5, on 6</q>, an apparent typo for <q>ou</q>.</fn> 6, il est d'vn degré plus composé; &amp; ainsi des autres.
+            </p>
+            <p>
+                Au reste i'ay omis icy les demonstrations de la plus part de ce que iay dit a cause qu'elles m'ont semblé si faciles, que pourvûque vous preniés la peine d'examiner methodiquement si iay failly, elles se presenteront a vous d'elles mesme: &amp; il sera plus vtile de les apprendre en cete façon, qu'en les lisant.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-facon-generale">
+            <title>Facon generale pour construire tous les problesmes solides, reduits a vne Equatiõ de trois ou quatre dimensions</title>
+            <p>
+                Or quand on est assuré, que le Problesme proposé est solide, soit que l'Equation par laquelle on le cherche monte au quarré de quarré, soit qu elle ne monte que iusques au cube, on peut tousiours en trouuer la racine par l'vne des trois sections coniques, laquelle que ce soit ou mesme par quelque partie de l'vne d'elles, tant petite qu'elle puisse estre; en ne se seruãt au reste que de lignes droites, &amp; de cercles. Mais ie me contenteray icy de
+                <!-- page 194 (PDF 216); 1637 page 390 -->
+                donner vne reigle generale pour les trouuer toutes par le moyen d'vne Parabole, a cause qu'elle est en quelque façon la plus simple.
+            </p>
+            <p>
+                Premierement il faut oster le second terme de l'Equation proposée, s'il n'est desia nul, &amp; ainsi la reduire à telle forme, <m>z^3\propto *\,.\,apz\,.\,aaq</m>, si la quantité inconnuë n'a que trois dimensions; oubien à telle, <m>z^4\propto *\,.\,apzz\,.\,aaqz\,.\,a^3r</m>, si elle en a quatre; oubien en prenant <m>a</m> pour l'vnité, à telle, <m>z^3\propto *\,.\,pz\,.\,q</m>, &amp; à telle <m>z^4\propto *\,.\,pzz\,.\,qz\,.\,r</m>.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 390 (PDF 216), below the paragraph above; the English refers to it and the next as "pages 194-198". -->
+            <figure xml:id="ch3-figure-parabola-cubic">
+                <caption></caption>
+                <image source="ch3-figure-3" width="50%">
+                    <description>
+                        <p>The construction of the roots of a cubic or quartic by a parabola and a circle. At the top, four short segments labelled a, p, q and r give the lengths. Below, a parabola FAG opens downward from its vertex A, its axis a vertical line through A, C, D, K and L. A large circle about the centre E, which stands to the left of D with ED horizontal, cuts the parabola at F at the lower left and at G at the right, and passes through H at the top. Dotted lines run from E to G, from E down to M and across to K, from H to A, and from E up through R to S; a small dotted circle passes through H, R and S. Solid horizontal lines join K to G and F to L.</p>
+                    </description>
+                </image>
+            </figure>
+            <!-- page 197 (PDF 219); 1637 page 391 -->
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 391 (PDF 219), printed within the sentence of the next paragraph ("si la quantité / p estoit nulle"); placed before the paragraph. -->
+            <figure xml:id="ch3-figure-parabola-391">
+                <caption></caption>
+                <image source="ch3-figure-4" width="40%">
+                    <description>
+                        <p>A second case of the construction. A parabola opens downward from its vertex A near the bottom of a large circle; its axis is a vertical line through D, A, C and L. The point R stands to the left of D, joined to it by a short horizontal line, with E just below R. A dotted line runs from R down to A, and a dotted closed curve passes from E down through H and round through S. The circle meets the parabola near F, at the lower left of A, where a short horizontal line joins F to L.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Aprés cela supposant que la Parabole FAG est desia descrite, &amp; que son aissieu est ACDKL, &amp; que son costé droit est <m>a</m>, ou 1, dont AC est la moitié, &amp; enfin que le point C est au dedans de cete Parabole, &amp; que A en est le sommet; Il faut faire <m>\mathrm{CD}\propto\frac{1}{2}p</m>, &amp; la prendre du mesme costé, qu'est le point A au regard du point C, s'il y a <m>+p</m> en l'Equation; mais s'il y a <m>-p</m> il faut la prendre de l'autre coste. Et du point D, oubien, si la quantité
+                <!-- The figure of 1637 page 391 (PDF 219) stands here, in the middle of the sentence. -->
+                <m>p</m> estoit nulle, du point C il faut esleuer vne ligne a angles droits iusques a E, en sorte qu'elle soit esgale a <m>\frac{1}{2}q</m>. Et enfin du centre E il faut descrire le cercle FG, dont le
+                <!-- page 198 (PDF 220); 1637 page 392 -->
+                <!-- On this page the text runs in a narrow column beside two figures, the first at the top left, the second below the full-width line "scrit vn cercle ... A H". -->
+                demidiametre soit AE, si l'Equation n'est que cubique, en sorte que la quantité <m>r</m> soit nulle. Mais quand il y a <m>+r</m> il faut dans cete ligne AE prolongée, prendre d'vn costé AR esgale à <m>r</m>, &amp; de l'autre AS esgale au costé droit de la Parabole qui est 1, &amp; ayant descrit vn cercle dont le diametre soit RS, il faut faire AH perpẽdiculaire sur AE, laquelle AH rencontre ce cercle RHS au point H, qui est celuy par où l'autre cercle FHG doit passer. Et quand il y a <m>-r</m> il faut aprés auoir ainsi trouué la ligne AH, inscrire AI, qui luy soit esgale, dans vn autre cercle, dont AE soit le diametre, &amp; lors c'est par le point I,
+                <!-- page 201 (PDF 223); 1637 page 393 -->
+                que doit passer FIG le premier cercle cherché. Or ce cercle FG peut coupper, ou toucher la Parabole en 1, ou 2, ou 3, ou 4 poins, desquels tirant des perpendiculaires sur laissieu<!-- "laissieu" as printed on PDF 223, without an apostrophe. -->, on a toutes les racines de l'Equation tant vrayes, que fausses. A sçauoir si la quantité <m>q</m> est marquée du signe <m>+</m>, les vrayes racines seront celles de ces perpendiculaires, qui se trouueront du mesme costé de la parabole, que E le centre du cercle, comme FL; &amp; les autres, comme GK, seront fausses: Mais au contraire si cete quantité <m>q</m> est marquée du signe <m>-</m> les vrayes seront celles de l'autre<fn xml:id="ch3-corrected-24">The original prints <q>antre</q>, an apparent typo for <q>autre</q>.</fn> costé; &amp; les fausses, ou moindres que rien seront du costé où est E le centre du cercle. Et enfin si ce cercle ne couppe, ny ne touche la Parabole en aucun point, cela tesmoigne qu'il n'y a aucune racine ny vraye ny fausse en l'Equation, &amp; qu'elles sont toutes imaginaires. En sorte que cete reigle est la plus generale, &amp; la plus accomplie qu'il soit possible de souhaiter.
+            </p>
+            <!-- Original: two unnumbered and uncaptioned figures on 1637 page 392 (PDF 220), beside the text of the paragraph above -->
+            <figure xml:id="ch3-figure-parabola-392">
+                <caption></caption>
+                <sidebyside widths="45% 45%" valign="top">
+                    <image source="ch3-figure-5">
+                        <description>
+                            <p>The construction for a cubic (r zero). A parabola opens downward from its vertex A; its axis is a vertical line through A, C and L. A circle about the centre E, to the left of C with EC horizontal and a dotted line from E to A, passes through A and cuts the left branch of the parabola at F, joined by a horizontal line to L on the axis; G is marked on the right branch. At the left stand two vertical segments, a short one labelled a and a long one labelled q.</p>
+                        </description>
+                    </image>
+                    <image source="ch3-figure-6">
+                        <description>
+                            <p>The construction for a quartic. A parabola opens downward from its vertex A; its axis is a vertical line through A, C, k, D, K and L. A large circle about the centre E, to the left of D with ED horizontal, cuts the parabola at four points: f and g near the top, F at the lower left and G at the right, with horizontal lines from g to k, from G to K and from F to L. Dotted lines run from H to A and from E through R toward S, with a dotted arc through H and S above and dotted arcs through I and R on the left.</p>
+                        </description>
+                    </image>
+                </sidebyside>
+            </figure>
+            <p>
+                Et la demonstration en est fort aysée. Car si la ligne GK, trouuée par cete construction, se nomme <m>z</m>, AK sera <m>zz</m>, a cause de la Parabole, en laquelle GK doit estre moyene proportionelle, entre AK, &amp; le costé droit qui est 1. puis si de AK i'oste AC, qui est <m>\frac{1}{2}</m>, &amp; CD qui est <m>\frac{1}{2}p</m>, il reste DK, ou EM, qui est <m>zz-\frac{1}{2}p-\frac{1}{2}</m>, dont le quarré est
+                <md>
+                    <mrow>z^4-pzz-zz+\frac{1}{4}pp+\frac{1}{2}p+\frac{1}{4}.</mrow>
+                </md>
+                <!-- The numerator of the last fraction is worn on PDF 223 (800-dpi zoom); read as 1, as in the English. -->
+                &amp; a cause que DE, ou KM est <m>\frac{1}{2}q</m>, la toute GM est <m>z+\frac{1}{2}q</m>, dont le quarré est <m>zz+qz+\frac{1}{4}qq</m>, &amp; assemblant ces deux quarrés, on a<fn xml:id="ch3-corrected-25">The original prints <m>-pz</m>, an apparent misprint for <m>-pzz</m>. The square of EM just above has <m>-pzz</m>, and adding the square of GM does not change that term.</fn>
+                <md>
+                    <mrow>z^4-pzz+qz+\frac{1}{4}qq+\frac{1}{4}pp+\frac{1}{2}p+\frac{1}{4},</mrow>
+                </md>
+                <!-- page 202 (PDF 224); 1637 page 394 -->
+                <!-- The figure at the head of 1637 page 394 (PDF 224) stands here, in the middle of the sentence; it is placed after the paragraph. -->
+                pour le quarré de la ligne GE, a cause qu'elle est la baze du triangle rectangle EMG.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure at the head of 1637 page 394 (PDF 224), the figure of page 390 printed again -->
+            <figure xml:id="ch3-figure-parabola-394">
+                <caption></caption>
+                <image source="ch3-figure-7" width="50%">
+                    <description>
+                        <p>The figure of page 390 printed again: the lengths a, p, q and r at the top; the parabola FAG with its axis through A, C, D, K and L; the circle about E through H, F and G; the dotted circle through H, R and S; the dotted lines from E to G, from E to M and K, and from H to A; and the horizontal lines KG and FL.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Mais a cause que cete mesme ligne GE est le demidiametre du cercle FG, elle se peut encore expliquer en d'autres termes, a sçauoir ED estant <m>\frac{1}{2}q</m>, &amp; AD estant <m>\frac{1}{2}p+\frac{1}{2}</m>, EA est <m>\sqrt{\frac{1}{4}qq+\frac{1}{4}pp+\frac{1}{2}p+\frac{1}{4}}</m> a cause de l'angle droit ADE, puis HA estant moyene proportionelle entre AS qui est 1 &amp; AR qui est <m>r</m>, elle est <m>\sqrt{r}</m>. &amp; à cause de l'angle droit EAH, le quarré de HE, ou EG est <m>\frac{1}{4}qq+\frac{1}{4}pp+\frac{1}{2}p+\frac{1}{4}+r</m>: sibienque il y a Equation entre
+                <!-- On PDF 224 the vinculum over the radicand of EA is broken into pieces; the numerators of several small fractions are worn (read as 1). -->
+                <!-- page 205 (PDF 227); 1637 page 395 -->
+                cete somme &amp; la precedente. cequi est le mesme que <m>z^4\propto *\,pzz-qz+r</m>. &amp; par consequent la ligne trouuee GK qui a esté nommée <m>z</m> est la racine de cete Equation. ainsi qu'il falloit demonstrer. Et si vous appliqués ce mesme calcul a tous les autres cas de cete reigle, en changeant les signes <m>+</m> &amp; <m>-</m> selon l'occasion, vous y trouuerés vostre conte en mesme sorte, sans qu'il soit besoin que ie m'y areste.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-deux-moyennes">
+            <title>L'inuention de deux moyenes proportionelles</title>
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 395 (PDF 227), above the paragraph beside which this marginal note stands -->
+            <figure xml:id="ch3-figure-mean-proportionals">
+                <caption></caption>
+                <image source="ch3-figure-8" width="40%">
+                    <description>
+                        <p>Two mean proportionals by a parabola and a circle. A parabola opens downward from its vertex A; its axis is a vertical line through A, C and L. A circle about the centre E, to the left of C with EC horizontal and a dotted line from E to A, passes through A and cuts the left branch of the parabola at F, joined by a horizontal line to L; G is marked on the right branch. At the left stand two vertical segments, a short one labelled a and a long one labelled q.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Si on veut donc suiuant cete reigle trouuer deux moyennes proportionelles entre les lignes <m>a</m> &amp; <m>q</m>; chascun sçait que posant <m>z</m> pour l'vne, comme <m>a</m> est à <m>z</m>, ainsi <m>z</m> à <m>\frac{zz}{a}</m>, &amp; <m>\frac{zz}{a}</m> à <m>\frac{z^3}{aa}</m>; de façon qu'il y a Equation entre <m>q</m> &amp; <m>\frac{z^3}{aa}</m>, c'est a dire, <m>z^3\propto *\,*\,aaq</m>. Et la Parabole FAG estant
+                <!-- A stroke stands over the z before "à zz/a" on PDF 227. -->
+                <!-- page 206 (PDF 228); 1637 page 396 -->
+                descrite, auec la partie de son aissieu AC, qui est <m>\frac{1}{2}a</m> la moitié du costé droit; il faut du point C esleuer la perpendiculaire CE esgale à <m>\frac{1}{2}q</m>, &amp; du centre E, par A, descriuant le cercle AF, on trouue FL, &amp; LA, pour les deux moyennes cherchées.
+            </p>
+            <!-- Original: two unnumbered and uncaptioned figures on 1637 page 396 (PDF 228), side by side between the paragraph above and the next; the first belongs to both constructions (k and g are its trisection points), the second to the trisection. -->
+            <figure xml:id="ch3-figure-trisection">
+                <caption></caption>
+                <sidebyside widths="60% 30%" valign="top">
+                    <image source="ch3-figure-10">
+                        <description>
+                            <p>A parabola opens downward from its vertex A; its axis is a vertical line through A, k, C, D, K and L. A large circle about the centre E, which stands to the left of D with ED horizontal and a dotted line from E up to A, cuts the parabola at g near the top, at G on the right and at F at the lower left; horizontal lines join k to g, K to G, and F to L. At the upper right edge part of the second figure, the points N and V, shows in the crop.</p>
+                        </description>
+                    </image>
+                    <image source="ch3-figure-11">
+                        <description>
+                            <p>The trisection of an angle. A circle about the centre O; on its upper arc lie N, Q, T and P. The chord NP crosses the lines OQ and OT at R, with S on NP to the left of R. Lines join N to Q, Q to T and T to P, O to N, O to Q, O to T, and P through O to V on the lower left of the circle; a line joins N down to V.</p>
+                        </description>
+                    </image>
+                </sidebyside>
+            </figure>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-angle-trois">
+            <title>La facon de diuiser vn angle en trois</title>
+            <p>
+                Tout de mesme si on veut diuiser l'angle NOP, oubien l'arc, ou portion de cercle NQTP, en trois parties esgales; faisant <m>\mathrm{NO}\propto 1</m>, pour le rayon du cercle, &amp; <m>\mathrm{NP}\propto q</m>, pour la subtendue de l'arc donné, &amp; <m>\mathrm{NQ}\propto z</m>, pour la subtendue du tiers de cet arc; l'Equation vient,
+                <md>
+                    <mrow>z^3\propto *\,3z-q.</mrow>
+                </md>
+                Car ayant tiré les lignes NQ, OQ, OT; &amp; faisant QS parallele a TO, on voit que comme NO est a NQ, ainsi NQ a QR, &amp; QR a RS; en sorte
+                <!-- page 209 (PDF 231); 1637 page 397 -->
+                que NO estant 1, &amp; NQ estant <m>z</m>, QR est <m>zz</m>, &amp; RS est <m>z^3</m>: Et a cause qu'il s'en faut seulement RS, ou <m>z^3</m>, que la ligne NP, qui est <m>q</m>, ne soit triple de NQ, qui est <m>z</m>, ou à <m>q\propto 3z-z^3</m> oubien,
+                <md>
+                    <mrow>z^3\propto *\,3z-q.</mrow>
+                </md>
+            </p>
+            <p>
+                Puis la Parabole FAG estant descrite, &amp; CA la moitié de son costé droit principal estant <m>\frac{1}{2}</m>, si on prent <m>\mathrm{CD}\propto\frac{3}{2}</m>, &amp; la perpendiculaire <m>\mathrm{DE}\propto\frac{1}{2}q</m>, &amp; que du centre E, par A, on descriue le cercle FA<m>g</m>G, il couppe cete Parabole aux trois poins F, <m>g</m>, &amp; G, sans conter le point A qui en est le sommet. Ce qui monstre qu'il y a trois racines en cete Equation, à sçauoir les deux GK, &amp; <m>gk</m>, qui sont vrayes; &amp; la troisiesme qui est fausse, á sçauoir FL. Et de ces deux vrayes c'est <m>gk</m> la plus petite qu'il faut prendre pour la ligne NQ qui estoit cherchée. Car l'autre GK, est esgale à NV, la subtendue de la troisiesme partie de l'arc NVP, qui auec l'autre arc NQP acheue le cercle. Et la fausse FL est esgale a ces deux ensemble QN &amp; NV, ainsi qu'il est aysé a voir par le calcul.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-deux-constructions">
+            <title>Que tous les problesmes solides se peuuent reduire a ces deux constructions</title>
+            <p>
+                Il seroit superflus que ie m'arestasse a donner icy d'autres exemples; car tous les Problesmes qui ne sont que solides se peuuent reduire a tel point, qu'on n'a aucun besoin de cete reigle pour les construire, sinon entant qu'elle sert a trouuer deux moyennes proportionelles, oubien a diuiser vn angle en trois parties esgales. Ainsi que vous connoistrés en considerant, que leurs difficultés peuuent tousiours estre comprises en des Equations, qui ne montent que iusque au quarré de quarré, ou au cube: Et que toutes celles qui montent au quarré de quarré, se reduisent au quarré, par le moyen de quelques autres, qui ne
+                <!-- page 210 (PDF 232); 1637 page 398 -->
+                montent que iusques au cube: Et enfin qu'on peut oster le second terme de celles cy. En sorte qu'il n'y en a point qui ne se puisse reduire a quelq; vne de ces trois formes.
+                <md>
+                    <mrow>z^3\propto *-pz+q.</mrow>
+                    <mrow>z^3\propto *+pz+q.</mrow>
+                    <mrow>z^3\propto *+pz-q.</mrow>
+                </md>
+            </p>
+            <p>
+                Or si on a <m>z^3\propto *-pz+q</m>, la reigle dont Cardan attribue l'inuention a vn nommé Scipio Ferreus, nous apprent que la racine est,
+                <md>
+                    <mrow>\sqrt{C.+\frac{1}{2}q+\sqrt{\frac{1}{4}qq+\frac{1}{27}p^3}}-\sqrt{C.-\frac{1}{2}q+\sqrt{\frac{1}{4}qq+\frac{1}{27}p^3}}</mrow>
+                </md>
+                <!-- UNREADABLE: PDF 232, the sign between the two radicals and the sign after the second "C." are each printed as a damaged mark like a star or a crossed minus (600-dpi zoom); supplied as minus, as the rule requires and as the English (PDF 233) gives. -->
+                Comme aussy lorsqu'on a <m>z^3\propto *+pz+q</m>, &amp; que le quarré de la moitié du dernier terme est plus grand que le cube du tiers de la quantité connuë du penultiesme, vne pareille reigle nous apprent que la racine est,<fn xml:id="ch3-corrected-26">The original prints <m>\frac{1}{4}q</m> in the second cube root, an apparent misprint for <m>\frac{1}{2}q</m>. The two cube roots of the rule differ only in the sign of the square root, and the first has <m>\frac{1}{2}q</m>.</fn><!-- CORRECTED 30 -->
+                <md>
+                    <mrow>\overline{C.+\frac{1}{2}q+\sqrt{\frac{1}{4}qq-\frac{1}{27}p^3}}+\sqrt{C.+\frac{1}{2}q-\sqrt{\frac{1}{4}qq-\frac{1}{27}p^3}}</mrow>
+                </md>
+            </p>
+            <p>
+                D'où il paroist qu'on peut construire tous les Problesmes, dont les difficultés se reduisent a l'vne de ces deux formes, sans auoir besoin des sections coniques pour autre chose, que pour tirer les racines cubiques de quelques quantités données, c'est a dire, pour trouuer deux moyennes proportionelles entre ces quantités &amp; l'vnité.
+            </p>
+            <p>
+                Puis si on a <m>z^3\propto *+pz+q</m>, &amp; que le quarré de la moitié du dernier terme ne soit point plus grand que le cube du tiers de la quantité connuë du penultiesme, en supposant le cercle NQPV, dont le demidiametre NO soit <m>\sqrt{\frac{1}{3}p}</m>, c'est a dire la moyenne proportionelle entre le tiers de la quantité donnée <m>p</m> &amp; l'vnité; &amp; supposant aussy la ligne NP inscrite<fn xml:id="ch3-corrected-27">The original prints <q>iuscrite</q>, an apparent typo for <q>inscrite</q>.</fn> dans ce cercle qui soit <m>\frac{3q}{p}</m>
+                <!-- page 213 (PDF 235); 1637 page 399 -->
+                c'est a dire qui soit à l'autre quantité donnée <m>q</m> comme l'vnité est au tiers de <m>p</m>; il ne faut que diuiser chascun des deux arcs NQP &amp; NVP en trois parties esgales, &amp; on aura NQ, la subtendue du tiers de l'vn, &amp; NV la subtendue du tiers de l'autre, qui iointes ensemble composeront la racine cherchée.
+            </p>
+            <!-- Original: two unnumbered and uncaptioned figures at the head of 1637 page 399 (PDF 235), side by side, the figures of page 396 printed again -->
+            <figure xml:id="ch3-figure-trisection-399">
+                <caption></caption>
+                <image source="ch3-figure-12" width="80%">
+                    <description>
+                        <p>The two figures of page 396 printed again side by side. On the left, the parabola with vertex A and axis through A, k, C, D, K and L, cut by the large circle about E at g, G and F, with the horizontal lines kg, KG and FL and the dotted line from E to A. On the right, the small circle about O with the points N, Q, T and P on its upper arc, S and R on the chord NP, the lines from O to N, Q, T and P, the diameter from P through O to V, and the chord NV.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Enfin si on a <m>z^3\propto *\,pz-q</m>, en supposant derechef le cercle NQPV, dont le rayon NO soit <m>\sqrt{\frac{1}{3}p}</m>, &amp; l'inscrite NP soit <m>\frac{3q}{p}</m><fn xml:id="ch3-corrected-28">The original prints <m>\frac{3p}{q}</m>, an apparent misprint for <m>\frac{3q}{p}</m>. The chord NP is to <m>q</m> as 1 is to <m>\frac{1}{3}p</m>, as page 398 says, which gives <m>\frac{3q}{p}</m>; the English has the same.</fn>, NQ la subtenduë du tiers de l'arc NQP sera l'vne des racines cherchées, &amp; NV la subtendue du tiers de l'autre arc sera l'autre. Au moins si le quarré de la moitié du dernier terme, n'est point plus grand, que le cube du tiers de la quantité connuë du penultiesme. car s'il estoit plus grand, la ligne NP ne pourroit estre inscrite dans le cercle, a cause quelle seroit plus longue que son diametre: Ce qui seroit cause que les deux vrayes
+                <!-- page 214 (PDF 236); 1637 page 400 -->
+                racines de cete Equation ne seroient qu'imaginaires, &amp; qu'il ny en auroit de reelles que la fausse, qui suiuant la reigle de Cardan seroit,<!-- CORRECTED 34 -->
+                <md>
+                    <mrow>\sqrt{C.\,\frac{1}{2}q+\sqrt{\frac{1}{4}qq-\frac{1}{27}p^3}}+\sqrt{C.\,\frac{1}{2}q-\sqrt{\frac{1}{4}qq-\frac{1}{27}^3}}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-exprimer-valeur">
+            <title>La facon d'exprimer la valeur de toutes les racines des Equations cubiques: &amp; en suite de toutes celles qui ne montent que iusques au quarré de quarré</title>
+            <p>
+                Au reste il est a remarquer que cete façon d'exprimer la valeur des racines par le rapport qu'elles ont aux costés de certains cubes dont il n'y a que le contenu qu'on connoisse, n'est en rien plus intelligible, ny plus simple, que de les exprimer par le rapport qu'elles ont aux subtenduës de certains arcs, ou portions de cercles, dont le triple est donné. En sorte que toutes celles des Equations cubiques qui ne peuuent estre exprimées par les reigles de Cardan, le peuuent estre autant ou plus clairement par la façon icy proposée.
+            </p>
+            <p>
+                Car si par exemple, on pense connoistre la racine de cete Equation, <m>z^3\propto *-qz+p</m>. a cause qu'on sçait qu'elle est composée de deux lignes. dont l'vne est le costé d'vn cube, duquel le contenu est <m>\frac{1}{2}q</m>, adiousté au costé d'vn quarré, duquel derechef le contenu est <m>\frac{1}{4}qq-\frac{1}{27}p^3</m>; Et l'autre est le costé d'vn autre cube, dont le contenu est la difference, qui est entre <m>\frac{1}{2}q</m>, &amp; le costé de ce quarré dont le contenu est <m>\frac{1}{4}qq-\frac{1}{27}p^3</m>, qui est tout ce qu'on en apprent par la reigle de Cardan. Il ny a point de doute qu'on ne connoisse autant ou plus distinctement la racine de celle cy, <m>z^3\propto *+q-p</m><!-- CORRECTED 35 -->, en la considerant inscrite dans vn cercle, dont le demidiametre est <m>\sqrt{\frac{1}{3}p}</m>, &amp; sçachant qu'elle y est la subtenduë d'vn arc dont le triple a pour sa subtendue <m>\frac{3q}{p}</m>. Mesme ces ter-
+                <!-- page 217 (PDF 239); 1637 page 401 -->
+                mes sont beaucoup moins embarassés que les autres, &amp; ils se trouueront beaucoup plus cours si on veut vser de quelque chiffre particulier pour exprimer ces subtenduës, ainsi qu'on fait du chiffre <m>\sqrt{C.}</m> pour exprimer le costé des cubes.
+            </p>
+            <p>
+                Et on peut aussy en suite de cecy exprimer les racines de toutes les Equations qui montent iusques au quarré de quarré, par les reigles cy dessus expliquées. En sorte que ie ne sçache rien de plus a desirer en cete matiere. Car enfin la nature de ces racines ne permet pas qu'on les exprime en termes plus simples, ny qu'on les determine par aucune construction qui soit ensemble plus generale &amp; plus facile.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-pourquoy-solides">
+            <title>Pourquoy les problesmes solides ne peuuent estre construits sans les sections coniques, ny ceux qui sont plus composés sans quelques autres lignes plus composées</title>
+            <p>
+                Il est vray que ie n'ay pas encore dit sur quelles raisons ie me fonde, pour oser ainsi assurer, si vne chose est possible, ou ne l'est pas. Mais si on prent garde comment, par la methode dont ie me sers, tout ce qui tombe sous la consideration des Geometres, se reduist a vn mesme genre de Problesmes, qui est de chercher la valeur des racines de quelque Equation; on iugera bien qu'il n'est pas malaysé de faire vn dénombrement de toutes les voyes par lesquelles on les peut trouuer, qui soit suffisant pour demonstrer qu'on a choisi la plus generale, &amp; la plus simple. Et particulierement pour cequi est des Problesmes solides, que iay dit ne pouuoir estre construis, sans qu'on y employe quelque ligne plus composée que la circulaire, c'est chose qu'on peut assés trouuer, de ce qu'ils se reduisent tous a deux constructions; en l'vne desquelles il faut auoir tout ensemble les deux poins, qui determinent deux moyenes proportionelles entre deux
+                <!-- page 218 (PDF 240); 1637 page 402 -->
+                lignes données; &amp; en l'autre les deux poins, qui diuisent en trois parties esgales vn arc donné: Car d'autant que la courbure du cercle ne depend, que d'vn simple rapport de toutes ses parties, au point qui en est le centre; on ne peut aussy s'en seruir qu a determiner vn seul point entre deux extremes, comme a trouuer vne moyenne proportionelle entre deux lignes droites données, ou diuiser en deux vn arc donné: Au lieu que la courbure des sections coniques, dependant tousiours de deux diuerses choses, peut aussy seruir a determiner deux poins differens.
+            </p>
+            <p>
+                Mais pour cete mesme raison il est impossible, qu'aucun des Problesmes qui sont d'vn degré plus composés que les solides, &amp; qui presupposent l'inuention de quatre moyennes proportionelles, ou la diuision d'vn angle en cinq parties esgales, puissent estre construits par aucune des sections coniques. C'est pourquoy ie croyray faire en cecy tout le mieux qui se puisse, si ie donne vne reigle generale pour les construire, en y employant la ligne courbe qui se descrit par l'intersectiõ d'vne Parabole &amp; d'vne ligne droite en la façon cy dessus expliquée. car i'ose assurer qu'il ny en a point de plus simple en la nature, qui puisse seruir a ce mesme effect; &amp; vous aués vû comme elle suit immediatement les sections coniques, en cete question tant cherchée par les anciens, dont la solution enseigne par ordre toutes les lignes courbes, qui doiuent estre receuës en Geometrie.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-fac-six-dimensions">
+            <title>Facon generale pour construire tous les problesmes reduits a vne Equation qui n'a point plus de six dimensions</title>
+            <!-- The marginal note runs from PDF 240 (1637 page 402, "Facon generale pour construire tous les problesmes reduits a") onto PDF 243 (1637 page 403, "vne Equation qui n'a point plus de six dimensions"). -->
+            <p>
+                Vous sçaues desia comment, lorsqu'on cherche les quantités qui sont requises pour la construction de ces Problesmes, on les peut tousiours reduire a quelque Equation, qui ne monte que iusques au quarré de cube, ou
+                <!-- page 221 (PDF 243); 1637 page 403 -->
+                au sursolide. Puis vous sçaués aussy comment, en augmentant la valeur des racines de cete Equation, on peut tousiours faire qu'elles deuienent toutes vrayes; &amp; auec cela que la quãtité connuë du troisiesme terme soit plus grande que le quarré de la moitié de celle du second: Et enfin comment, si elle ne monte que iusques au sursolide, on la peut hausser iusques au quarré de cube; &amp; faire que la place d'aucun de ses termes ne manque d'estre remplie. Or affin que toutes les difficultés, dont il est icy question, puissent estre resoluës par vne mesme reigle, ie desire qu'on face toutes ces choses, &amp; par ce moyen qu'on les reduise tousiours a vne Equation de telle forme,
+                <md>
+                    <mrow>y^6-py^5+qy^4-ry^3+syy-ty+v\propto 0,</mrow>
+                </md>
+                &amp; en laquelle la quantité nommée <m>q</m> soit plus grande que le quarré de la moitié de celle qui est nommée <m>p</m>.
+            </p>
+            <!-- page 222 (PDF 244); 1637 page 404 -->
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 404 (PDF 244); the text of the paragraph below begins in a narrow column beside it. -->
+            <figure xml:id="ch3-figure-sixth-degree">
+                <caption></caption>
+                <image source="ch3-figure-13" width="55%">
+                    <description>
+                        <p>The construction of the roots of an equation of the sixth degree. A long vertical line carries, from the top, the points D, E, G, L, B, H, K, R and O. A parabola CDF opens downward with its vertex at D, on that line; a ruler drawn from A through C and E to F crosses it. The curve ACN, traced by the intersection of the moving parabola and the ruler, rises from A, turns over near C and comes down through N. A horizontal line runs from I through A and M to B; a line joins I to L; a semicircle on IL hangs below, through P. A large circle about I passes through C, P and N and down through Q at the lower left. Dotted lines join C to G and C down to M, N to R, and Q to O.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Puis ayant fait la<fn xml:id="ch3-corrected-29">The original prints <q>a ligne</q>, an apparent typo for <q>la ligne</q>.</fn> ligne BK indefiniement longue des deux costés; &amp; du point B ayant tiré la perpendiculaire AB, dont la longueur soit <m>\frac{1}{2}p</m>; il faut dans vn plan separé descrire vne Parabole, comme CDF dont le costé droit principal soit
+                <md>
+                    <mrow>\sqrt{\frac{t}{\sqrt{v}}+q-\frac{1}{4}pp},</mrow>
+                </md>
+                que ie nommeray <m>n</m> pour abreger. Aprés cela il faut poser le plan dans lequel est cete Parabole sur celuy ou sont les lignes AB &amp; BK, en sorte que son aissieu DE se rencontre iustement au dessus de la ligne droite BK: Et ayant pris la partie de cet aissieu, qui est entre les poins E &amp; D, esgale à <m>\frac{2\sqrt{v}}{pn}</m>, il faut appliquer sur ce point E vne longue reigle, en telle façon qu'estant aussy appliquée sur le point A du plan de dessous, elle demeure tousiours iointe a ces deux poins, pendant qu'on haussera ou baissera la Para-
+                <!-- page 225 (PDF 247); 1637 page 405 -->
+                bole tout le long de la ligne BK, sur laquelle son aissieu est appliqué au moyen dequoy l'intersection de cete Parabole, &amp; de cete reigle, qui se fera au point C, descrira la ligne courbe ACN, qui est celle dont nous auons besoin de nous seruir pour la construction du Problesme proposé. Car aprés qu'elle est ainsi descrite, si on prent le point L en la ligne BK, du costé vers lequel est tourné le sommet de la Parabole, &amp; qu'on face BL esgale à DE, c'est à dire à <m>\frac{2\sqrt{v}}{pn}</m>: Puis du point L, vers B, qu'on prene en la mesme ligne BK, la ligne LH, esgale à <m>\frac{t}{2n\sqrt{v}}</m>; &amp; que du point H ainsi trouué, on tire à angles droits, du costé qu'est la courbe ACN, la ligne HI, dont la longeur soit <m>\frac{r}{2nn}+\frac{\sqrt{v}}{nn}+\frac{pt}{4nn\sqrt{v}}</m>, qui pour abreger sera nommée <m>\frac{m}{nn}</m>: Et aprés, ayant ioint les poins L &amp; I, qu'on descriue le cercle LPI, dont IL soit le diametre; &amp; qu'on inscriue en ce cercle la ligne LP dont la longeur soit <m>\sqrt{\frac{s+p\sqrt{v}}{nn}}</m><!-- The sign between s and p is a cross with a blot on PDF 247 (800-dpi zoom); read as a plus, as in the English. -->: Puis enfin du centre I, par le point P ainsi trouué, qu'on descriue le cercle PCN. Ce cercle couppera ou touchera la ligne courbe ACN, en autant de poins qu'il y aura de racines en l'Equation: En sorte que les perpendiculaires tirées de ces poins sur la ligne BK, comme CG, NR, QO, &amp; semblables, seront les racines cherchées. Sans qu'il y ait aucune exception ny aucun deffaut en cete reigle. Car si la quantité <m>s</m> estoit si grande, à proportion des autres <m>p</m>, <m>q</m>, <m>r</m>, <m>t</m>, &amp; <m>v</m>, que la ligne LP se trouuast plus grande que le diametre du cer-
+                <!-- page 226 (PDF 248); 1637 page 406 -->
+                cle IL, en sorte qu'elle n'y pust estre inscrite, il ny auroit aucune racine en l'Equation proposée qui ne fust imaginaire: Non plus que si le cercle IP estoit si petit, qu'il ne coupast la courbe ACN en aucun point. Et il la peut couper en six differens, ainsi qu'il peut y auoir six diuerses racines en l'Equation. Mais lorsqu'il la coupe en moins, cela tesmoigne qu'il y a quelques<fn xml:id="ch3-corrected-30">The original prints <q>queloues</q>, an apparent typo for <q>quelques</q>.</fn> vnes de ces racines qui sont esgales entre elles, oubien qui ne sont qu'imaginaires.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 406 (PDF 248), below the paragraph above; the English (page 228) refers to it as "page 226" -->
+            <figure xml:id="ch3-figure-acn-points">
+                <caption></caption>
+                <image source="ch3-figure-14" width="45%">
+                    <description>
+                        <p>Points of the curve ACN found by semicircles. A long vertical line on the right carries, from the top, the points 3T, 3V, 2T, 2V, T, B, V and K. A horizontal line from A runs right through 3S, 2S and S to B. Semicircles on the vertical line pass through K and S, through 2T and 2S, and through 3T and 3S; lines from S, 2S and 3S to V, 2V and 3V, and lines through A parallel to them, meet vertical lines through S, 2S and 3S at the points C, 2C and 3C. The curve through A rises steeply, turns over above 3C, and comes down through 2C to C below the horizontal line; a straight line from A runs down to C.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                <!-- page 229 (PDF 251); 1637 page 407 -->
+                Que si la façon de tracer la ligne ACN par le mouuement d'vne Parabole vous semble incommode, il est aysé de trouuer plusieurs autres moyens pour la descrire. Comme si ayant les mesmes quantités que deuant pour AB &amp; BL; &amp; la mesme pour BK, qu'on auoit posée pour le costé droit principal de la Parabole; on descrit le demicercle KST dont le centre soit pris a discretion dans la ligne BK, en sorte qu'il couppe quelq; part la ligne AB, comme au point S, &amp; que du point T, où il finist, on prene vers K la ligne TV, esgale à BL; puis ayant tiré la ligne SV, qu'on en tire vne autre, qui luy soit parallele, par le point A, comme AC; &amp; qu'on en tire aussy vne autre par S, qui soit parallele a BK, comme SC; le point C, ou ces deux paralleles se rencontrent, sera l'vn de ceux de la ligne courbe cherchée. Et on en peut trouuer, en mesme sorte, autant d'autres qu'on en desire.
+            </p>
+            <p>
+                <!-- page 230 (PDF 252); 1637 page 408 -->
+                Or la demonstration de tout cecy est assés facile. car appliquant la reigle AE auec la Parabole ED sur le point C; comme il est certain qu'elles peuuent y estre appliquées ensemble, puisque ce point C est en la courbe ACN, qui est descrite par leur intersection; si CG se nomme <m>y</m>, GD sera <m>\frac{yy}{n}</m>, à cause que le costé droit, qui est <m>n</m>, est à CG, comme CG a GD. &amp; ostant DE, qui est <m>\frac{2\sqrt{v}}{pn}</m>, de GD, on à <m>\frac{yy}{n}-\frac{2\sqrt{v}}{pn}</m>, pour GE. Puis à cause que AB est a BE, comme CG est a GE; AB estant <m>\frac{1}{2}p</m>, BE est <m>\frac{py}{2n}-\frac{\sqrt{v}}{ny}</m>.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure on 1637 page 408 (PDF 252), the figure of page 406 printed again; the text of the paragraph above ends, and that of the next runs, in a narrow column beside it -->
+            <figure xml:id="ch3-figure-acn-points-408">
+                <caption></caption>
+                <image source="ch3-figure-15" width="40%">
+                    <description>
+                        <p>The figure of page 406 printed again: the vertical line with 3T, 3V, 2T, 2V, T, B, V and K; the horizontal line from A through 3S, 2S and S to B; the semicircles and the parallel lines that give the points 3C, 2C and C of the curve through A.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Et tout de mesme en supposant que le point C de la courbe à esté trouué par l'intersectiõ des lignes droites, SC parallele à BK, &amp; AC parallele a SV. SB qui est esgale à CG, est <m>y</m>: &amp; BK estant esgale au costé droit de la Parabole, que iay nommé <m>n</m>, BT est <m>\frac{yy}{n}</m>. car comme KB est a BS, ainsi BS est a BT. Et TV
+                <!-- page 233 (PDF 255); 1637 page 409 -->
+                estant la mesme que BL, c'est a dire <m>\frac{2\sqrt{v}}{pn}</m>, BV est <m>\frac{yy}{n}-\frac{2\sqrt{v}}{pn}</m>: &amp; comme SB est a BV, ainsi AB est à BE, qui est par consequent <m>\frac{py}{2n}-\frac{\sqrt{v}}{ny}</m> comme deuant, d'où on voit que c'est vne mesme ligne courbe qui se descrit en ces deux façons.
+            </p>
+            <p>
+                Aprés cela, pourceque BL &amp; DE sont esgales, DL &amp; BE le sont aussy: de façon qu'adioustãt LH, qui est <m>\frac{t}{2n\sqrt{v}}</m>, à DL, qui est <m>\frac{py}{2n}-\frac{\sqrt{v}}{ny}</m>, on à la toute DH, qui est <m>\frac{py}{2n}-\frac{\sqrt{v}}{ny}+\frac{t}{2n\sqrt{v}}</m>; &amp; en ostant GD, qui est <m>\frac{yy}{n}</m> on à GH, qui est <m>\frac{py}{2n}-\frac{\sqrt{v}}{ny}+\frac{t}{2n\sqrt{v}}-\frac{yy}{n}</m>. Ceque i'escris par ordre en cete sorte <m>\mathrm{GH}\propto\frac{-y^3+\frac{1}{2}pyy+\frac{ty}{2\sqrt{v}}-\sqrt{v}}{ny}</m>. Et le quarré de GH est,
+                <md>
+                    <mrow>\frac{y^6-py^5\left.\begin{matrix}-\frac{t}{\sqrt{v}}\\+\frac{1}{4}pp\end{matrix}\right\}y^4\left.\begin{matrix}+2\sqrt{v}\\+\frac{pt}{2\sqrt{v}}\end{matrix}\right\}y^3\left.\begin{matrix}-p\sqrt{v}\\+\frac{tt}{4v}\end{matrix}\right\}yy-ty+v}{nnyy}</mrow>
+                </md>
+                Et en quelque autre endroit de cete ligne courbe qu'on veuille imaginer le point C, comme vers N, ou vers Q, on trouuera tousiours que le quarré de là ligne droite, qui est entre le point H &amp; celuy où tombe la perpendiculaire du point C sur BH, peut estre exprimé en ces mesmes termes, &amp; auec les mesmes signes <m>+</m> &amp; <m>-</m>.
+            </p>
+            <p>
+                De plus IH estant <m>\frac{m}{nn}</m>, &amp; LH estant <m>\frac{t}{2n\sqrt{v}}</m>, IL est <m>\sqrt{\frac{mm}{n^4}+\frac{tt}{4nnv}}</m><fn xml:id="ch3-corrected-31">The original prints <m>\frac{tt}{2n\sqrt{v}}</m> under the radical, an apparent misprint for <m>\frac{tt}{4nnv}</m>. IL is the hypotenuse of the right triangle IHL, so the second term is the square of <m>\mathrm{LH}=\frac{t}{2n\sqrt{v}}</m>.</fn>, à cause de l'angle droit IHL; &amp; LP estãt
+                <!-- page 234 (PDF 256); 1637 page 410 -->
+                <!-- The figure at the head of 1637 page 410 (PDF 256) stands here, in the middle of the sentence; it is placed after the paragraph. -->
+                <m>\sqrt{\frac{s}{nn}+\frac{p\sqrt{v}}{nn}}</m>, IP ou IC est, <m>\sqrt{\frac{mm}{n^4}+\frac{tt}{4nnv}-\frac{s}{nn}-\frac{p\sqrt{v}}{nn}}</m>, a cause aussy de l angle<!-- "l angle" without an apostrophe on PDF 256. --> droit IPL. Puis ayant fait CM perpendiculaire sur IH, IM est la difference qui est entre IH, &amp; HM ou CG, c'est a dire entre <m>\frac{m}{nn}</m>, &amp; <m>y</m>, en sorte que son quarré est tousiours <m>\frac{mm}{n^4}-\frac{2my}{nn}+yy</m>, qui estant osté du quarré
+                <!-- page 237 (PDF 259); 1637 page 411 -->
+                de IC, il reste <m>\frac{tt}{4nnv}-\frac{s}{nn}-\frac{p\sqrt{v}}{nn}+\frac{2my}{nn}-yy</m>. pour le quarré de CM, qui est esgal au quarré de GH desia trouué. Oubien en faisant que cete somme soit diuisée comme l'autre par <m>nnyy</m>, on a
+                <md>
+                    <mrow>\frac{-nny^4+2my^3-p\sqrt{v}\,yy-syy+\frac{tt}{4v}yy}{nnyy}.</mrow>
+                </md>
+                Puis remettant <m>\frac{t}{\sqrt{v}}y^4+qy^4-\frac{1}{4}ppy^4</m>, pour <m>nny^4</m>; &amp; <m>ry^3+2\sqrt{v}\,y^3+\frac{pt}{2\sqrt{v}}y^3</m>, pour <m>2my^3</m>: &amp; multipliant l'vne &amp; l'autre somme par <m>nnyy</m>, on a
+                <md>
+                    <mrow>y^6-py^5\left.\begin{matrix}-\frac{t}{\sqrt{v}}\\+\frac{1}{4}pp\end{matrix}\right\}y^4\left.\begin{matrix}+2\sqrt{v}\\+\frac{pt}{2\sqrt{v}}\end{matrix}\right\}y^3\left.\begin{matrix}-p\sqrt{v}\\+\frac{tt}{4v}\end{matrix}\right\}yy-ty+v</mrow>
+                    <mrow>\text{esgal à}</mrow>
+                    <mrow>\left.\begin{matrix}-\frac{t}{\sqrt{v}}\\-q\\+\frac{1}{4}pp\end{matrix}\right\}y^4\left.\begin{matrix}+r\\+2\sqrt{v}\\+\frac{pt}{2\sqrt{v}}\end{matrix}\right\}y^3\left.\begin{matrix}-p\sqrt{v}\\-s\\+\frac{tt}{4v}\end{matrix}\right\}yy</mrow>
+                </md>
+                C'est a dire qu'on a,
+                <md>
+                    <mrow>y^6-py^5+qy^4-ry^3+syy-ty+v\propto 0.</mrow>
+                </md>
+                D'où il paroist que les lignes CG, NR, QO, &amp; semblables sont les racines de cete Equation, qui est ce qu'il falloit demonstrer.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure at the head of 1637 page 410 (PDF 256), the figure of page 404 printed again (with F for I at the left end of the diameter of the semicircle) -->
+            <figure xml:id="ch3-figure-sixth-degree-410">
+                <caption></caption>
+                <image source="ch3-figure-16" width="55%">
+                    <description>
+                        <p>The figure of page 404 printed again: the vertical line through D, E, G, L, B, H, K, R and O; the parabola with vertex D and the ruler through A, C, E and F; the curve ACN; the horizontal line through A, M and B; the semicircle below the line from its left end to L, through P; the large circle through C, P, N and O; and the dotted lines from C to G and M, from N to R, and from O to O. The left end of the horizontal diameter, labelled I on page 404, is labelled F here.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Ainsi donc si on veut trouuer quatre moyennes proportionelles entre les lignes <m>a</m> &amp; <m>b</m>, ayant posé <m>x</m> pour la premiere, l'Equation est <m>x^5\,*\,*\,*\,*-a^4b\propto 0</m> oubien <m>x^6\,*\,*\,*\,*-a^4bx\,*\propto 0</m>. Et faisant <m>y-a\propto x</m> il vient
+                <md>
+                    <mrow>y^6-6ay^5+15aay^4-20a^3y^3+15a^4yy\left.\begin{matrix}-6a^5\\-a^4b\end{matrix}\right\}y\begin{matrix}+a^6\\+a^5b\end{matrix}\propto 0.</mrow>
+                </md>
+                <!-- On PDF 259 the 4 of "a^4b" in "x^6 **** minus a^4bx" is broken, so that the term looks like "a+b"; read as a^4b. -->
+                C'est pourquoy il faut prendre <m>3a</m> pour la ligne AB, &amp; <m>\sqrt{\frac{6a^3+aab}{\sqrt{aa+ab}}+6aa}</m> pour BK, ou le costé droit de la Pa-
+                <!-- page 238 (PDF 260); 1637 page 412 -->
+                rabole que iay nommé <m>n</m>. &amp; <m>\frac{2a}{3n}\sqrt{aa+ab}</m> pour DE ou BL. Et aprés auoir descrit la ligne courbe ACN sur la mesure de ces trois, il faut faire <m>\mathrm{LH}\propto\frac{6a^3+aab}{2n\sqrt{aa+ab}}</m>. &amp; <m>\mathrm{HI}\propto\frac{10a^3}{nn}+\frac{aa}{nn}\sqrt{aa+ab}+\frac{18a^4+3a^3b}{2nn\sqrt{aa+ab}}</m><fn xml:id="ch3-corrected-32">The original prints <m>nn\sqrt{aa+ab}</m> in the last denominator, an apparent misprint for <m>2nn\sqrt{aa+ab}</m>. The rule gives the term <m>\frac{pt}{4nn\sqrt{v}}</m>, which with <m>p=6a</m>, <m>t=6a^5+a^4b</m> and <m>\sqrt{v}=aa\sqrt{aa+ab}</m> is <m>\frac{18a^4+3a^3b}{2nn\sqrt{aa+ab}}</m>; the English has <m>2n^2</m>.</fn><!-- On PDF 260 the exponent of 10a^3 is a blot (900-dpi zoom), read as 3 as in the English. --> &amp; <m>\mathrm{LP}\propto\frac{\sqrt{15a^4+6a^3\sqrt{aa+ab}}}{nn}</m> Car le cercle qui ayant son centre au point I passera par le point P ainsi trouue, couppera la courbe aux deux poins C &amp; N; desquels ayant tiré les perpendiculaires<fn xml:id="ch3-corrected-33">The original prints <q>perdendiculaires</q>, an apparent typo for <q>perpendiculaires</q>.</fn> NR &amp; CG, si la moindre, NR, est ostée de la plus grande, CG, le reste sera, <m>x</m>, la premiere des quatre moyennes proportionelles cherchées.
+            </p>
+            <p>
+                Il est aysé en mesme façon de diuiser vn angle en cinq parties esgales, &amp; d'inscrire vne figure d'vnze ou treze costés esgaux dans vn cercle, &amp; de trouuer vne infinité d'autres exemples de cete reigle.
+            </p>
+            <p>
+                Toutefois il est a remarquer, qu'en plusieurs de ces exemples, il peut arriuer que le cercle couppe si obliquement la parabole du second genre; que le point de leur intersection soit difficile a reconnoistre: &amp; ainsi que cete construction ne soit pas commode pour la pratique. A quoy il seroit aysé de remedier en composant d'autres regles, à l'imitation de celle cy, comme on en peut composer de mille sortes.
+            </p>
+            <p>
+                Mais mon dessein n'est pas de faire vn gros liure, &amp; ie tasche plutost de comprendre beaucoup en peu de mots: comme on iugera peutestre que iay fait, si on considere, qu'ayant reduit à vne mesme construction tous
+                <!-- page 241 (PDF 263); 1637 page 413 -->
+                les Problesmes d'vn mesme genre, iay tout ensemble donné la façon de les reduire à vne infinité d'autres diuerses; &amp; ainsi de resoudre chascun deux en vne infinité de façons. Puis outre cela qu'ayant construit tous ceux qui sont plans, en coupant d'vn cercle vne ligne droite; &amp; tous ceux qui sont solides, en coupant aussy d'vn cercle vne Parabole; &amp; enfin tous ceux qui sont d'vn degré plus composés, en coupant tout de mesme d'vn cercle vne ligne qui n'est que d'vn degré plus composée que la Parabole; il ne faut que suiure la mesme voye pour construire tous ceux qui sont plus composés a l'infini. Car en matiere de progressions Mathematiques, lorsqu'on a les deux ou trois premiers termes, il n'est pas malaysé de trouuer les autres. Et i'espere que nos neueux me sçauront gré, non seulement des choses que iay icy expliquées; mais aussy de celles que iay omises volontairement, affin de leur laisser le plaisir de les inuenter.
+            </p>
+            <!-- Original: "FIN." centred in capitals on PDF 263 -->
+            <p>
+                FIN.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
