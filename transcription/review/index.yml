@@ -1,0 +1,11 @@
+entry: index
+decisions:
+  - pdf_page: 267
+    pdf_pages: [267, 268]
+    where: "Apollonius (p. 245); Lenses, Mirrors, Ovals (p. 246)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page ranges 17–22, 124–147, 127–136 and 116–131 are printed with a range dash, which the transcription had as a hyphen-minus; now <ndash/>"
+summary: "The single finding was right: the four page ranges on pages 245–246 now use <ndash/> in place of the hyphen. Nothing else needed changing."

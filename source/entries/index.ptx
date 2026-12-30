@@ -25,7 +25,7 @@
         <row><cell>Agnesi, M. G.</cell><cell>2</cell></row>
         <row><cell>Alembert, J. le R. d'</cell><cell>40</cell></row>
         <row><cell>Angle, division of</cell><cell>219, 239</cell></row>
-        <row><cell>Apollonius</cell><cell>17-22, 26, 68, 72, 75, 96</cell></row>
+        <row><cell>Apollonius</cell><cell>17<ndash/>22, 26, 68, 72, 75, 96</cell></row>
         <row><cell>Applicate</cell><cell>67</cell></row>
         <row><cell>Arithmetic and geometry</cell><cell>2</cell></row>
         <row><cell>Axes</cell><cell>95</cell></row>
@@ -123,7 +123,7 @@
         <col width="50%"/>
         <col width="50%" halign="right"/>
         <row><cell>Leibniz, G. W.</cell><cell>40</cell></row>
-        <row><cell>Lenses</cell><cell>124-147</cell></row>
+        <row><cell>Lenses</cell><cell>124<ndash/>147</cell></row>
         <row><cell>Leonardo Pisano</cell><cell>159</cell></row>
         <row><cell>L'Hospital, G. F. A., de</cell><cell>156</cell></row>
         <row><cell>Loci, plane and solid</cell><cell>79</cell></row>
@@ -136,7 +136,7 @@
         <row><cell>Mean proportionals</cell><cell>47, 155, 219</cell></row>
         <row><cell>Mersenne, Marin</cell><cell>10, 63</cell></row>
         <row><cell>Mikami, Y.</cell><cell>179</cell></row>
-        <row><cell>Mirrors</cell><cell>127-136</cell></row>
+        <row><cell>Mirrors</cell><cell>127<ndash/>136</cell></row>
         <row><cell>Multiplication</cell><cell>2, 33</cell></row>
     </tabular>
     <tabular halign="left">
@@ -151,7 +151,7 @@
         <row><cell>Order of curves</cell><cell>48</cell></row>
         <row><cell>Ordinate</cell><cell>67, 88</cell></row>
         <row><cell>Oresme, N.</cell><cell>26</cell></row>
-        <row><cell>Ovals</cell><cell>116-131, 143</cell></row>
+        <row><cell>Ovals</cell><cell>116<ndash/>131, 143</cell></row>
     </tabular>
     <!-- The original sets no space between the P group and the Q group. -->
     <tabular halign="left">
