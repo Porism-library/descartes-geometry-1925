@@ -1,7 +1,230 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index</title>
+    <!-- page 245 (PDF 267) -->
+    <!-- The original sets the index in two columns, each entry followed by a dotted leader and
+         its page numbers, with a column head "PAGE" (small capitals) over each column of each page.
+         Here each letter group is a tabular of two columns (heading, pages); the column head is given
+         once, the dotted leaders are left out, and an entry whose page numbers run onto a second or
+         third line (Cardan; Equations, transformation of; Pappus; Rabuel) is one row (the columns are
+         given widths so that a long run of numbers wraps).
+         The page numbers are the folios of this edition (printed page = PDF page - 22); they are
+         kept as printed text, not linked. -->
     <p>
-        Not yet transcribed (printed pages 245-246).
+        The numbers refer to the pages of the present edition, not to those at the top of the facsimiles.
     </p>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row header="yes">
+            <cell/>
+            <cell>Page</cell>
+        </row>
+        <row><cell>Abscissa</cell><cell>88</cell></row>
+        <row><cell>Adam, C.</cell><cell>10, 17</cell></row>
+        <row><cell>Agnesi, M. G.</cell><cell>2</cell></row>
+        <row><cell>Alembert, J. le R. d'</cell><cell>40</cell></row>
+        <row><cell>Angle, division of</cell><cell>219, 239</cell></row>
+        <row><cell>Apollonius</cell><cell>17-22, 26, 68, 72, 75, 96</cell></row>
+        <row><cell>Applicate</cell><cell>67</cell></row>
+        <row><cell>Arithmetic and geometry</cell><cell>2</cell></row>
+        <row><cell>Axes</cell><cell>95</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Ball, W. W. R.</cell><cell>6</cell></row>
+        <row><cell>Beaune, F. de</cell><cell>2</cell></row>
+        <row><cell>Beman, W. W.</cell><cell>13, 26</cell></row>
+        <row><cell>Biquadratic equation</cell><cell>195 seq., 216 seq.</cell></row>
+        <row><cell>Boncompagni, B.</cell><cell>159</cell></row>
+        <row><cell>Bouquet, J. C.</cell><cell>55, 67, 71</cell></row>
+        <row><cell>Boyd, J. H.</cell><cell>55</cell></row>
+        <row><cell>Briot, C.</cell><cell>55, 67, 71</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Cantor, M.</cell><cell>44, 91, 92, 160, 175, 179, 211</cell></row>
+        <row><cell>Cardan, H. (G., or J.)</cell><cell>159, 160, 211, 215</cell></row>
+        <row><cell>Catoptrics</cell><cell>115</cell></row>
+        <row><cell>Cavalieri, B.</cell><cell>26</cell></row>
+        <row><cell>Cissoid</cell><cell>44</cell></row>
+        <row><cell>Clairaut, A. C.</cell><cell>147</cell></row>
+        <row><cell>Class of curves</cell><cell>48, 56</cell></row>
+        <row><cell>Commandinus, F.</cell><cell>6, 17, 19</cell></row>
+        <row><cell>Complex curves</cell><cell>43, 48, 56</cell></row>
+        <row><cell>Conchoid</cell><cell>44, 55, 113</cell></row>
+        <row><cell>Conic sections</cell><cell>44</cell></row>
+        <row><cell>Coördinates, transformation of</cell><cell>51</cell></row>
+        <!-- second column of page 245 begins -->
+        <row><cell>Cousin, V.</cell><cell>10, 19, 63, 72, 112, 135</cell></row>
+        <row><cell>Cubic equation</cell><cell>195 seq., 208 seq.</cell></row>
+        <row><cell>Curved lines</cell><cell>40</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>D'Alembert, J. le R.</cell><cell>40</cell></row>
+        <row><cell>Diderot, D.</cell><cell>40</cell></row>
+        <row><cell>Dioptrics</cell><cell>115, 124, 135</cell></row>
+        <row><cell>Division</cell><cell>2</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Enriques, F.</cell><cell>13</cell></row>
+        <row><cell>Equality, symbol of</cell><cell>6</cell></row>
+        <row><cell>Equating to zero</cell><cell>96</cell></row>
+        <row><cell>Equations</cell><cell>13, 34, 37, 156, 159, 192, 195</cell></row>
+        <row><cell>Equations, transformation of</cell><cell>163, 164, 166</cell></row>
+        <row><cell>Euclid</cell><cell>17, 19, 22</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>False (negative) roots</cell><cell>159, 200</cell></row>
+        <row><cell>Fermat, P.</cell><cell>25, 26, 112</cell></row>
+        <row><cell>Fibonacci, L.</cell><cell>159</cell></row>
+        <row><cell>Fink, K.</cell><cell>26</cell></row>
+        <row><cell>Focus</cell><cell>128</cell></row>
+        <row><cell>Fundamental theorem</cell><cell>160</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Geometric curves</cell><cell>40, 48</cell></row>
+        <row><cell>Guisnée</cell><cell>156</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Harriot, T.</cell><cell>160</cell></row>
+        <row><cell>Heath, T. L.</cell><cell>26, 44, 96, 155</cell></row>
+        <row><cell>Heiberg, J. L.</cell><cell>68</cell></row>
+        <row><cell>Horner's Method</cell><cell>179</cell></row>
+        <row><cell>Hultsch, F.</cell><cell>6, 19</cell></row>
+        <!-- page 246 (PDF 268) -->
+        <row><cell>Hutton, C.</cell><cell>67</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Imaginary roots</cell><cell>175, 187</cell></row>
+        <row><cell>Irreducible cubic</cell><cell>212</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Kepler, J.</cell><cell>128</cell></row>
+        <row><cell>Klein, F.</cell><cell>13</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Leibniz, G. W.</cell><cell>40</cell></row>
+        <row><cell>Lenses</cell><cell>124-147</cell></row>
+        <row><cell>Leonardo Pisano</cell><cell>159</cell></row>
+        <row><cell>L'Hospital, G. F. A., de</cell><cell>156</cell></row>
+        <row><cell>Loci, plane and solid</cell><cell>79</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Mascheroni, L.</cell><cell>13</cell></row>
+        <row><cell>Mechanical curves</cell><cell>40, 91</cell></row>
+        <row><cell>Mean proportionals</cell><cell>47, 155, 219</cell></row>
+        <row><cell>Mersenne, Marin</cell><cell>10, 63</cell></row>
+        <row><cell>Mikami, Y.</cell><cell>179</cell></row>
+        <row><cell>Mirrors</cell><cell>127-136</cell></row>
+        <row><cell>Multiplication</cell><cell>2, 33</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Negative numbers</cell><cell>63, 111</cell></row>
+        <row><cell>Normals</cell><cell>112</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Order of curves</cell><cell>48</cell></row>
+        <row><cell>Ordinate</cell><cell>67, 88</cell></row>
+        <row><cell>Oresme, N.</cell><cell>26</cell></row>
+        <row><cell>Ovals</cell><cell>116-131, 143</cell></row>
+    </tabular>
+    <!-- The original sets no space between the P group and the Q group. -->
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Pappus</cell><cell>6, 17, 19, 21, 26, 40, 59, 63, 156, 188</cell></row>
+        <row><cell>Pappus, problem of</cell><cell>19, 21, 63</cell></row>
+        <row><cell>Parent, A.</cell><cell>147</cell></row>
+        <row><cell>Plato</cell><cell>6</cell></row>
+        <row><cell>Pliny</cell><cell>135</cell></row>
+        <row><cell>Polygon, regular</cell><cell>239</cell></row>
+        <row><cell>Problem solving</cell><cell>6</cell></row>
+        <row><cell>Ptolemy, C.</cell><cell>135</cell></row>
+        <row><cell>Quadratic equation</cell><cell>13, 34</cell></row>
+        <row><cell>Quadratrix</cell><cell>44</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <!-- second column of page 246 begins -->
+        <row><cell>Rabuel, C.</cell><cell>2, 6, 9, 17, 33, 40, 47, 55, 56, 59, 68, 79, 88, 107, 111, 112, 120, 135, 191, 208, 239</cell></row>
+        <row><cell>Remainder Theorem</cell><cell>179</cell></row>
+        <row><cell>Riccati, V.</cell><cell>2</cell></row>
+        <row><cell>Roberval, G. P., de</cell><cell>26</cell></row>
+        <row><cell>Roots</cell><cell>5</cell></row>
+        <row><cell>Roots increased or diminished</cell><cell>163</cell></row>
+        <row><cell>Roots multiplied or divided</cell><cell>172</cell></row>
+        <row><cell>Rudolph, C.</cell><cell>159</cell></row>
+        <row><cell>Rule of Signs (equations)</cell><cell>160</cell></row>
+        <row><cell>Russell, B.</cell><cell>91</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Saladino, G.</cell><cell>2</cell></row>
+        <row><cell>Scipio Ferreus</cell><cell>211</cell></row>
+        <row><cell>Signs, Rule of (equations)</cell><cell>160</cell></row>
+        <row><cell>Smith, D. E.</cell><cell>13, 26, 44, 92, 179, 211</cell></row>
+        <row><cell>Solid analytic geometry</cell><cell>147</cell></row>
+        <row><cell>Spirals</cell><cell>44</cell></row>
+        <row><cell>Steiner, J.</cell><cell>13</cell></row>
+        <row><cell>Stifel, M.</cell><cell>159</cell></row>
+        <row><cell>Supersolids (sursolids)</cell><cell>56, 80, 152</cell></row>
+        <row><cell>Symbolism</cell><cell>5, 6, 175, 180</cell></row>
+        <row><cell>Synthetic division</cell><cell>179</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Tangents</cell><cell>112</cell></row>
+        <row><cell>Tannery, P.</cell><cell>10, 17, 21</cell></row>
+        <row><cell>Tartaglia, N.</cell><cell>211</cell></row>
+        <row><cell>Taylor, C.</cell><cell>44</cell></row>
+        <row><cell>Three-dimensional space</cell><cell>147</cell></row>
+        <row><cell>Transcendental curves</cell><cell>91</cell></row>
+        <row><cell>Transformation of roots</cell><cell>164, 166</cell></row>
+        <row><cell>True roots</cell><cell>159</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Van Schooten, F.</cell><cell>2, 6, 9, 55, 147</cell></row>
+        <row><cell>Vieta, F.</cell><cell>10, 26, 43</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Weber, H.</cell><cell>13</cell></row>
+        <row><cell>Wellstein, J.</cell><cell>13</cell></row>
+    </tabular>
+    <tabular halign="left">
+        <col width="50%"/>
+        <col width="50%" halign="right"/>
+        <row><cell>Zeuthen, H. G.</cell><cell>17</cell></row>
+    </tabular>
 </appendix>
