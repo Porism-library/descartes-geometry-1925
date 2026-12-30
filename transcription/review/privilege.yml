@@ -1,0 +1,10 @@
+entry: privilege
+decisions:
+  - pdf_page: 264
+    where: "facsimile, first paragraph, line 18 (\"les lettres donnees a Paris\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "Zoomed, a small accent stands over the second e of \"donnees\", at the height and position of the accent in \"accordeés\" below; now \"donneés\", with a comment saying the mark is faint. The sense is unchanged."
+summary: "The single finding was right: the facsimile has a faint accent in \"donneés\", now transcribed and commented. The translation (PDF 265) matches the scan word for word."

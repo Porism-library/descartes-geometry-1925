@@ -1,7 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="privilege" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- No heading is printed: the title "Privilege" is the survey's, supplied. -->
     <title>Privilege</title>
-    <p>
-        Not yet transcribed (printed pages 242-243).
-    </p>
+    <!-- The facsimile of the 1637 privilege stands on page 242 (PDF 264), the translation on the -->
+    <!-- facing page 243 (PDF 265). As in the Books, the translation is given first and the -->
+    <!-- facsimile second (transcription/conventions.md); neither section title is printed. -->
+
+    <section xml:id="privilege-translation">
+        <title>Privilege</title>
+
+        <!-- page 243 (PDF 265) -->
+        <p>
+            <!-- "By the grace and privilege" is set in capitals and small capitals. -->
+            By the grace and privilege of the very Christian King, it is permitted to the author of the book entitled <pubtitle>Discourse on Method</pubtitle>, etc., together with <pubtitle>Dioptrics</pubtitle>, <pubtitle>Meteorology</pubtitle>, <em>and</em> <pubtitle>Geometry</pubtitle>, etc., to have printed wherever he wishes, within or without the Kingdom of France, and during the period of ten consecutive years, beginning on the day when the printing is completed, without any publisher (except the one whom he selects) printing it, or causing it to be printed, under any pretext or disguise, or selling or delivering any other impression except that which has been allowed, under penalty of a fine of a thousand livres, the confiscation of all the copies, etc. This is more fully set forth in the letters given at Paris, on the fourth day of May, 1637, signed by the King and his counsel, Ceberet, and sealed with the great seal of yellow wax on a simple ribbon.
+        </p>
+
+        <p>
+            The author has given permission to Jan Maire, bookseller at Leyden, to print the said book and enjoy the said privilege for the time and under the conditions agreed upon between them.
+        </p>
+
+        <p>
+            The printing is completed the eighth day of June, 1637.
+        </p>
+    </section>
+
+    <section xml:id="privilege-facsimile" xml:lang="fr">
+        <title>Priuilege</title>
+
+        <!-- page 242 (PDF 264); no 1637 page number is printed on this page. -->
+        <p>
+            <!-- Opens with a large initial P. -->
+            <!-- "donneés": a small, faint accent stands over the second e (PDF 264), placed as in "accordeés" below. -->
+            Par grace &amp; priuilege du Roy tres chrestien il est permis a l'Autheur du liure intitulé <pubtitle>Discours de la Methode &amp;c. plus la Dioptrique, les Meteores, &amp; la Geometrie &amp;c.</pubtitle> de le faire imprimer en telle part que bon luy semblera dedans &amp; dehors le royaume de France, &amp; ce pendant le terme de dix annees consequutiues, a conter du iour qu'il sera paracheué d'imprimer, sans qu'aucun autre que le libraire qu'il aura choisi le puisse imprimer, ou faire imprimer, en tout ny en partie, sous quelque pretexte ou deguisement que ce puisse estre; ny en vendre ou debiter d'autre impression que de celle qui aura esté faite par sa permission, a peine de mil liures d'amande, confiscation de tous les exemplaires &amp;c. Ainsi qu'il est plus amplement declaré dans les lettres donneés a Paris le 4 iour de May 1637. signees par le Roy en son conseil <em>Ceberet</em> &amp; seellees du grand sceau de cire iaune sur simple queuë.
+        </p>
+
+        <p>
+            l'Autheur a permis a Ian Maire marchand libraire a Leyde, d'imprimer le dit liure &amp; de iouir du dit priuilege pour le tems &amp; aux conditions entre eux accordeés.
+        </p>
+
+        <p>
+            <!-- A short stroke stands between "iour" and "de" (PDF 264); taken for a stray mark. -->
+            <em>Acheué d'imprimer le 8. iour de Iuin 1637.</em>
+        </p>
+    </section>
 </appendix>
