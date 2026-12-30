@@ -1,0 +1,597 @@
+entry: ch3
+decisions:   -
+    pdf_page: 261
+    pdf_pages: [260, 261]
+    where: "English p. 239, display \"DE or BL will be\"; facsimile 1637 p. 412, \"2a/3n √(aa+ab) pour DE ou BL\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: "Possible mathematical error: DE is twice what the rule gives. Both pages clearly print 2a/(3n)·√(a²+ab) (checked again on the full-size photograph of PDF 261), and the transcription has it. The general rule (p. 224, BL = DE = 2√u/(pn)) with p = 6a and u = a⁶ + a⁵b, √u = a²√(a²+ab), gives DE = a/(3n)·√(a²+ab), half the printed value. Rechecked: AB = p/2 = 3a, LH = t/(2n√u) and all three terms of HI follow the rule with these values; only DE does not. The error is Descartes's own, kept by the translators, so it is not a printer's slip and is not corrected. A mathematician should decide whether readers get a note."
+    reader_note: 'Possible mathematical error: the rule of page 223 gives $\mathrm{DE}=\frac{2\sqrt{u}}{pn}$, which with $p=6a$ and $u=a^6+a^5b$ is $\frac{a}{3n}\sqrt{a^2+ab}$, half the value printed here; the values given for LH, HI and LP follow the rule. Descartes''s French has the same value.'
+    card:
+      ask: "In the example of four mean proportionals, the value printed for DE is twice what the general rule gives. Is this an error in the mathematics, and should readers get a note?"
+      place: "p. 239, the value of DE or BL"
+      after: "and DE or BL will be"
+      box: [335, 232, 125, 58]
+      marks: [[348, 244, 22, 15]]
+      compare:
+        - pdf_page: 246
+          box: [150, 228, 670, 58]
+          marks: [[650, 230, 65, 54]]
+          shows: "the general rule: $\\mathrm{BL}=\\mathrm{DE}=\\frac{2\\sqrt{u}}{pn}$"
+          place: "p. 224"
+      ours: "$\\frac{2a}{3n}\\sqrt{a^2+ab}$, as printed, with no note. Here $p=6a$ and $u=a^6+a^5b$, so $\\sqrt{u}=a^2\\sqrt{a^2+ab}$ and the rule gives $\\frac{a}{3n}\\sqrt{a^2+ab}$. LH and HI on the same page follow the rule. The 1637 French prints the same $\\frac{2a}{3n}$."
+      choices:
+        - "Yes, an error. The text stays as printed, and readers get a note giving the value the rule requires."
+        - "Yes, an error, but too small to note. The text stays as printed, with no note."
+        - "No error: the printed value is right. The text stays as printed, with no note."
+      suggest: A
+      why: "Putting $p=6a$ and $u=a^6+a^5b$ into the rule gives half the printed value, and every other length in the example agrees with the rule."
+  # ---- Slips of the original, English ----
+    number: 1
+    printed_page: '239'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/12
+  - pdf_page: 178
+    where: "footnote [181], first relation after \"whence\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'whence <m>z^2=ay</m>'
+    corrected: 'whence <m>x^2=ay</m>'
+    prints: '$z^2=ay$'
+    means: '$x^2=ay$'
+    reason: 'It follows from $a:x=x:y$, and the note names only $x$ and $y$.'
+    note: "300-dpi zoom: an italic z, unlike the x of bx in the same line; a : x = x : y gives x² = ay"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 189
+    where: "p. 167, \"while the other equation y⁴−16y³+71y²−4y−420=0\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'y^4-16y^3+71y^2-4y-420=0'
+    corrected: 'y^4+16y^3+71y^2-4y-420=0'
+    prints: '$-16y^3$'
+    means: '$+16y^3$'
+    reason: 'This is the equation obtained just before and used a few lines below, where the term is printed with a plus sign; its roots $2,-5,-6,-7$ give $+16y^3$.'
+    note: "300-dpi zoom: a plain minus, unlike the plus before 71y²; (y−2)(y+5)(y+6)(y+7) = y⁴+16y³+71y²−4y−420, and the same page restates it with +16y³"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 190
+    where: "p. 168, \"to remove the second terms of\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'remove the second terms'
+    corrected: 'remove the second term'
+    prints: '"terms"'
+    means: '"term"'
+    note: "clear on the page; one equation has one second term, as the same paragraph says just before (\"remove the second term of the equation\")"
+  - pdf_page: 194
+    where: "p. 172, \"Let y = √3\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'y=\sqrt{3}'
+    corrected: 'y=x\sqrt{3}'
+    prints: '$y=\sqrt{3}$'
+    means: '$y=x\sqrt{3}$'
+    reason: 'The roots are multiplied by $\sqrt{3}$, as the coefficients that follow show, and the French has $y\propto x\sqrt{3}$.'
+    note: "the page prints y = √3 with the vinculum running on to the line end over nothing; x has dropped out. The facsimile's y ∝ x√3 fixes its place; the comment on the vinculum is kept"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 197
+    where: "footnote [206], Descartes's form of the equation"
+    reviewers: []
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'x\ *-bbx+c^3\propto 0'
+    corrected: 'x^3\ *-bbx+c^3\propto 0'
+    prints: 'no exponent $3$ on the first $x$'
+    reason: 'The note quotes the equation $x^3-b^2x+c^3=0$ of the text, and the star stands for the missing term in $x^2$.'
+    note: "zoom confirms x with no exponent; the facsimile prints x³ Left as printed: the decision does not say what the note should give."
+    number: 2
+    printed_page: '175'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/11
+  - pdf_page: 205
+    where: "p. 183, display after \"In the same way, instead of\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '-\frac{5}{16}a^4-\frac{1}{4}a^2c^2=0'
+    corrected: '+\frac{5}{16}a^4-\frac{1}{4}a^2c^2=0'
+    prints: '$-\frac{5}{16}a^4$'
+    means: '$+\frac{5}{16}a^4$'
+    reason: 'This is the equation found on page 168, restated with the plus sign on page 187; only with it does $p^2-4r$ give the coefficient $c^4-a^4$ of $y^2$ that follows.'
+    note: "278-dpi zoom shows a clear minus. The reviewer is right: p² − 4r = c⁴ − a⁴ requires r = +5/16 a⁴ − 1/4 a²c²; the line '4r = −5/4 a⁴ + a²c²' is Descartes's −4r and agrees with the plus; the facsimile prints + 5/16 a⁴. The old comment calling it consistent is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 214
+    where: "p. 192, \"none has been sucessful\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'sucessful'
+    corrected: 'successful'
+    prints: '"sucessful"'
+    means: '"successful"'
+  - pdf_page: 233
+    where: "footnote [236], Cardan quotation, \"ut Nocolaus inuenerit\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'Nocolaus'
+    corrected: 'Nicolaus'
+    prints: '"Nocolaus"'
+    means: '"Nicolaus"'
+    note: "278-dpi zoom; the same sentence has 'Nicolao' a line above"
+  - pdf_page: 233
+    where: "footnote [236], Cardan quotation, \"tradidisser\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: 'tradidisser'
+    corrected: 'tradidisset'
+    prints: '"tradidisser"'
+    means: '"tradidisset"'
+    note: "printed tradidis-/ser across the line; Cardan has tradidisset (qui cum ... tradidisset)"
+  - pdf_page: 233
+    where: "footnote [236], Cardan quotation, \"demonstrationem quæliuimus\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: 'quæliuimus'
+    corrected: 'quæsiuimus'
+    prints: '"quæliuimus"'
+    means: '"quæsiuimus"'
+    note: "zoom confirms an l; Cardan's long s read as l (Ars Magna: demonstrationem quaesiuimus). Not marked by the transcriber; added"
+  - pdf_page: 233
+    where: "footnote [236], Cardan quotation, \"quod diffcillimum fuit\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'diffcillimum'
+    corrected: 'difficillimum'
+    prints: '"diffcillimum"'
+    means: '"difficillimum"'
+  - pdf_page: 234
+    where: "footnote [238], last sentence"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: '\mathrm{FL}=\mathrm{NQ}+\mathrm{NP}'
+    corrected: '\mathrm{FL}=\mathrm{NQ}+\mathrm{NV}'
+    prints: '$\mathrm{NQ}+\mathrm{NP}$'
+    means: '$\mathrm{NQ}+\mathrm{NV}$'
+    reason: 'The text the note comments on makes the root the sum of NQ and NV, as page 208 does for the false root FL; NP is the given chord $q$.'
+    note: "300-dpi zoom shows NP clearly. The footnote mark stands after 'the required root is the sum of NQ ... and NV'; p. 208 has FL = QN + NV and fn [235] FL = KG + kg. Only NV fits"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 238
+    where: "p. 216, \"any constuction\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: 'constuction'
+    corrected: 'construction'
+    prints: '"constuction"'
+    means: '"construction"'
+  # ---- Slips of the original, facsimile ----
+  - pdf_page: 187
+    where: "Facsimile, 1637 p. 375, first term of the sum after \"on met\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 14
+    source: page
+    printed: 'y_4 \amp +\ 12y^3'
+    corrected: 'y^4 \amp +\ 12y^3'
+    prints: '$y_4$, the $4$ set low'
+    means: '$y^4$'
+    reason: 'It is the fourth power of $y+3$, and the total below begins with $y^4$.'
+    note: "the page sets the 4 on the baseline like a subscript, unlike y³ beside it"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 188
+    where: "Facsimile, 1637 p. 376, \"des 4 dimensions du terme y₄\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 15
+    source: page
+    printed: 'terme <m>y_4</m>'
+    corrected: 'terme <m>y^4</m>'
+    prints: '$y_4$, the $4$ set low'
+    means: '$y^4$'
+    reason: 'The term of four dimensions is $y^4$, the first term of the equation just above.'
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 192
+    where: "Facsimile, 1637 p. 378, last column of the sum after \"on trouuera\""
+    reviewers: []
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '-7776n^6\end{matrix} \\ \hline y^6-35ny^5+504nny^4'
+    corrected: '-7776n^6\\-7776n^6\end{matrix} \\ \hline y^6-35ny^5+504nny^4'
+    prints: 'only five terms $-7776n^6$ in the last column, no sixth'
+    reason: 'Each of the six terms after $x^6$ contributes $-7776n^6$ when $y-6n$ is put for $x$, and only six of them cancel $+46656n^6$ to leave the vanishing last term shown by the star.'
+    note: "the page shows five rows of −7776n⁶ under +46656n⁶; the English (PDF 193) has six. The comment on the blotted n of 1296n⁵ is kept Left as printed: the decision does not say what the note should give."
+    number: 3
+    printed_page: '170'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/11
+  - pdf_page: 192
+    where: "Facsimile, 1637 p. 378, \"au lieu de x⁵ * * * * −6 ∝ 0\""
+    reviewers: []
+    severity: meaning
+    verdict: question
+    about: reading
+    source: page
+    printed: '*\,*\,*\,*-6\propto 0'
+    corrected: '*\,*\,*\,*-b\propto 0'
+    prints: '$-6$'
+    means: '$-b$'
+    reason: 'The same equation is written $x^5\ *\ *\ *\ *-b\propto 0$ two lines below, and its sixth-degree form has $-bx$.'
+    note: "Full-size zoom: a clear upright figure 6, the same shape as the 6 of 'y −6n' at the top of the page and nothing like the italic b two lines below; what is printed is not in doubt. The sentence runs 'au lieu de x⁵ * * * * −6 ∝ 0, on veut auoir ... il faut premierement pour x⁵ * * * * −b ∝ 0 escrire x⁶ * * * * −bx * ∝ 0', and the working that follows uses b throughout; the English has x⁵ − b = 0. A second reviewer is not certain of the correction: x⁵ − 6 = 0 is not wrong, so 6 could be meant as a numerical example. Whether it is a slip is left to a person."
+    card:
+      ask: "The page clearly prints $x^5 - 6 = 0$ here, but two lines later, in the same sentence, the equation is $x^5 - b = 0$, and the working that follows uses $b$. Is the 6 a printer's slip for $b$?"
+      place: "Facsimile, 1637 p. 378, start of \"Cõment on fait que toutes les places d'vne Equation soient remplies\""
+      after: "Comme si au lieu de"
+      box: [185, 760, 615, 60]
+      marks: [[218, 796, 16, 19]]
+      compare:
+        - pdf_page: 192
+          box: [210, 888, 380, 38]
+          marks: [[431, 893, 16, 27]]
+          shows: "certainly the italic letter b, in $x^5 * * * * -b \\propto 0$ two lines below"
+          place: "1637 p. 378"
+        - pdf_page: 192
+          box: [200, 143, 300, 36]
+          marks: [[298, 153, 12, 18]]
+          shows: "certainly the figure 6, in $y - 6n \\propto x$"
+          place: "1637 p. 378"
+      ours: "$x^5\\ * * * * -6\\propto 0$, as printed, with a reader's note that it is perhaps a misprint for $-b$."
+      choices:
+        - "A slip for $b$. The text changes to $-b$, with a note giving the printed $-6$."
+        - "Descartes's own numerical example. The text stays $-6$, and the note is removed."
+        - "Not certain. The text stays $-6$, with the present note that it is perhaps a misprint for $-b$."
+      suggest: A
+      why: "The sentence says 'instead of [this equation] ... first write, for $x^5 - b = 0$, ...', so both must be the same equation. Everything after it is worked with $b$, and the English translation has $b$."
+    reading: 1
+    reader_note: The original prints $-6$, perhaps a misprint for $-b$. The same equation is written $x^5\ *\ *\ *\ *-b\propto 0$ two lines below, and its sixth-degree form has $-bx$.
+    number: 4
+    printed_page: '170'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/11
+  - pdf_page: 200
+    where: "Facsimile, 1637 p. 382, \"& −1y₆ pour ioindre auec +1y⁶\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 18
+    source: page
+    printed: '-1y_6'
+    corrected: '-1y^6'
+    prints: '$-1y_6$, the $6$ set low'
+    means: '$-1y^6$'
+    reason: 'It is joined with $+1y^6$ to make 0.'
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 203
+    where: "Facsimile, 1637 p. 383, \"la racine cherchée; on du moins\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 19
+    source: page
+    printed: 'cherchée; on'
+    corrected: 'cherchée; ou'
+    prints: '"on"'
+    means: '"ou"'
+    note: "oubien ... ou du moins; a turned u (600-dpi zoom by the transcriber)"
+  - pdf_page: 204
+    where: "Facsimile, 1637 p. 384, display after \"Il faut escrire\""
+    reviewers: []
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\end{matrix}y\begin{matrix}-a^4\\+c^4'
+    corrected: '\end{matrix}y^4\begin{matrix}-a^4\\+c^4'
+    prints: 'no exponent $4$ on the $y$ after the first column'
+    reason: 'The same equation is printed with $y^4$ on page 382, and the English has $y^4$.'
+    note: "300-dpi zoom: a bare y between the columns Left as printed: the decision does not say what the note should give."
+    number: 5
+    printed_page: '182'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/11
+  - pdf_page: 207
+    where: "Facsimile, 1637 p. 385, \"en deux antres\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 21
+    source: page
+    printed: 'deux antres'
+    corrected: 'deux autres'
+    prints: '"antres"'
+    means: '"autres"'
+  - pdf_page: 207
+    where: "Facsimile, 1637 p. 385, \"pour x₄ * −17xx −20x −6 ∝ 0\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 22
+    source: page
+    printed: 'x_4\ *-17xx'
+    corrected: 'x^4\ *-17xx'
+    prints: '$x_4$, the $4$ set low'
+    means: '$x^4$'
+    reason: 'It is the quartic $x^4-17x^2-20x-6=0$, written with $x^4$ a line below.'
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 207
+    where: "Facsimile, 1637 p. 385, \"+x⁴ * −17xx −20x −20x −6 ∝ 0\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 23
+    source: page
+    printed: '-20x-20x-6'
+    corrected: '-20x-6'
+    prints: '$-20x$ twice'
+    means: '$-20x$ once'
+    reason: 'It is the equation of the line above, which has one term $-20x$; with $q=20$ the factors $xx-4x-3$ and $xx+4x+2$ that follow multiply to it.'
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 208
+    where: "Facsimile, 1637 p. 386, \"la racine de y⁶ −8y⁴ −124yy +64 ∝ 0\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 24
+    source: page
+    printed: '-124yy+64'
+    corrected: '-124yy-64'
+    prints: '$+64$'
+    means: '$-64$'
+    reason: 'This is the equation found on pages 382 and 384 for $x^4-4xx-8x+35\propto 0$, whose last term is $-qq=-64$.'
+    note: "plus sign confirmed by the transcriber at 700 dpi; the rule gives −qq"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 211
+    where: "Facsimile, 1637 p. 387, \"pour ceux qui ne sçauroiet point\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 25
+    source: page
+    printed: 'sçauroiet'
+    corrected: 'sçauroiẽt'
+    prints: '"sçauroiet"'
+    means: '"sçauroiẽt"'
+    note: "the tilde of the abbreviated n is missing; the same sentence has s'auiseroiẽt"
+  - pdf_page: 215
+    where: "Facsimile, 1637 p. 389, \"a 3 on 4 dimensions\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 26
+    source: page
+    printed: 'a 3 on'
+    corrected: 'a 3 ou'
+    prints: '"on" in "3 on 4"'
+    means: '"ou"'
+  - pdf_page: 215
+    where: "Facsimile, 1637 p. 389, \"si elle en a 5, on 6\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 27
+    source: page
+    printed: 'en a 5, on'
+    corrected: 'en a 5, ou'
+    prints: '"on" in "5, on 6"'
+    means: '"ou"'
+  - pdf_page: 223
+    where: "Facsimile, 1637 p. 393, \"les vrayes seront celles de l'antre costé\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 28
+    source: page
+    printed: 'l''antre'
+    corrected: 'l''autre'
+    prints: '"antre"'
+    means: '"autre"'
+  - pdf_page: 223
+    where: "Facsimile, 1637 p. 393, display after \"assemblant ces deux quarrés, on a\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 29
+    source: page
+    printed: 'z^4-pz+qz'
+    corrected: 'z^4-pzz+qz'
+    prints: '$-pz$'
+    means: '$-pzz$'
+    reason: 'The square of EM just above has $-pzz$, and adding the square of GM does not change that term.'
+    note: "the page shows p z with a single z"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 232
+    where: "Facsimile, 1637 p. 398, Cardan's second rule, first cube root"
+    reviewers: []
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\overline{C.+\frac{1}{2}q+\sqrt{\frac{1}{4}qq-\frac{1}{27}p^3}}'
+    corrected: '\sqrt{C.+\frac{1}{2}q+\sqrt{\frac{1}{4}qq-\frac{1}{27}p^3}}'
+    prints: 'no radical sign before the first "C."'
+    reason: 'The term is a cube root, written like the second one and like both roots of the first rule.'
+    note: "300-dpi zoom of the left margin: the vinculum is printed, the radical sign is not Left as printed: the decision does not say what the note should give."
+    number: 6
+    printed_page: '210'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/11
+  - pdf_page: 232
+    where: "Facsimile, 1637 p. 398, Cardan's second rule, second cube root"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 31
+    source: page
+    printed: '\sqrt{C.+\frac{1}{4}q'
+    corrected: '\sqrt{C.+\frac{1}{2}q'
+    prints: '$\frac{1}{4}q$ in the second cube root'
+    means: '$\frac{1}{2}q$'
+    reason: 'The two cube roots of the rule differ only in the sign of the square root, and the first has $\frac{1}{2}q$.'
+    note: "300-dpi zoom: denominator 4 here, 2 in the first root"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 232
+    where: "Facsimile, 1637 p. 398, \"la ligne NP iuscrite\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 32
+    source: page
+    printed: 'iuscrite'
+    corrected: 'inscrite'
+    prints: '"iuscrite"'
+    means: '"inscrite"'
+  - pdf_page: 235
+    where: "Facsimile, 1637 p. 399, \"l'inscrite NP soit 3p/q\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 33
+    source: page
+    printed: '\frac{3p}{q}'
+    corrected: '\frac{3q}{p}'
+    prints: '$\frac{3p}{q}$'
+    means: '$\frac{3q}{p}$'
+    reason: 'The chord NP is to $q$ as 1 is to $\frac{1}{3}p$, as page 398 says, which gives $\frac{3q}{p}$; the English has the same.'
+    note: "clear on the page"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 236
+    where: "Facsimile, 1637 p. 400, Cardan's root for the false root, last term"
+    reviewers: []
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '-\frac{1}{27}^3'
+    corrected: '-\frac{1}{27}p^3'
+    prints: 'no $p$ after $\frac{1}{27}$ in the last term'
+    reason: 'The second square root repeats the first, $\sqrt{\frac{1}{4}qq-\frac{1}{27}p^3}$.'
+    note: "300-dpi zoom: 1/27 followed by the exponent 3 alone Left as printed: the decision does not say what the note should give."
+    number: 7
+    printed_page: '214'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/11
+  - pdf_page: 236
+    where: "Facsimile, 1637 p. 400, \"la racine de celle cy, z³ ∝ * + q − p\""
+    reviewers: []
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '*+q-p'
+    corrected: '*+qz-p'
+    prints: 'no $z$ after $q$'
+    reason: 'The middle term of the cubic is a multiple of $z$, as in $z^3\propto *-qz+p$ earlier in the paragraph, and the English has $+qz-p$.'
+    note: 'Left as printed: the decision does not say what the note should give.'
+    number: 8
+    printed_page: '214'
+    asked: https://github.com/Porism-library/descartes-geometry-1925/issues/11
+  - pdf_page: 244
+    where: "Facsimile, 1637 p. 404, \"Puis ayant fait a ligne BK\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 36
+    source: page
+    printed: 'fait a<!--'
+    corrected: 'fait la<!--'
+    prints: '"a ligne"'
+    means: '"la ligne"'
+    note: "the l has dropped out; clear on the page"
+  - pdf_page: 248
+    where: "Facsimile, 1637 p. 406, \"il y a queloues vnes\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 37
+    source: page
+    printed: 'queloues'
+    corrected: 'quelques'
+    prints: '"queloues"'
+    means: '"quelques"'
+  - pdf_page: 255
+    where: "Facsimile, 1637 p. 409, value of IL"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 38
+    source: page
+    printed: '+\frac{tt}{2n\sqrt{v}}}'
+    corrected: '+\frac{tt}{4nnv}}'
+    prints: '$\frac{tt}{2n\sqrt{v}}$ under the radical'
+    means: '$\frac{tt}{4nnv}$'
+    reason: 'IL is the hypotenuse of the right triangle IHL, so the second term is the square of $\mathrm{LH}=\frac{t}{2n\sqrt{v}}$.'
+    note: "the page clearly prints tt over 2n√v"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 260
+    where: "Facsimile, 1637 p. 412, value of HI, last fraction"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 39
+    source: page
+    printed: '\frac{18a^4+3a^3b}{nn\sqrt{aa+ab}}'
+    corrected: '\frac{18a^4+3a^3b}{2nn\sqrt{aa+ab}}'
+    prints: '$nn\sqrt{aa+ab}$ in the last denominator'
+    means: '$2nn\sqrt{aa+ab}$'
+    reason: 'The rule gives the term $\frac{pt}{4nn\sqrt{v}}$, which with $p=6a$, $t=6a^5+a^4b$ and $\sqrt{v}=aa\sqrt{aa+ab}$ is $\frac{18a^4+3a^3b}{2nn\sqrt{aa+ab}}$; the English has $2n^2$.'
+    note: "the page prints nn; the other two terms of HI and LH, LP agree with the rule. The comment on the blotted exponent of 10a³ is kept"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 260
+    where: "Facsimile, 1637 p. 412, \"les perdendiculaires NR & CG\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 40
+    source: page
+    printed: 'perdendiculaires'
+    corrected: 'perpendiculaires'
+    prints: '"perdendiculaires"'
+    means: '"perpendiculaires"'
+  # ---- Suspected slips that cannot be corrected here ----
+  - pdf_page: 176
+    where: "Facsimile, marginal note \"Exemple touchant l'inuentiõ de plusieurs moyẽnes proprotionelles\""
+    reviewers: []
+    severity: minor
+    verdict: rejected
+    note: "The margin clearly prints 'propro-tionelles' (full-size photograph), an evident typo for 'proportionelles'. It stands in a division title, where no correction mark can go, and the sense is plain, so the only answer would be 'keep it': kept as printed with its comment. No question."
+  - pdf_page: 200
+    where: "Facsimile, 1637 p. 382, row of remainders in the division by yy−aa−cc"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "Not a slip of the page: the full-size zoom shows '−aacc' in the bottom row set exactly like the '−aacc' in the row above it, with the same narrow gap between aa and cc, which the entry writes −aacc (and the comment before the display already calls the remainders '−aacc and −aa−cc'). The transcription's '−aa\\;cc' put in a space as if a sign were missing; corrected to −aacc and the 'as printed' comment removed."
+  - pdf_page: 249
+    where: "English p. 227, footnote [246], \"the circle IPL, of which the diameter is t\""
+    reviewers: []
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints an italic 't', and the entry has it. The translators' note is wrong (the circle LPI has diameter LI, as the text says), but what they meant is not certain, so it cannot be corrected. The note only names a circle the main text already describes, so neither the mathematics nor the sense of the text changes. Kept as printed with its comment; no question."
+summary: "All three reviewer findings were slips of the original, confirmed on zooms: −5/16 a⁴ (PDF 205) and NP for NV (fn [238], PDF 234) are marked for correction, and the doubled DE (PDF 260/261) is Descartes's own error, left as a question for a mathematician. Forty slips are marked CORRECTED (13 English, 27 facsimile), from the transcriber's 'as printed' comments plus 'quæliuimus' in Cardan's Latin, with those comments removed. Three minor questions remain (a misspelled marginal title, '−aa cc' on PDF 200, 'diameter is t' in fn [246]). No transcription errors were found. Left with no decision: the p/q interchange (author's notation), 'and so on. so', 'laissieu', 'diminueés', and the damaged Cardan signs on PDF 232, which are supplied as minus."
