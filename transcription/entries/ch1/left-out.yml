@@ -1,0 +1,4 @@
+# Text on the entry's pages that belongs to no entry.
+# PDF 25: a handwritten owner's inscription ("Des minimes de Paris") reproduced at the head of
+# the facsimile page; the OCR reads it as noise beside the 1637 page number.
+- {pdf_page: 25, first_words: "Py rir | »,", last_words: "Py rir | »,", what: "handwritten owner's inscription in the facsimile, not printed text"}
