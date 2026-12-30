@@ -1,0 +1,193 @@
+entry: ch1
+decisions:
+  - pdf_page: 26
+    where: "facsimile, 1637 p. 298, line 4"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'quarrée, on'
+    corrected: 'quarrée, ou'
+    prints: '"on"'
+    means: '"ou"'
+    reason: 'The sense is "the square or cube root"; the n is a turned u.'
+    note: "the page clearly prints 'oncubique' (turned u); 'ou' is the only reading that makes sense"
+  - pdf_page: 26
+    where: "facsimile, 1637 p. 298, end of first paragraph"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'intelligibile'
+    corrected: 'intelligible'
+    prints: '"intelligibile"'
+    means: '"intelligible"'
+    note: "printed 'intel-ligibile' across the line; not a period spelling of 'intelligible'"
+  - pdf_page: 31
+    where: "footnote [15] (ch1-fn-15), \"(original page 302)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '(original page 302)'
+    corrected: '(original page 301)'
+    prints: '"original page 302"'
+    means: '"original page 301"'
+    reason: 'The quoted words stand on page 11 of this edition, which reproduces page 301 of the 1637 edition.'
+    note: "PDF 33 (page 11) carries the 1637 page number 301 and holds the quoted words; the xref target stays the same"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 32
+    where: "footnote [18], Vieta's title"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'acquationum'
+    corrected: 'aequationum'
+    prints: '"acquationum"'
+    means: '"aequationum"'
+    note: "the zoom shows a clear c; the title is De emendatione aequationum"
+  - pdf_page: 35
+    where: "footnote [20] (ch1-fn-20), French quotation"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'multiplée'
+    corrected: 'multipliée'
+    prints: '"multiplée"'
+    means: '"multipliée"'
+    note: "not a French form; the facsimile it quotes (PDF 34) prints 'multipliée'"
+  - pdf_page: 36
+    where: "footnote [24] (ch1-fn-24), first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\mathrm{R}=z'
+    corrected: '\mathrm{MR}=z'
+    prints: '$\mathrm{R}=z$'
+    means: '$\mathrm{MR}=z$'
+    reason: 'The note sets the segment MR equal to $z$, so that $\mathrm{MQ}=a-z$ and $\mathrm{MR}.\mathrm{MQ}=\overline{\mathrm{LM}}^2$ gives $z(a-z)=b^2$; the next sentence treats the other case, $\mathrm{MQ}=z$.'
+    note: "the page clearly prints R = z; R is a point, and only MR (the other root beside MQ) makes MQ = a − z follow"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 39
+    where: "footnote [25] (ch1-fn-25)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the full-size photograph shows 'For interesting contraction, see Rabuel, p. 23, et seq.' clearly, as the entry has it. The intended word is plainly 'construction' or 'constructions' (other ways of constructing the roots), but either form would do, so the misprint rule (only one correction works) is not met; no other note in the book is worded like it to decide between them. The sense is clear to any reader and the mathematics is untouched, so it is no question for a person: the text stays as printed, with no note."
+  - pdf_page: 39
+    where: "footnote [29], Latin list of Pappus"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'Aristaci'
+    corrected: 'Aristaei'
+    prints: '"Aristaci"'
+    means: '"Aristaei"'
+    note: "zoomed: the letter before the final i is c, matching the c of 'octo'; the name is Aristaeus, genitive Aristaei"
+  - pdf_page: 47
+    where: "translation, \"the geometry of solid loci\" with footnote [40]"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "footnote [40] defines 'solid loci' ('This term was commonly applied ... to the three conic sections') alongside 'plane loci' and 'linear loci', which were already <term>; 'solid loci' is now <term> too. 'Elementary geometry, that is, ...' and the facsimile's 'Geometrie des solides' are explanations, left plain"
+  - pdf_page: 49
+    where: "facsimile, 1637 p. 309, second paragraph"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'chetché'
+    corrected: 'cherché'
+    prints: '"chetché"'
+    means: '"cherché"'
+    note: "the page clearly prints 'chetché'"
+  - pdf_page: 52
+    where: "the whole page (checks: no display)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the only display on PDF 52 is the three-line CS display in footnote [47], set inline with a comment because a footnote cannot hold md; the other formulas are tall fractions inside the running lines, correctly inline"
+  - pdf_page: 52
+    where: "text before footnote [47], \"E = −k + x when E lies between A and B\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: '\mathrm{E}=-k+x'
+    corrected: '\mathrm{EB}=-k+x'
+    prints: '$\mathrm{E}=-k+x$'
+    means: '$\mathrm{EB}=-k+x$'
+    reason: 'The sentence gives the length EB in three cases, $\mathrm{EB}=k+x$ and $\mathrm{EB}=k-x$ before it; the facsimile reads "EB ... -- k + x" in the same place.'
+    note: "the page clearly prints E = −k + x; E is a point and the two cases before it are values of EB"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 52
+    where: "footnote [47], last sentence"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'of this edition.'
+    corrected: 'of this edition).'
+    prints: 'no closing parenthesis after "of this edition"'
+    reason: 'The parenthesis opened before "page 32" is never closed.'
+    note: "the page prints '(page 32 of this edition.' with no closing bracket Left as printed: the decision does not say what the note should give."
+  - pdf_page: 53
+    where: "facsimile, 1637 p. 311, \"si on la nomme K\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page prints a roman capital K in the prose and italic k in the formulas; an inconsistent notation, not a slip, so kept as printed (new rule in conventions.md, PDF 53)"
+  - pdf_page: 54
+    where: "facsimile, 1637 p. 312, second paragraph"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'trosiesme'
+    corrected: 'troisiesme'
+    prints: '"trosiesme"'
+    means: '"troisiesme"'
+    note: "printed 'trosief-me' across the line; the i is missing"
+  - pdf_page: 57
+    where: "facsimile, 1637 p. 313, \"on en trounera aussy infinies\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: 'trounera'
+    corrected: 'trouuera'
+    prints: '"trounera"'
+    means: '"trouuera"'
+    note: "zoomed: the fifth letter has the arch of n at the top, unlike the u before it; a turned u"
+  - pdf_page: 58
+    where: "facsimile, 1637 p. 314, line 1"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: 'trouuuer'
+    corrected: 'trouuer'
+    prints: '"trouuuer"'
+    means: '"trouuer"'
+    note: "the page clearly prints three u's"
+summary: "Every finding was checked on the scan. The page really does print 13 slips, each now marked with a CORRECTED comment and a misprint decision: two formulas (R = z for MR = z, E = −k + x for EB = −k + x), an unclosed parenthesis, a wrong page number and nine misspelled words. The checks' missing-display finding and the capital K were rejected, 'solid loci' was made a <term>, and 'contraction' in footnote [25] is left as a question (construction or constructions). All seven of the transcriber's proposed rules were sound and were added to conventions.md (the spelling rule also records the word-joining rule), with a new rule that inconsistent notation like the capital K is kept as printed."
