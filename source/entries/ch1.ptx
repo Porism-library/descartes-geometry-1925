@@ -1,8 +1,546 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Problems the construction of which requires only straight lines and circles -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Problems the construction of which requires only straight lines and circles</title>
-    <p>
-        Not yet transcribed (printed pages 1-37).
-    </p>
+    <title>Problems the Construction of Which Requires Only Straight Lines and Circles</title>
+    <!-- page 1 (PDF 23): the divisional title page, which prints only "BOOK FIRST". -->
+    <!-- The Book prints the English translation and the 1637 facsimile on alternating pages -->
+    <!-- ("the translation runs page for page with the facing original", footnote [2]).  -->
+    <!-- They are given here as two sections, each continuous, with a page comment where each -->
+    <!-- printed page begins; neither section title is a heading the scan prints in that form. -->
+
+    <!-- Original: the English heading on PDF 24, "The Geometry of René Descartes / BOOK I", -->
+    <!-- above the chapter title -->
+    <section xml:id="ch1-translation">
+        <title>The Geometry of René Descartes. Book I</title>
+
+        <!-- page 2 (PDF 24) -->
+        <p xml:id="ch1-p-unity">
+            Any problem in geometry can easily be reduced to such terms that a knowledge of the lengths of certain straight lines is sufficient for its construction.<!-- Original: footnote [1] --><fn xml:id="ch1-fn-1">Large collections of problems of this nature are contained in the following works: Vincenzo Riccati and Girolamo Saladino, <pubtitle>Institutiones Analyticae</pubtitle>, Bologna, 1765; Maria Gaetana Agnesi, <pubtitle>Istituzioni Analitiche</pubtitle>, Milan, 1748; Claude Rabuel, <pubtitle>Commentaires sur la Géométrie de M. Descartes</pubtitle>, Lyons, 1730 (hereafter referred to as Rabuel); and other books of the same period or earlier.</fn>
+            Just as arithmetic consists of only four or five operations, namely, addition, subtraction, multiplication, division and the extraction of roots, which may be considered a kind of division, so in geometry, to find required lines it is merely necessary to add or subtract other lines; or else, taking one line which I shall call <term>unity</term> in order to relate it as closely as possible to numbers,<!-- Original: footnote [2] --><fn xml:id="ch1-fn-2">Van Schooten, in his Latin edition of 1683, has this note: <q><foreign xml:lang="la">Per unitatem intellige lineam quandam determinatam, qua ad quamvis reliquarum linearum talem relationem habeat, qualem unitas ad certum aliquem numerum.</foreign></q> <pubtitle>Geometria a Renato Des Cartes, una cum notis Florimondi de Beaune, opera atque studio Francisci à Schooten</pubtitle>, Amsterdam, 1683, p. 165 (hereafter referred to as Van Schooten). <!-- The next sentences are a paragraph of their own at the foot of PDF 24, with no footnote mark; a footnote holds no paragraphs, so they are joined to footnote [2], which they follow on the page. --> In general, the translation runs page for page with the facing original. On account of figures and footnotes, however, this plan is occasionally varied, but not in such a way as to cause the reader any serious inconvenience.</fn>
+            and which can in general be chosen arbitrarily, and having given two other lines, to find a fourth line which shall be to one of the given lines as the other is to unity (which is the same as multiplication); or, again, to find a fourth line which is to one of the given lines as unity is to the other (which is equivalent to division); or, finally, to find one, two, or several mean proportionals between unity and some other line (which is the same
+            <!-- page 5 (PDF 27) -->
+            as extracting the square root, cube root, etc., of the given line.<!-- Original: footnote [3] --><fn xml:id="ch1-fn-3">While in arithmetic the only exact roots obtainable are those of perfect powers, in geometry a length can be found which will represent exactly the square root of a given line, even though this line be not commensurable with unity. Of other roots, Descartes speaks later.</fn>
+            And I shall not hesitate to introduce these arithmetical terms into geometry, for the sake of greater clearness.
+        </p>
+        <p>
+            For example, let AB be taken as unity, and let it be required to multiply BD by BC. I have only to join the points A and C, and draw DE parallel to CA; then BE is the product of BD and BC.
+        </p>
+        <p>
+            If it be required to divide BE by BD, I join E and D, and draw AC parallel to DE; then BC is the result of the division.
+        </p>
+        <p>
+            If the square root of GH is desired, I add, along the same straight line, FG equal to unity; then, bisecting FH at K, I describe the circle FIH about K as a center, and draw from G a perpendicular and extend it to I, and GI is the required root. I do not speak here of cube root, or other roots, since I shall speak more conveniently of them later.
+        </p>
+        <p>
+            Often it is not necessary thus to draw the lines on paper, but it is sufficient to designate each by a single letter. Thus, to add the lines BD and GH, I call one <m>a</m> and the other <m>b</m>, and write <m>a+b</m>. Then <m>a-b</m> will indicate that <m>b</m> is subtracted from <m>a</m>; <m>ab</m> that <m>a</m> is multiplied by <m>b</m>; <m>\frac{a}{b}</m> that <m>a</m> is divided by <m>b</m>; <m>aa</m> or <m>a^2</m> that <m>a</m> is multiplied by itself; <m>a^3</m> that this result is multiplied by <m>a</m>, and so on, indefinitely.<!-- Original: footnote [4] --><fn xml:id="ch1-fn-4">Descartes uses <m>a^3</m>, <m>a^4</m>, <m>a^5</m>, <m>a^6</m>, and so on, to represent the respective powers of <m>a</m>, but he uses both <m>aa</m> and <m>a^2</m> without distinction. For example, he often has <m>aabb</m>, but he also uses <m>\frac{3a^2}{4b^2}</m>.</fn>
+            Again, if I wish to extract the square root of <m>a^2+b^2</m>, I write <m>\sqrt{a^2+b^2}</m>; if I wish to extract the cube root of <m>a^3-b^3+ab^2</m>, I write <m>\sqrt[3]{a^3-b^3+ab^2}</m>, and similarly for other roots.<!-- Original: footnote [5] --><fn xml:id="ch1-fn-5">Descartes writes: <m>\sqrt{C.\,a^3-b^3+abb}</m>. See original, <xref ref="ch1-fac-notation" text="custom">page 299, line 9</xref>.</fn>
+            Here it must be observed that by <m>a^2</m>, <m>b^3</m>, and similar expressions, I ordinarily mean only simple lines, which, however, I name squares, cubes, etc., so that I may make use of the terms employed in algebra.<!-- Original: footnote [6] --><fn xml:id="ch1-fn-6">At the time this was written, <m>a^2</m> was commonly considered to mean the surface of a square whose side is <m>a</m>, and <m>b^3</m> to mean the volume of a cube whose side is <m>b</m>; while <m>b^4</m>, <m>b^5</m>, <m>\ldots</m> were unintelligible as geometric forms. Descartes here says that <m>a^2</m> does not have this meaning, but means the line obtained by constructing a third proportional to 1 and <m>a</m>, and so on.</fn>
+        </p>
+        <!-- page 6 (PDF 28) -->
+        <p>
+            It should also be noted that all parts of a single line should always be expressed by the same number of dimensions, provided unity is not determined by the conditions of the problem. Thus, <m>a^3</m> contains as many dimensions as <m>ab^2</m> or <m>b^3</m>, these being the component parts of the line which I have called <m>\sqrt[3]{a^3-b^3+ab^2}</m>. It is not, however, the same thing when unity is determined, because unity can always be understood, even where there are too many or too few dimensions; thus, if it be required to extract the cube root of <m>a^2b^2-b</m>, we must consider the quantity <m>a^2b^2</m> divided once by unity, and the quantity <m>b</m> multiplied twice by unity.<!-- Original: footnote [7] --><fn xml:id="ch1-fn-7">Descartes seems to say that each term must be of the third degree, and that therefore we must conceive of both <m>a^2b^2</m> and <m>b</m> as reduced to the proper dimension.</fn>
+        </p>
+        <p>
+            Finally, so that we may be sure to remember the names of these lines, a separate list should always be made as often as names are assigned or changed. For example, we may write, <m>\mathrm{AB}=1</m>, that is AB is equal to 1;<!-- Original: footnote [8] --><fn xml:id="ch1-fn-8">Van Schooten adds <q><foreign xml:lang="la">seu unitati</foreign>,</q> p. 3. Descartes writes, <m>\mathrm{AB}\propto 1</m>. He seems to have been the first to use this symbol. Among the few writers who followed him, was Hudde (1633-1704). It is very commonly supposed that <m>\propto</m> is a ligature representing the first two letters (or diphthong) of <q>æquare.</q> See, for example, M. Aubry's note in W. W. R. Ball's <pubtitle>Recréations Mathématiques et Problèmes des Temps Anciens et Modernes</pubtitle>, French edition, Paris, 1909, Part III, p. 164.</fn>
+            <m>\mathrm{GH}=a</m>, <m>\mathrm{BD}=b</m>, and so on.
+        </p>
+        <p>
+            If, then, we wish to solve any problem, we first suppose the solution already effected,<!-- Original: footnote [9] --><fn xml:id="ch1-fn-9">This plan, as is well known, goes back to Plato. It appears in the work of Pappus as follows: <q>In analysis we suppose that which is required to be already obtained, and consider its connections and antecedents, going back until we reach either something already known (given in the hypothesis), or else some fundamental principle (axiom or postulate) of mathematics.</q> <pubtitle>Pappi Alexandrini Collectiones quae supersunt e libris manu scriptis edidit Latina interpellatione et commentariis instruxit Fredericus Hultsch</pubtitle>, Berlin, 1876-1878; vol. II, p. 635 (hereafter referred to as Pappus). See also Commandinus, <pubtitle>Pappi Alexandrini Mathematicae Collectiones</pubtitle>, Bologna, 1588, with later editions. <!-- A second paragraph of footnote [9] begins here; a footnote holds no paragraphs, so the two are joined. --> Pappus of Alexandria was a Greek mathematician who lived about 300 A.D. His most important work is a mathematical treatise in eight books, of which the first and part of the second are lost. This was made known to modern scholars by Commandinus. The work exerted a happy influence on the revival of geometry in the seventeenth century. Pappus was not himself a mathematician of the first rank, but he preserved for the world many extracts or analyses of lost works, and by his commentaries added to their interest.</fn>
+            and give names to all the lines that seem needful for its construction,<mdash/>to those that are unknown as well as to those that are known.<!-- Original: footnote [10] --><fn xml:id="ch1-fn-10">Rabuel calls attention to the use of <m>a, b, c, \ldots</m> for known, and <m>x, y, z, \ldots</m> for unknown quantities (p. 20).</fn>
+            Then, making no distinction between known and unknown lines, we must unravel the difficulty in any way that shows most naturally
+            <!-- page 9 (PDF 31) -->
+            the relations between these lines, until we find it possible to express a single quantity in two ways.<!-- Original: footnote [11] --><fn xml:id="ch1-fn-11">That is, we must solve the resulting simultaneous equations.</fn>
+            This will constitute an <term>equation</term>, since the terms of one of these two expressions are together equal to the terms of the other.
+        </p>
+        <p>
+            We must find as many such equations as there are supposed to be unknown lines;<!-- Original: footnote [12] --><fn xml:id="ch1-fn-12">Van Schooten (p. 149) gives two problems to illustrate this statement. Of these, the first is as follows: Given a line segment AB containing any point C, required to produce AB to D so that the rectangle AD.DB shall be equal to the square on CD. He lets <m>\mathrm{AC}=a</m>, <m>\mathrm{CB}=b</m>, and <m>\mathrm{BD}=x</m>. Then <m>\mathrm{AD}=a+b+x</m>, and <m>\mathrm{CD}=b+x</m>, whence <m>ax+bx+x^2=b^2+2bx+x^2</m> and <m>x=\frac{b^2}{a-b}</m>.</fn>
+            but if, after considering everything involved, so many cannot be found, it is evident that the question is not entirely determined. In such a case we may choose arbitrarily lines of known length for each unknown line to which there corresponds no equation.<!-- Original: footnote [13] --><fn xml:id="ch1-fn-13">Rabuel adds this note: <q>We may say that every indeterminate problem is an infinity of determinate problems, or that every problem is determined either by itself or by him who constructs it</q> (p. 21).</fn>
+        </p>
+        <p>
+            If there are several equations, we must use each in order, either considering it alone or comparing it with the others, so as to obtain a value for each of the unknown lines; and so we must combine them until there remains a single unknown line<!-- Original: footnote [14] --><fn xml:id="ch1-fn-14">That is, a line represented by <m>x, x^2, x^3, x^4, \ldots</m><!-- A small mark like a tick stands before the dots on PDF 31; read as part of the comma. --></fn>
+            which is equal to some known line, or whose square, cube, fourth power, fifth power, sixth power, etc., is equal to the sum or difference of two or more quantities,<!-- Original: footnote [15] --><fn xml:id="ch1-fn-15">In the older French, <q><foreign xml:lang="fr">le quarré, ou le cube, ou le quarré de quarré, ou le sursolide, ou le quarré de cube &amp;c.</foreign>,</q> as seen on <xref ref="ch1-fac-equations" text="custom">page 11</xref> (original page 301).</fn><fn xml:id="ch1-corrected-1">The original prints <q>original page 302</q>, an apparent typo for <q>original page 301</q>. The quoted words stand on page 11 of this edition, which reproduces page 301 of the 1637 edition.</fn>
+            one of which is known, while the others consist of mean proportionals between unity and this square, or cube, or fourth power, etc., multiplied by other known lines. I may express this as follows:
+            <md>
+                <mrow>\amp z=b,</mrow>
+                <mrow>\text{or }\amp z^2=-az+b^2,</mrow>
+                <mrow>\text{or }\amp z^3=az^2+b^2z-c^3,</mrow>
+                <mrow>\text{or }\amp z^4=az^3-c^3z+d^4, \textit{ etc.}</mrow>
+            </md>
+            That is, <m>z</m>, which I take for the unknown quantity, is equal to <m>b</m>; or, the square of <m>z</m> is equal to the square of <m>b</m> diminished by <m>a</m> multiplied by <m>z</m>; or, the cube of <m>z</m> is equal to <m>a</m> multiplied by the square of <m>z</m>, plus the square of <m>b</m> multiplied by <m>z</m>, diminished by the cube of <m>c</m>; and similarly for the others.
+        </p>
+        <!-- page 10 (PDF 32) -->
+        <p>
+            Thus, all the unknown quantities can be expressed in terms of a single quantity,<!-- Original: footnote [16] --><fn xml:id="ch1-fn-16">See <xref ref="ch1-fac-reduce" text="custom">line 20 on the opposite page</xref>.</fn>
+            whenever the problem can be constructed by means of circles and straight lines, or by conic sections, or even by some other curve of degree not greater than the third or fourth.<!-- Original: footnote [17] --><fn xml:id="ch1-fn-17">Literally, <q>Only one or two degrees greater.</q></fn>
+        </p>
+        <p>
+            But I shall not stop to explain this in more detail, because I should deprive you of the pleasure of mastering it yourself, as well as of the advantage of training your mind by working over it, which is in my opinion the principal benefit to be derived from this science. Because, I find nothing here so difficult that it cannot be worked out by any one at all familiar with ordinary geometry and with algebra, who will consider carefully all that is set forth in this treatise.<!-- Original: footnote [18] --><fn xml:id="ch1-fn-18">In the Introduction to the 1637 edition of <pubtitle>La Géométrie</pubtitle>, Descartes made the following remark: <q>In my previous writings I have tried to make my meaning clear to everybody; but I doubt if this treatise will be read by anyone not familiar with the books on geometry, and so I have thought it superfluous to repeat demonstrations contained in them.</q> See <pubtitle>Oeuvres de Descartes</pubtitle>, edited by Charles Adam and Paul Tannery, Paris, 1897-1910, vol. VI, p. 368. In a letter written to Mersenne in 1637 Descartes says: <!-- The quotation runs over three paragraphs, each opened with a quotation mark and only the last closed; a footnote holds no paragraphs, so they are joined, and the marks are kept as printed. --><lq/>I do not enjoy speaking in praise of myself, but since few people can understand my geometry, and since you wish me to give you my opinion of it, I think it well to say that it is all I could hope for, and that in <pubtitle>La Dioptrique</pubtitle> and <pubtitle>Les Météores</pubtitle>, I have only tried to persuade people that my method is better than the ordinary one. I have proved this in my geometry, for in the beginning I have solved a question which, according to Pappus, could not be solved by any of the ancient geometers. <lq/>Moreover, what I have given in the second book on the nature and properties of curved lines, and the method of examining them, is, it seems to me, as far beyond the treatment in the ordinary geometry, as the rhetoric of Cicero is beyond the a, b, c of children. <ellipsis/> <lq/>As to the suggestion that what I have written could easily have been gotten from Vieta, the very fact that my treatise is hard to understand is due to my attempt to put nothing in it that I believed to be known either by him or by any one else. <ellipsis/> I begin the rules of my algebra with what Vieta wrote at the very end of his book, <pubtitle>De emendatione aequationum</pubtitle>. <ellipsis/> Thus, I begin where he left off.<rq/> <pubtitle>Oeuvres de Descartes, publiées par Victor Cousin</pubtitle>, Paris, 1824, Vol. VI, p. 294 (hereafter referred to as Cousin). <!-- New paragraph in the footnote. --> In another letter to Mersenne, written April 20, 1646, Descartes writes as follows: <q>I have omitted a number of things that might have made it (the geometry) clearer, but I did this intentionally, and would not have it otherwise. The only suggestions that have been made concerning changes in it are in regard to rendering it clearer to readers, but most of these are so malicious that I am completely disgusted with them.</q> Cousin, Vol. IX, p. 553. <!-- New paragraph in the footnote. --> In a letter to the Princess Elizabeth, Descartes says: <q>In the solution of a geometrical problem I take care, as far as possible, to use as lines of reference parallel lines or lines at right angles; and I use no theorems except those which assert that the sides of similar triangles are proportional, and that in a right triangle the square of the hypotenuse is equal to the sum of the squares of the sides. I do not hesitate to introduce several unknown quantities, so as to reduce the question to such terms that it shall depend only on these two theorems.</q> Cousin, Vol. IX, p. 143.</fn><fn xml:id="ch1-corrected-2">The original prints <q>acquationum</q>, an apparent typo for <q>aequationum</q>.</fn>
+        </p>
+        <!-- page 13 (PDF 35) -->
+        <p>
+            I shall therefore content myself with the statement that if the student, in solving these equations, does not fail to make use of division wherever possible, he will surely reach the simplest terms to which the problem can be reduced.
+        </p>
+        <p xml:id="ch1-p-ordinary">
+            And if it can be solved by ordinary geometry, that is, by the use of straight lines and circles traced on a plane surface,<!-- Original: footnote [19] --><fn xml:id="ch1-fn-19">For a discussion of the possibility of constructions by the compasses and straight edge, see Jacob Steiner, <pubtitle>Die geometrischen Constructionen ausgeführt mittelst der geraden Linie und eines festen Kreises</pubtitle>, Berlin, 1833. For briefer treatments, consult Enriques, <pubtitle>Fragen der Elementar-Geometrie</pubtitle>, Leipzig, 1907; Klein, <pubtitle>Problems in Elementary Geometry</pubtitle>, trans. by Beman and Smith,<!-- "trans. by Beman and Smith" is in italic with the title on PDF 35. --> Boston, 1897; Weber und Wellstein, <pubtitle>Encyklopädie der Elementaren Geometrie</pubtitle>, Leipzig, 1907. The work by Mascheroni, <pubtitle>La geometria del compasso</pubtitle>, Pavia, 1797, is interesting and well known.</fn>
+            when the last equation shall have been entirely solved there will remain at most only the square of an unknown quantity, equal to the product of its root by some known quantity, increased or diminished by some other quantity also known.<!-- Original: footnote [20] --><fn xml:id="ch1-fn-20">That is, an expression of the form <m>z^2=az\pm b</m>. <q><foreign xml:lang="fr">Esgal a ce qui se produit de l'Addition, ou soustraction de sa racine multipliée par quelque quantité connue, &amp; de quelque autre quantité aussy connue</foreign>,</q> as it appears in <xref ref="ch1-fac-plans" text="custom">line 14, opposite page</xref>.</fn><fn xml:id="ch1-corrected-3">The original prints <q>multiplée</q>, an apparent typo for <q>multipliée</q>.</fn>
+            Then this root or unknown line can easily be found. For example, if I have <m>z^2=az+b^2</m>,<!-- Original: footnote [21] --><fn xml:id="ch1-fn-21">Descartes proposes to show how a quadratic may be solved geometrically.</fn>
+            I construct a right triangle NLM with one side LM, equal to <m>b</m>, the square root of the known quantity <m>b^2</m>, and the other side, LN, equal to <m>\frac{1}{2}a</m>, that is, to half the other known quantity which was multiplied by <m>z</m>, which I supposed to be the unknown line. Then prolonging MN, the hypotenuse<!-- Original: footnote [22] --><fn xml:id="ch1-fn-22">Descartes says <q><foreign xml:lang="fr">prolongeant MN la baze de ce triangle</foreign>,</q> because the hypotenuse was commonly taken as the base in earlier times.</fn>
+            of this triangle, to O, so that NO is equal to NL, the whole line OM is the required line <m>z</m>.<!-- The z here is printed upright on PDF 35. --> This is expressed in the following way:<!-- Original: footnote [23] --><fn xml:id="ch1-fn-23">From the figure <m>\mathrm{OM}.\mathrm{PM}=\overline{\mathrm{LM}}^2</m>. If <m>\mathrm{OM}=z</m>, <m>\mathrm{PM}=z-a</m>, and since <m>\mathrm{LM}=b</m>, we have <m>z\,(z-a)=b^2</m> or <m>z^2=az+b^2</m>. Again, <m>\mathrm{MN}=\sqrt{\frac{1}{4}a^2+b^2}</m>, whence <m>\mathrm{OM}=z=\mathrm{ON}+\mathrm{MN}=\frac{1}{2}a+\sqrt{\frac{1}{4}a^2+b^2}</m>. Descartes ignores the second root, which is negative.</fn>
+            <md>
+                <mrow>z=\frac{1}{2}a+\sqrt{\frac{1}{4}a^2+b^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            But if I have <m>y^2=-ay+b^2</m>, where <m>y</m> is the quantity whose value is desired, I construct the same right triangle NLM, and on the hypotenuse
+            <!-- page 14 (PDF 36) -->
+            MN lay off NP equal to NL, and the remainder PM is <m>y</m>, the desired root. Thus I have
+            <md>
+                <mrow>y=-\frac{1}{2}a+\sqrt{\frac{1}{4}a^2+b^2}.</mrow>
+            </md>
+            In the same way, if I had
+            <md>
+                <mrow>x^4=-ax^2+b^2,</mrow>
+            </md>
+            PM would be <m>x^2</m> and I should have
+            <md>
+                <mrow>x=\sqrt{-\frac{1}{2}a+\sqrt{\frac{1}{4}a^2+b^2}},</mrow>
+            </md>
+            and so for other cases.
+        </p>
+        <p>
+            Finally, if I have <m>z^2=az-b^2</m>, I make NL equal to <m>\frac{1}{2}a</m> and LM equal to <m>b</m><!-- This b is printed upright on PDF 36. --> as before; then, instead of joining the points M and N, I draw MQR parallel to LN, and with N as a center describe a circle through L cutting MQR in the points Q and R; then <m>z</m>, the line sought, is either MQ or MR, for in this case it can be expressed in two ways, namely:<!-- Original: footnote [24] --><fn xml:id="ch1-fn-24">Since <m>\mathrm{MR}.\mathrm{MQ}=\overline{\mathrm{LM}}^2</m>, then if <m>\mathrm{MR}=z</m>, we have <m>\mathrm{MQ}=a-z</m>, and so <m>z(a-z)=b^2 \quad\text{or}\quad z^2=az-b^2</m>.<!-- This line and the two lines for MQ and MR below are set as displays on PDF 36; a footnote cannot hold a display, so they are inline. --> If, instead of this, <m>\mathrm{MQ}=z</m>, then <m>\mathrm{MR}=a-z</m>, and again, <m>z^2=az-b^2</m>. Furthermore, letting O be the mid-point of QR, <m>\mathrm{MQ}=\mathrm{OM}-\mathrm{OQ}=\frac{1}{2}a-\sqrt{\frac{1}{4}a^2-b^2}</m>,<!-- The minus before b^2 is printed as a broken double dash on PDF 36. --> and <m>\mathrm{MR}=\mathrm{MO}+\mathrm{OR}=\frac{1}{2}a+\sqrt{\frac{1}{4}a^2-b^2}</m>. Descartes here gives both roots, since both are positive. If MR is tangent to the circle, that is, if <m>b=\frac{1}{2}a</m>, the roots will be equal; while if <m>b>\frac{1}{2}a</m>, the line MR will not meet the circle and both roots will be imaginary. Also, since <m>\mathrm{RM}.\mathrm{QM}=\overline{\mathrm{LM}}^2</m>, <m>z_1z_2=b^2</m>, and <m>\mathrm{RM}+\mathrm{QM}=z_1+z_2=a</m>.</fn><fn xml:id="ch1-corrected-4">The original prints <m>\mathrm{R}=z</m>, an apparent misprint for <m>\mathrm{MR}=z</m>. The note sets the segment MR equal to <m>z</m>, so that <m>\mathrm{MQ}=a-z</m> and <m>\mathrm{MR}.\mathrm{MQ}=\overline{\mathrm{LM}}^2</m> gives <m>z(a-z)=b^2</m>; the next sentence treats the other case, <m>\mathrm{MQ}=z</m>.</fn>
+            <md>
+                <mrow>z=\frac{1}{2}a+\sqrt{\frac{1}{4}a^2-b^2},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>z=\frac{1}{2}a-\sqrt{\frac{1}{4}a^2-b^2}.</mrow>
+            </md>
+        </p>
+        <!-- page 17 (PDF 39) -->
+        <p>
+            And if the circle described about N and passing through L neither cuts nor touches the line MQR, the equation has no root, so that we may say that the construction of the problem is impossible.
+        </p>
+        <p>
+            These same roots can be found by many other methods;<!-- Original: footnote [25] --><fn xml:id="ch1-fn-25">For interesting contraction, see Rabuel, p. 23, et seq.</fn>
+            I have given these very simple ones to show that it is possible to construct all the problems of ordinary geometry by doing no more than the little covered in the four figures that I have explained.<!-- Original: footnote [26] --><fn xml:id="ch1-fn-26">It will be seen that Descartes considers only three types of the quadratic equation in <m>z</m>, namely, <m>z^2+az-b^2=0</m>, <m>z^2-az-b^2=0</m>, and <m>z^2-az+b^2=0</m>. It thus appears that he has not been able to free himself from the old traditions to the extent of generalizing the meaning of the coefficients,<mdash/>as negative and fractional as well as positive. He does not consider the type <m>z^2+az+b^2=0</m>, because it has no positive roots.</fn>
+            This is one thing which I believe the ancient mathematicians did not observe, for otherwise they would not have put so much labor into writing so many books in which the very sequence of the propositions shows that they did not have a sure method of finding all,<!-- Original: footnote [27] --><fn xml:id="ch1-fn-27"><q><foreign xml:lang="fr">Qu'ils n'ont point eu la vraye methode pour les trouuer toutes.</foreign></q></fn>
+            but rather gathered together those propositions on which they had happened by accident.
+        </p>
+        <p>
+            This is also evident from what Pappus has done in the beginning of his seventh book,<!-- Original: footnote [28] --><fn xml:id="ch1-fn-28">See <xref ref="ch1-fn-9" text="custom">Note [9]</xref>.</fn>
+            where, after devoting considerable space to an enumeration of the books on geometry written by his predecessors,<!-- Original: footnote [29] --><fn xml:id="ch1-fn-29">See Pappus, Vol. II, p. 637. Pappus here gives a list of books that treat of analysis, in the following words: <q><foreign xml:lang="la">Illorum librorum, quibus de loco, <foreign xml:lang="grc">ἀναλυόμενος</foreign><!-- The smooth breathing is set as a separate mark before the alpha on PDF 39. --> sive resoluto agitur, ordo hic est. Euclidis datorum liber unus, Apollonii de proportionis sectione libri duo, de spatii sectione duo, de sectione determinata duo, de tactionibus duo, Euclidis porismatum libri tres, Apollonii inclinationum libri duo, eiusdem locorum planorum duo, conicorum octo, Aristaei locorum solidorum libri duo.</foreign></q> See also the Commandinus edition of Pappus, 1660 edition, pp. 240-252.</fn><fn xml:id="ch1-corrected-5">The original prints <q>Aristaci</q>, an apparent typo for <q>Aristaei</q>.</fn>
+            he finally refers to a question which he says that neither Euclid nor Apollonius nor any one else had been able to solve completely;<!-- Original: footnote [30] --><fn xml:id="ch1-fn-30">For the history of this problem, see Zeuthen: <pubtitle>Die Lehre von den Kegelschnitten im Alterthum</pubtitle>, Copenhagen, 1886. Also, Adam and Tannery, <pubtitle>Oeuvres de Descartes</pubtitle>, vol. 6, p. 723.</fn>
+            and these are his words:
+        </p>
+        <p>
+            <q><foreign xml:lang="la">Quem autem dicit (Apollonius) in tertio libro locum ad tres, &amp; quatuor lineas ab Euclide perfectum non esse, neque ipse perficere poterat, neque aliquis alius; sed neque paululum quid addere iis, quæ
+            <!-- page 18 (PDF 40) -->
+            Euclides scripsit, per ea tantum conica, quæ usque ad Euclidis tempora præmonstrata sunt, &amp;c.</foreign></q><!-- Original: footnote [31] --><fn xml:id="ch1-fn-31">Pappus, Vol. II, pp. 677, et seq., Commandinus edition of 1660, p. 251. Literally, <q>Moreover, he (Apollonius) says that the problem of the locus related to three or four lines was not entirely solved by Euclid, and that neither he himself, nor any one else has been able to solve it completely, nor were they able to add anything at all to those things which Euclid had written, by means of the conic sections only which had been demonstrated before Euclid.</q> Descartes arrived at the solution of this problem four years before the publication of his geometry, after spending five or six weeks on it. See his letters, Cousin, Vol. VI, p. 294, and Vol. VI, p. 224.</fn>
+        </p>
+        <p>
+            A little farther on, he states the question as follows:
+        </p>
+        <!-- The Latin quotation runs over two paragraphs: the first opens with a quotation mark -->
+        <!-- and does not close; the second opens one and closes it.  Kept so with lq and rq. -->
+        <p>
+            <lq/><foreign xml:lang="la">At locus ad tres, &amp; quatuor lineas, in quo (Apollonius) magnifice se jactat, &amp; ostentat, nulla habita gratia ei, qui prius scripserat, est hujusmodi.</foreign><!-- Original: footnote [32] --><fn xml:id="ch1-fn-32">Given as follows in the edition of Pappus by Hultsch, previously quoted: <q><foreign xml:lang="la">Sed hic ad tres et quatuor lineas locus quo magnopere gloriatur simul addens ei qui conscripserit gratiam habendam esse, sic se habet.</foreign></q></fn>
+            <foreign xml:lang="la">Si positione datis tribus rectis lineis ab uno &amp; eodem puncto, ad tres lineas in datis angulis rectæ lineæ ducantur, &amp; data sit proportio rectanguli contenti duabus ductis ad quadratum reliquæ: punctum contingit positione datum solidum locum, hoc est unam ex tribus conicis sectionibus. Et si ad quatuor rectas lineas positione datas in datis angulis lineæ ducantur; &amp; rectanguli duabus ductis contenti ad contentum duabus reliquis proportio data sit; similiter punctum datum coni sectionem positione continget. Si quidem igitur ad duas tantum locus planus ostensus est. Quod si ad plures quam quatuor, punctum continget locos non adhuc cognitos, sed lineas tantum dictas; quales autem sint, vel quam habeant proprietatem, non constat: earum unam, neque primam, &amp; quæ manifestissima videtur, composuerunt ostendentes utilem esse. Propositiones autem ipsarum hæ sunt.</foreign>
+        </p>
+        <p>
+            <lq/><foreign xml:lang="la">Si ab aliquo puncto ad positione datas rectas lineas quinque ducantur rectæ lineæ in datis angulis, &amp; data sit proportio solidi parallelepipedi rectanguli, quod tribus ductis lineis continetur ad solidum parallelepipedum rectangulum, quod continetur reliquis duabus, &amp; data quapiam linea, punctum positione datam lineam continget. Si autem ad sex, &amp; data sit proportio solidi tribus lineis contenti ad solidum, quod tribus reliquis continetur; rursus punctum continget positione datam lineam. Quod si ad plures quam sex, non adhuc habent dicere, an data sit proportio cujuspiam contenti quatuor lineis ad id quod reliquis continetur,
+            <!-- page 21 (PDF 43) -->
+            quoniam non est aliquid contentum pluribus quam tribus dimensionibus.</foreign><rq/><!-- Original: footnote [33] --><fn xml:id="ch1-fn-33">This may be somewhat freely translated as follows: <!-- The translation runs over three paragraphs, each opened with a quotation mark and only the last closed; a footnote holds no paragraphs, so they are joined, and the marks are kept as printed. --><lq/>The problem of the locus related to three or four lines, about which he (Apollonius) boasts so proudly, giving no credit to the writer who has preceded him, is of this nature: If three straight lines are given in position, and if straight lines be drawn from one and the same point, making given angles with the three given lines; and if there be given the ratio of the rectangle contained by two of the lines so drawn to the square of the other, the point lies on a solid locus given in position, namely, one of the three conic sections. <lq/>Again, if lines be drawn making given angles with four straight lines given in position, and if the rectangle of two of the lines so drawn bears a given ratio to the rectangle of the other two; then, in like manner, the point lies on a conic section given in position. It has been shown that to only two lines there corresponds a plane locus. But if there be given more than four lines, the point generates loci not known up to the present time (that is, impossible to determine by common methods), but merely called <sq>lines</sq>. It is not clear what they are, or what their properties. One of them, not the first but the most manifest, has been examined, and this has proved to be helpful. (Paul Tannery, in the <pubtitle>Oeuvres de Descartes</pubtitle>, differs with Descartes in his translation of Pappus. He translates as follows: <foreign xml:lang="fr">Et on n'a fait la synthèse d' aucune de ces lignes, ni montré qu'elle servit pour ces lieux, pas même pour celle qui semblerait la première et la plus indiquée.</foreign>) These, however, are the propositions concerning them. <lq/>If from any point straight lines be drawn making given angles with five straight lines given in position, and if the solid rectangular parallelepiped contained by three of the lines so drawn bears a given ratio to the solid rectangular parallelepiped contained by the other two and any given line whatever, the point lies on a <sq>line</sq> given in position. Again, if there be six lines, and if the solid contained by three of the lines bears a given ratio to the solid contained by the other three lines, the point also lies on a <sq>line</sq> given in position. But if there be more than six lines, we cannot say whether a ratio of something contained by four lines is given to that which is contained by the rest, since there is no figure of more than three dimensions.<rq/></fn>
+        </p>
+        <p>
+            Here I beg you to observe in passing that the considerations that forced ancient writers to use arithmetical terms in geometry, thus making it impossible for them to proceed beyond a point where they could see clearly the relation between the two subjects, caused much obscurity and embarrassment, in their attempts at explanation.
+        </p>
+        <p>
+            Pappus proceeds as follows:
+        </p>
+        <p>
+            <q><foreign xml:lang="la">Acquiescunt autem his, qui paulo ante talia interpretati sunt; neque unum aliquo pacto comprehensibile significantes quod his continetur. Licebit autem per conjunctas proportiones hæc, &amp; dicere &amp; demonstrare universe in dictis proportionibus, atque his in hunc modum. Si ab aliquo puncto ad positione datas rectas lineas ducantur rectæ lineæ in datis angulis, &amp; data sit proportio conjuncta ex ea, quam habet una ductarum ad unam, &amp; altera ad alteram, &amp; alia ad aliam, &amp; reliqua ad datam lineam,<!-- A speck like a full stop follows this comma on PDF 43. --> si sint septem; si vero octo, &amp; reliqua ad reliquam: punctum continget positione datas lineas. Et similiter quotcumque sint
+            <!-- page 22 (PDF 44) -->
+            impares vel pares multitudine, cum hæc, ut dixi, loco ad quatuor lineas respondeant, nullum igitur posuerunt ita ut linea nota sit, &amp;c.</foreign></q><!-- Original: footnote [34] --><fn xml:id="ch1-fn-34">This rather obscure passage may be translated as follows: <q>For in this are agreed those who formerly interpreted these things (that the dimensions of a figure cannot exceed three) in that they maintain that a figure that is contained by these lines is not comprehensible in any way. This is permissible, however, both to say and to demonstrate generally by this kind of proportion, and in this manner: If from any point straight lines be drawn making given angles with straight lines given in position; and if there be given a ratio compounded of them, that is the ratio that one of the lines drawn has to one, the second has to a second, the third to a third, and so on to the given line if there be seven lines, or, if there be eight lines, of the last to a last, the point lies on the lines that are given in position. And similarly, whatever may be the odd or even number, since these, as I have said, correspond in position to the four lines; therefore they have not set forth any method so that a line may be known.</q> The meaning of the passage appears from that which follows in the text.</fn>
+        </p>
+        <p>
+            The question, then, the solution of which was begun by Euclid and carried farther by Apollonius, but was completed by no one, is this:
+        </p>
+        <p>
+            Having three, four or more lines given in position, it is first required to find a point from which as many other lines may be drawn, each making a given angle with one of the given lines, so that the rectangle of two of the lines so drawn shall bear a given ratio to the square of the third (if there be only three); or to the rectangle of the other two (if there be four), or again, that the parallelepiped<!-- Original: footnote [35] --><fn xml:id="ch1-fn-35">That is, continued product.</fn>
+            constructed upon three shall bear a given ratio to that upon the other two and any given line (if there be five), or to the parallelepiped upon the other three (if there be six); or (if there be seven) that the product obtained by multiplying four of them together shall bear a given ratio to the product of the other three, or (if there be eight) that the product of four of them shall bear a given ratio to the product of the other four. Thus the question admits of extension to any number of lines.
+        </p>
+        <p>
+            Then, since there is always an infinite number of different points satisfying these requirements, it is also required to discover and trace the curve containing all such points.<!-- Original: footnote [36] --><fn xml:id="ch1-fn-36">It is here that the essential feature of the work of Descartes may be said to begin.</fn>
+            Pappus says that when there are only three or four lines given, this line is one of the three conic sections, but he does not undertake to determine, describe, or explain the nature of the line required<!-- Original: footnote [37] --><fn xml:id="ch1-fn-37">See <xref ref="ch1-fac-question" text="custom">line 19 on the opposite page</xref>.</fn>
+            when the question involves a greater number of lines. He only adds that the ancients recognized one of them which they had shown to be useful, and which seemed the simplest,
+            <!-- page 25 (PDF 47) -->
+            and yet was not the most important.<!-- Original: footnote [38] --><fn xml:id="ch1-fn-38">See <xref ref="ch1-fac-question" text="custom">lines 5-10 from the foot of page 23</xref>.</fn>
+            This led me to try to find out whether, by my own method, I could go as far as they had gone.<!-- Original: footnote [39] --><fn xml:id="ch1-fn-39">Descartes gives here a brief summary of his solution, which he amplifies later.</fn>
+        </p>
+        <p>
+            First, I discovered that if the question be proposed for only three, four, or five lines, the required points can be found by elementary geometry, that is, by the use of the ruler and compasses only, and the application of those principles that I have already explained, except in the case of five parallel lines. In this case, and in the cases where there are six, seven, eight, or nine given lines, the required points can always be found by means of the geometry of <term>solid loci</term>,<!-- Original: footnote [40] --><fn xml:id="ch1-fn-40">This term was commonly applied by mathematicians of the seventeenth century to the three conic sections, while the straight line and circle were called <term>plane loci</term>, and other curves <term>linear loci</term>. See Fermat, <pubtitle>Isagoge ad Locos Planos et Solidos</pubtitle>, Toulouse, 1679.</fn>
+            that is, by using some one of the three conic sections. Here, again, there is an exception in the case of nine parallel lines. For this and the cases of ten, eleven, twelve, or thirteen given lines, the required points may be found by means of a curve of degree next higher than that of the conic sections. Again, the case of thirteen parallel lines must be excluded, for which, as well as for the cases of fourteen, fifteen, sixteen, and seventeen lines, a curve of degree next higher than the preceding must be used; and so on indefinitely.
+        </p>
+        <p>
+            Next, I have found that when only three or four lines are given, the required points lie not only all on one of the conic sections but sometimes on the circumference of a circle or even on a straight line.<!-- Original: footnote [41] --><fn xml:id="ch1-fn-41">Degenerate or limiting forms of the conic sections.</fn>
+        </p>
+        <p>
+            When there are five, six, seven, or eight lines, the required points lie on a curve of degree next higher than the conic sections, and it is impossible to imagine such a curve that may not satisfy the conditions of the problem; but the required points may possibly lie on a conic section, a circle, or a straight line. If there are nine, ten, eleven, or twelve lines, the required curve is only one degree higher than the preceding, but any such curve may meet the requirements, and so on to infinity.
+        </p>
+        <!-- page 26 (PDF 48) -->
+        <p>
+            Finally, the first and simplest curve after the conic sections is the one generated by the intersection of a parabola with a straight line in a way to be described presently.
+        </p>
+        <p>
+            I believe that I have in this way completely accomplished what Pappus tells us the ancients sought to do, and I will try to give the demonstration in a few words, for I am already wearied by so much writing.
+        </p>
+        <p>
+            Let AB, AD, EF, GH, <ellipsis/> be any number of straight lines given in position,<!-- Original: footnote [42] --><fn xml:id="ch1-fn-42">It should be noted that these lines are given in position but not in length. They thus become lines of reference or coördinate axes, and accordingly they play a very important part in the development of analytic geometry. In this connection we may quote as follows: <q>Among the predecessors of Descartes we reckon, besides Apollonius, especially Vieta, Oresme, Cavalieri, Roberval, and Fermat, the last the most distinguished in this field; but nowhere, even by Fermat, had any attempt been made to refer several curves of different orders simultaneously to one system of coördinates, which at most possessed special significance for one of the curves. It is exactly this thing which Descartes systematically accomplished.</q> Karl Fink, <pubtitle>A Brief History of Mathematics</pubtitle>, trans. by Beman and Smith, Chicago, 1903, p. 229. <!-- A second paragraph of footnote [42] begins here; a footnote holds no paragraphs, so the two are joined. --> Heath calls attention to the fact that <q>the essential difference between the Greek and the modern method is that the Greeks did not direct their efforts to making the fixed lines of a figure as few as possible, but rather to expressing their equations between areas in as short and simple a form as possible.</q> For further discussion see D. E. Smith, <pubtitle>History of Mathematics</pubtitle>, Boston, 1923-25, Vol. II, pp. 316-331 (hereafter referred to as Smith).</fn>
+            and let it be required to find a point C, from which straight lines CB, CD, CF, CH, <ellipsis/> can be drawn, making given angles CBA, CDA, CFE, CHG, <ellipsis/> respectively, with the given lines, and
+            <!-- page 29 (PDF 51) -->
+            such that the product of certain of them is equal to the product of the rest, or at least such that these two products shall have a given ratio, for this condition does not make the problem any more difficult.
+        </p>
+        <p>
+            First, I suppose the thing done, and since so many lines are confusing, I may simplify matters by considering one of the given lines and one of those to be drawn (as, for example, AB and BC) as the principal lines, to which I shall try to refer all the others. Call the segment of the line AB between A and B, <m>x</m>, and call BC, <m>y</m>. Produce all the other given lines to meet these two (also produced if necessary) provided none is parallel to either of the principal lines. Thus, in the figure, the given lines cut AB in the points A, E, G, and cut BC in the points R, S, T.
+        </p>
+        <p>
+            Now, since all the angles of the triangle ARB are known,<!-- Original: footnote [43] --><fn xml:id="ch1-fn-43">Since BC cuts AB and AD under given angles.</fn>
+            the ratio between the sides AB and BR is known.<!-- Original: footnote [44] --><fn xml:id="ch1-fn-44">Since the ratio of the sines of the opposite angles is known.</fn>
+            If we let <m>\mathrm{AB}:\mathrm{BR}=z:b</m>, since <m>\mathrm{AB}=x</m>, we have <m>\mathrm{RB}=\frac{bx}{z}</m>; and since B lies between C and R<!-- Original: footnote [45] --><fn xml:id="ch1-fn-45">In this particular figure, of course.</fn>,
+            we have <m>\mathrm{CR}=y+\frac{bx}{z}</m>. (When R lies between C and B, CR is equal to <m>y-\frac{bx}{z}</m>, and when C lies between B and R, CR is equal to <m>-y+\frac{bx}{z}</m>) Again, the three angles of the triangle DRC are known,<!-- Original: footnote [46] --><fn xml:id="ch1-fn-46">Since CB and CD cut AD under given angles.</fn>
+            and therefore the ratio between the sides CR and CD is determined. Calling this ratio <m>z:c</m>, since <m>\mathrm{CR}=y+\frac{bx}{z}</m>, we have <m>\mathrm{CD}=\frac{cy}{z}+\frac{bcx}{z^2}</m>. Then, since
+            <!-- page 30 (PDF 52) -->
+            the lines AB, AD, and EF are given in position, the distance from A to E is known. If we call this distance <m>k</m>, then <m>\mathrm{EB}=k+x</m>; although <m>\mathrm{EB}=k-x</m> when B lies between E and A, and <m>\mathrm{EB}=-k+x</m><fn xml:id="ch1-corrected-6">The original prints <m>\mathrm{E}=-k+x</m>, an apparent misprint for <m>\mathrm{EB}=-k+x</m>. The sentence gives the length EB in three cases, <m>\mathrm{EB}=k+x</m> and <m>\mathrm{EB}=k-x</m> before it; the facsimile reads <q>EB ... -- k + x</q> in the same place.</fn> when E lies between A and B. Now the angles of the triangle ESB being given, the ratio of BE to BS is known. We may call this ratio <m>z:d</m>. Then <m>\mathrm{BS}=\frac{dk+dx}{z}</m> and <m>\mathrm{CS}=\frac{zy+dk+dx}{z}</m>.<!-- Original: footnote [47] --><fn xml:id="ch1-fn-47">We have <m>\mathrm{CS}=y+\mathrm{BS}=y+\frac{dk+dx}{z}=\frac{zy+dk+dx}{z}</m>,<!-- Set as a display of three lines on PDF 52; a footnote cannot hold a display (the schema refuses md in fn), so it is inline. --> and similarly for the other cases considered below. <!-- The next sentence is a paragraph of its own at the foot of PDF 52, with no footnote mark; a footnote holds no paragraphs, so it is joined to footnote [47], which it follows on the page. --> The translation covers the first eight lines on the original page 312 (<xref ref="ch1-fac-cd" text="custom">page 32</xref> of this edition.</fn>
+            When S lies between B and C we have <m>\mathrm{CS}=\frac{zy-dk-dx}{z}</m>, and when C lies between B and S we have <m>\mathrm{CS}=\frac{-zy+dk+dx}{z}</m>. The angles of the triangle FSC are known, and hence, also the ratio of CS to CF, or <m>z:e</m>. Therefore, <m>\mathrm{CF}=\frac{ezy+dek+dex}{z^2}</m>. Likewise, AG or <m>l</m> is given, and <m>\mathrm{BG}=l-x</m>. Also, in triangle BGT, the ratio of BG to BT, or <m>z:f</m>, is known. Therefore, <m>\mathrm{BT}=\frac{fl-fx}{z}</m> and <m>\mathrm{CT}=\frac{zy+fl-fx}{z}</m>. In triangle TCH, the ratio of TC to CH, or <m>z:g</m>, is known,<!-- Original: footnote [48] --><fn xml:id="ch1-fn-48">It should be noted that each ratio assumed has <m>z</m> as antecedent.</fn>
+            whence <m>\mathrm{CH}=\frac{gzy+fgl-fgx}{z^2}</m>.
+        </p>
+        <!-- page 33 (PDF 55) -->
+        <p>
+            And thus you see that, no matter how many lines are given in position, the length of any such line through C making given angles with these lines can always be expressed by three terms, one of which consists of the unknown quantity <m>y</m> multiplied or divided by some known quantity; another consisting of the unknown quantity <m>x</m> multiplied or divided by some other known quantity; and the third consisting of a known quantity.<!-- Original: footnote [49] --><fn xml:id="ch1-fn-49">That is, an expression of the form <m>ax+by+c</m>, where <m>a</m>, <m>b</m>, <m>c</m>, are any real positive or negative quantities, integral or fractional (not zero, since this exception is considered later).</fn>
+            An exception must be made in the case where the given lines are parallel either to AB (when the term containing <m>x</m> vanishes), or to CB (when the term containing <m>y</m> vanishes). This case is too simple to require further explanation.<!-- Original: footnote [50] --><fn xml:id="ch1-fn-50">The following problem will serve as a very simple illustration: Given three parallel lines AB, CD, EF, so placed that AB is distant 4 units from CD, and CD is distant 3 units from EF; required to find a point P such that if PL, PM, PN <!-- The small figure of this footnote is set here, between the lines, on PDF 55; it is given after this paragraph. --> be drawn through P, making angles of 90<degree/>, 45<degree/>, 30<degree/>, respectively, with the parallels. Then <m>\overline{\mathrm{PM}}^2=\mathrm{PL}.\mathrm{PN}</m>,<!-- A comma and a faint mark after it on PDF 55. --> <!-- New paragraph in the footnote. --> Let <m>\mathrm{PR}=y</m>, then <m>\mathrm{PN}=2y</m>, <m>\mathrm{PM}=\sqrt{2}(y+3)</m>, <m>\mathrm{PL}=y+7</m>. If <m>\overline{\mathrm{PM}}^2=\mathrm{PN}.\mathrm{PL}</m>, we have <m>\left[\sqrt{2}(y+3)\right]^2=2y(y+7)</m>, whence <m>y=9</m>. Therefore, the point P lies on the line XY parallel to EF and at a distance of 9 units from it. Cf. Rabuel, p. 79.</fn>
+            The signs of the terms may be either <m>+</m> or <m>-</m> in every conceivable combination.<!-- Original: footnote [51] --><fn xml:id="ch1-fn-51">Depending, of course, upon the relative positions of the given lines.</fn>
+        </p>
+        <!-- Original: unnumbered and uncaptioned figure in footnote [50], PDF 55 -->
+        <figure xml:id="ch1-figure-footnote-50">
+            <caption></caption>
+            <image source="ch1-figure-7" width="20%">
+                <description>
+                    <p>Three horizontal parallel lines, labeled at their ends from top to bottom E and F, C and D, A and B. A vertical line from a point P above them meets the top line at R and the bottom line at L; the part PR is marked y, the gap between the top and middle lines 3, and the gap between the middle and bottom lines 4. Two slanting lines run down from P: one ends on the top line at N, the other crosses the top line, meets the middle line at M, and ends on the bottom line.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            You also see that in the product of any number of these lines the degree of any term containing <m>x</m> or <m>y</m> will not be greater than the number of lines (expressed by means of <m>x</m> and <m>y</m>) whose product is found. Thus, no term will be of degree higher than the second if two lines be multiplied together, nor of degree higher than the third, if there be three lines, and so on to infinity.
+        </p>
+        <!-- page 34 (PDF 56) -->
+        <p>
+            Furthermore, to determine the point C, but one condition is needed, namely, that the product of a certain number of lines shall be equal to, or (what is quite as simple), shall bear a given ratio to the product of certain other lines. Since this condition can be expressed by a single equation in two unknown quantities,<!-- Original: footnote [52] --><fn xml:id="ch1-fn-52">That is, an indeterminate equation. <q><foreign xml:lang="fr">De plus, à cause que pour determiner le point C, il n'y a qu'une seule condition qui soit requise, à sçavoir que ce qui est produit par la multiplication d'un certain nombre de ces lignes soit égal, ou (ce qui n'est de rien plus mal-aisé) ait la proportion donnee, à ce qui est produit par la multiplication des autres; on peut prendre à discretion l'une des deux quantitez inconnuës <m>x</m> ou <m>y</m>, &amp; chercher l'autre par cette Equation.</foreign></q> Such variations in the texts of different editions are of no moment, but are occasionally introduced as matters of interest.</fn>
+            we may give any value we please to either <m>x</m> or <m>y</m> and find the value of the other from this equation. It is obvious that when not more than five lines are given, the quantity <m>x</m>, which is not used to express the first of the lines can never be of degree higher than the second.<!-- Original: footnote [53] --><fn xml:id="ch1-fn-53">Since the product of three lines bears a given ratio to the product of two others and a given line, no term can be of higher degree than the third, and therefore, than the second in <m>x</m>.</fn>
+        </p>
+        <p>
+            Assigning a value to <m>y</m>, we have <m>x^2=\pm ax\pm b^2</m>, and therefore <m>x</m> can be found with ruler and compasses, by a method already explained.<!-- Original: footnote [54] --><fn xml:id="ch1-fn-54">See <xref ref="ch1-p-ordinary" text="custom">pages 13</xref>, et seq.</fn>
+            If then we should take successively an infinite number of different values for the line <m>y</m>, we should obtain an infinite number of values for the line <m>x</m>, and therefore an infinity of different points, such as C, by means of which the required curve could be drawn.
+        </p>
+        <p>
+            This method can be used when the problem concerns six or more lines, if some of them are parallel to either AB or BC, in which case
+            <!-- page 37 (PDF 59) -->
+            either <m>x</m> or <m>y</m> will be of only the second degree in the equation, so that the point C can be found with ruler and compasses.
+        </p>
+        <p>
+            On the other hand, if the given lines are all parallel even though a question should be proposed involving only five lines, the point C cannot be found in this way. For, since the quantity <m>x</m> does not occur at all in the equation, it is no longer allowable to give a known value to <m>y</m>. It is then necessary to find the value of <m>y</m>.<!-- Original: footnote [55] --><fn xml:id="ch1-fn-55">That is, to solve the equation for <m>y</m>.</fn>
+            And since the term in <m>y</m> will now be of the third degree, its value can be found only by finding the root of a cubic equation, which cannot in general be done without the use of one of the conic sections.<!-- Original: footnote [56] --><fn xml:id="ch1-fn-56">See page 84<!-- XREF: ch2, page 84 (PDF 106), probably the solution of the five-line problem by the curve CEG -->.</fn>
+        </p>
+        <p>
+            And furthermore, if not more than nine lines are given, not all of them being parallel, the equation can always be so expressed as to be of degree not higher than the fourth. Such equations can always be solved by means of the conic sections in a way that I shall presently explain.<!-- Original: footnote [57] --><fn xml:id="ch1-fn-57">See page 107<!-- XREF: ch2, page 107 (PDF 129), target not evident: that page treats normals to curves -->.</fn>
+        </p>
+        <p>
+            Again, if there are not more than thirteen lines, an equation of degree not higher than the sixth can be employed, which admits of solution by means of a curve just one degree higher than the conic sections by a method to be explained presently.<!-- Original: footnote [58] --><fn xml:id="ch1-fn-58">This line of reasoning may be extended indefinitely. Briefly, it means that for every two lines introduced the equation becomes one degree higher and the curve becomes correspondingly more complex.</fn>
+        </p>
+        <p>
+            This completes the first part of what I have to demonstrate here, but it is necessary, before passing to the second part, to make some general statements concerning the nature of curved lines.
+        </p>
+    </section>
+
+    <!-- Original: the facsimile of the 1637 edition, "LA GEOMETRIE. LIVRE PREMIER. Des -->
+    <!-- problesmes qu'on peut construire sans y employer que des cercles & des lignes droites." -->
+    <!-- (1637 pages 297-314).  Its marginal notes, which are the section titles of the 1637 -->
+    <!-- table of contents, are given as the titles of paragraphs divisions, each beginning at -->
+    <!-- the paragraph the note stands beside.  Running heads, signatures and catchwords left out. -->
+    <!-- The long s of the facsimile is written as s (a glyph variant of s; the plain rendering); -->
+    <!-- u/v, i/j, tildes and æ are kept as printed. -->
+    <section xml:id="ch1-facsimile" xml:lang="fr">
+        <title>La Geometrie. Livre premier. Des problesmes qu'on peut construire sans y employer que des cercles &amp; des lignes droites</title>
+
+        <!-- page 3 (PDF 25); 1637 page 297.  A handwritten owner's inscription at the head of the -->
+        <!-- facsimile page is not part of the printed text and is left out. -->
+        <p>
+            Tous les Problesmes de Geometrie se peuuent facilement reduire a tels termes, qu'il n'est besoin par aprés que de connoistre la longeur de quelques lignes droites, pour les construire.
+        </p>
+
+        <paragraphs xml:id="ch1-fac-arithmetique">
+            <title>Commẽt le calcul d'Arithmetique se rapporte aux operations de Geometrie</title>
+            <p>
+                Et comme toute l'Arithmetique n'est composée, que de quatre ou cinq operations, qui sont l'Addition, la Soustraction, la Multiplication, la Diuision, &amp; l'Extraction des racines, qu'on peut prendre pour vne espece de Diuision: Ainsi n'at'on autre chose a faire en Geometrie touchant les lignes qu'on cherche, pour les preparer a estre connuës, que leur en adiouster d'autres, ou en oster, Oubien en ayant vne, que ie nommeray l'<term>vnité</term> pour la rapporter d'autant mieux aux nombres, &amp; qui peut ordinairement estre prise a discretion, puis en ayant encore deux autres, en trouuer vne quatriesme, qui soit à l'vne de ces deux, comme l'autre est a l'vnité, ce qui est le mesme que la Multiplication; oubien en trouuer vne quatriesme, qui soit a l'vne de ces deux, comme l'vnité
+                <!-- page 4 (PDF 26); 1637 page 298 -->
+                est a l'autre, ce qui est le mesme que la Diuision; ou enfin trouuer vne, ou deux, ou plusieurs moyennes proportionnelles entre l'vnité, &amp; quelque autre ligne; ce qui est le mesme que tirer la racine quarrée, ou<fn xml:id="ch1-corrected-7">The original prints <q>on</q>, an apparent typo for <q>ou</q>. The sense is <q>the square or cube root</q>; the n is a turned u.</fn> cubique, &amp;c. Et ie ne craindray pas d'introduire ces termes d'Arithmetique en la Geometrie, affin de me rendre plus intelligible<fn xml:id="ch1-corrected-8">The original prints <q>intelligibile</q>, an apparent typo for <q>intelligible</q>.</fn>.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-multiplication">
+            <title>La Multiplication</title>
+            <!-- Original: unnumbered and uncaptioned figure, 1637 page 298 (PDF 26) -->
+            <figure xml:id="ch1-figure-multiplication">
+                <caption></caption>
+                <image source="ch1-figure-1" width="45%">
+                    <description>
+                        <p>A horizontal line through the points D, A and B, in that order from left to right, and a second line falling from upper left to B, through E and C. The segment DE and the segment AC, parallel to it, join the two lines.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Soit par exemple AB l'vnité, &amp; qu'il faille multiplier BD par BC, ie n'ay qu'a ioindre les poins A &amp; C, puis tirer DE parallele a CA, &amp; BE est le produit de cete Multiplication.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-division">
+            <title>La Diuision</title>
+            <p>
+                Oubien s'il faut diuiser BE par BD, ayant ioint les poins E &amp; D, ie tire AC parallele a DE, &amp; BC est le produit de cete diuision.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-racine">
+            <title>l'Extraction de la racine quarrée</title>
+            <!-- Original: unnumbered and uncaptioned figure, 1637 page 298 (PDF 26) -->
+            <figure xml:id="ch1-figure-square-root">
+                <caption></caption>
+                <image source="ch1-figure-2" width="37%">
+                    <description>
+                        <p>A semicircle on the diameter FH, with the points F, G, K and H on the diameter from left to right, K at its middle. A perpendicular raised at G meets the semicircle at I.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Ou s'il faut tirer la racine quarrée de GH, ie luy adiouste en ligne droite FG, qui est l'vnité, &amp; diuisant FH en deux parties esgales au point K, du centre K ie tire le cercle FIH, puis esleuant du point G vne ligne droite iusques à I, à angles droits sur FH, c'est GI la racine cherchée. Ie ne dis rien icy de la racine cubique, ny des autres, à cause que i'en parleray plus commodement cy aprés.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-chiffres">
+            <title>Commẽt on peut vser de chiffres en Geometrie</title>
+            <p xml:id="ch1-fac-notation">
+                Mais souuent on n'a pas besoin de tracer ainsi ces lignes
+                <!-- page 7 (PDF 29); 1637 page 299 -->
+                sur le papier, &amp; il suffist de les designer par quelques lettres, chascune par vne seule. Comme pour adiouster la ligne BD a GH, ie nomme l'vne <m>a</m> &amp; l'autre <m>b</m>, &amp; escris <m>a+b</m>; Et <m>a-b</m>, pour soustraire <m>b</m> d'<m>a</m>; Et <m>ab</m>, pour les multiplier l'vne par l'autre; Et <m>\frac{a}{b}</m>, pour diuiser <m>a</m> par <m>b</m>; Et <m>aa</m>, ou <m>a^2</m>, pour multiplier <m>a</m> par soy mesme; Et <m>a^3</m>, pour le multiplier encore vne fois par <m>a</m>, &amp; ainsi a l'infini; Et <m>\sqrt{a^2+b^2}</m>, pour tirer la racine quarrée d'<m>a^2+b^2</m>; Et <m>\sqrt{C.\,a^3-b^3+abb}</m>, pour tirer la racine cubique d'<m>a^3-b^3+abb</m>, &amp; ainsi des autres.
+            </p>
+            <p>
+                Où il est a remarquer que par <m>a^2</m> ou <m>b^3</m> ou semblables, ie ne conçoy ordinairement que des lignes toutes simples, encore que pour me seruir des noms vsités en l'Algebre, ie les nomme des quarrés ou des cubes, &amp;c.
+            </p>
+            <p>
+                Il est aussy a remarquer que toutes les parties d'vne mesme ligne, se doiuent ordinairement exprimer par autant de dimensions l'vne que l'autre, lorsque l'vnité n'est point déterminée en la question, comme icy <m>a^3</m><!-- The exponent over this a is faint on PDF 29; read as 3. --> en contient autant qu'<m>abb</m> ou <m>b^3</m> dont se compose la ligne que i'ay nommée <m>\sqrt{C.\,a^3-b^3+abb}</m>: mais que ce n'est pas de mesme lorsque l'vnité est déterminée, a cause qu'elle peut estre sousentendue par tout ou il y a trop ou trop peu de dimensions: comme s'il faut tirer la racine cubique de <m>aabb-b</m>, il faut penser que la quantité <m>aabb</m> est diuisée vne fois par l'vnité, &amp; que l'autre quantité <m>b</m> est multipliée deux fois par la mesme.
+            </p>
+            <p>
+                <!-- page 8 (PDF 30); 1637 page 300 -->
+                Au reste affin de ne pas manquer a se souuenir des noms de ces lignes, il en faut tousiours faire vn registre separé, à mesure qu'on les pose ou qu'on les change, escriuant par exemple.
+                <md>
+                    <mrow>\mathrm{AB}\propto 1, \quad \text{c'est a dire, AB esgal à 1.}</mrow>
+                    <mrow>\mathrm{GH}\propto a</mrow>
+                    <mrow>\mathrm{BD}\propto b, \text{ \&amp;c.}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-equations-heading">
+            <title>Commẽt il faut venir aux Equatiõs qui seruent a resoudre les problesmes</title>
+            <p xml:id="ch1-fac-equations">
+                Ainsi voulant resoudre quelque problesme, on doit d'abord le considerer comme desia fait, &amp; donner des noms a toutes les lignes, qui semblent necessaires pour le construire, aussy bien a celles qui sont inconnuës, qu'aux autres. Puis sans considerer aucune difference entre ces lignes connuës, &amp; inconnuës, on doit parcourir la difficulté, selon l'ordre qui monstre le plus naturellement de tous en qu'elle sorte elles dependent mutuellement<!-- A dot like a full stop follows "mutuellement" on PDF 30; read as a speck. --> les vnes des autres, iusques a ce qu'on ait trouué moyen d'exprimer vne mesme quantité en deux façons: ce qui se nomme vne <term>Equation</term>; car les termes de l'vne de ces deux façons sont esgaux a ceux de l'autre. Et on doit trouuer autant de telles Equations, qu'on a supposé de lignes, qui estoient inconnuës. Oubien s'il ne s'en trouue pas tant, &amp; que nonobstant on n'omette rien de ce qui est desiré en la question, cela tesmoigne qu'elle n'est pas entierement determinée. Et lors on peut prendre a discretion des lignes connuës, pour toutes les inconnuës ausqu'elles ne correspond aucune Equation. Aprés cela s'il en reste encore plusieurs, il se faut seruir par ordre de chascune des Equations qui restent aussy, soit en la considerant toute seule, soit en la comparant auec les autres, pour expliquer chascune de ces lignes inconnuës; &amp; faire ainsi
+                <!-- page 11 (PDF 33); 1637 page 301 -->
+                en les demeslant, qu'il n'en demeure qu'vne seule, esgale a quelque autre, qui soit connuë, oubien dont le quarré, ou le cube, ou le quarré de quarré, ou le sursolide, ou le quarré de cube, &amp;c. soit esgal a ce, qui se produist par l'addition, ou soustraction de deux ou plusieurs autres quantités, dont l'vne soit connuë, &amp; les autres soient composées de quelques moyennes proportionnelles entre l'vnité, &amp; ce quarré, ou cube, ou quarré de quarré, &amp;c. multipliées par d'autres connuës. Ce que i'escris en cete sorte.
+                <md>
+                    <mrow>z\propto b. \text{ ou}</mrow>
+                    <mrow>z^2\propto -az+bb. \text{ ou}</mrow>
+                    <mrow>z^3\propto +az^2+bbz-c^3. \text{ ou}</mrow>
+                    <mrow>z^4\propto az^3-c^3z+d^4. \text{ \&amp;c.}</mrow>
+                </md>
+                C'est a dire, <m>z</m>, que ie prens pour la quantité inconnuë, est esgalé a <m>b</m>, ou le quarré de <m>z</m> est esgal au quarré de <m>b</m> moins <m>a</m> multiplié par <m>z</m>. ou le cube de <m>z</m> est esgal à <m>a</m> multiplié par le quarre de <m>z</m> plus le quarré de <m>b</m> multiplié par <m>z</m> moins le cube de <m>c</m>. &amp; ainsi des autres.
+            </p>
+            <p xml:id="ch1-fac-reduce">
+                Et on peut tousiours reduire ainsi toutes les quantités inconnuës à vne seule, lorsque le Problesme se peut construire par des cercles &amp; des lignes droites, ou aussy par des sections coniques, ou mesme par quelque autre ligne qui ne soit que d'vn ou deux degrés plus composée. Mais ie ne m'areste point a expliquer cecy plus en detail, a cause que ie vous osterois le plaisir de l'apprendre de vous mesme, &amp; l'vtilité de cultiuer vostre esprit en vous y exerceant, qui est a mon auis la principale, qu'on puisse
+                <!-- page 12 (PDF 34); 1637 page 302 -->
+                tirer de cete science. Aussy que ie n'y<!-- The apostrophe is faint or missing on PDF 34. --> remarque rien de si difficile, que ceux qui seront vn peu versés en la Geometrie commune, &amp; en l'Algebre, &amp; qui prendront garde a tout ce qui est en ce traité, ne puissent trouuer.
+            </p>
+            <p>
+                C'est pourquoy ie me contenteray icy de vous auertir, que pourvû qu'en demeslant ces Equations on ne manque point a se seruir de toutes les diuisions, qui seront possibles, on aura infalliblement les plus simples termes, ausquels la question puisse estre reduite.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-plans-heading">
+            <title>Quels sont les problesmes plans</title>
+            <p xml:id="ch1-fac-plans">
+                Et que si elle peut estre resolue par la Geometrie ordinaire, c'est a dire, en ne se seruant que de lignes droites &amp; circulaires tracées sur vne superficie plate, lorsque la derniere Equation aura esté entierement démeslée, il n'y restera tout au plus qu'vn quarré inconnu, esgal a ce qui se produist de l'Addition, ou soustraction de sa racine multipliée par quelque quantité connue, &amp; de quelque autre quantité aussy connue<!-- As printed: no full stop. -->
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-resoluent">
+            <title>Comment ils se resoluent</title>
+            <!-- Original: unnumbered and uncaptioned figure, 1637 page 302 (PDF 34) -->
+            <figure xml:id="ch1-figure-circle-nlm">
+                <caption></caption>
+                <image source="ch1-figure-3" width="50%">
+                    <description>
+                        <p>A right triangle NLM with the right angle at L, LN vertical and LM horizontal. A dotted circle with center N passes through L and cuts the line MN, prolonged beyond N, at O, and the line MN between N and M at P.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Et lors cete<!-- Printed with a broken t, like "cere", on PDF 34. --> racine, ou ligne inconnue se trouue aysement. Car si i'ay par exemple
+                <md>
+                    <mrow>z^2\propto az+bb</mrow>
+                </md>
+                ie fais le triangle rectangle NLM, dont le costé LM est esgal à <m>b</m> racine quarrée de la quantité connue <m>bb</m>, &amp; l'autre LN est <m>\frac{1}{2}a</m>, la moitié de l'autre quantité connue, qui estoit multipliée par <m>z</m> que ie suppose estre la ligne inconnue. puis prolongeant MN la baze de ce triangle,
+                <!-- page 15 (PDF 37); 1637 page 303 -->
+                iusques a O, en sorte qu'NO soit esgale a NL, la toute OM est <m>z</m> la ligne cherchée. Et elle s'exprime en cete sorte
+                <md>
+                    <mrow>z\propto \frac{1}{2}a+\sqrt{\frac{1}{4}aa+bb}.</mrow>
+                </md>
+            </p>
+            <p>
+                Que si iay <m>yy\propto -ay+bb</m>, &amp; qu'<m>y</m> soit la quantité qu'il faut trouuer, ie fais le mesme triangle rectangle NLM, &amp; de sa baze MN i'oste NP esgale a NL, &amp; le reste PM est <m>y</m> la racine cherchée. De façon que iay <m>y\propto -\frac{1}{2}a+\sqrt{\frac{1}{4}aa+bb}</m>. Et tout de mesme si i'auois <m>x^4\propto -ax^2+b^2</m>. PM seroit <m>x^2</m>. &amp; i'aurois <m>x\propto \sqrt{-\frac{1}{2}a+\sqrt{\frac{1}{4}aa+bb}}</m>: &amp; ainsi des autres.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure, 1637 page 303 (PDF 37) -->
+            <figure xml:id="ch1-figure-circle-mqr">
+                <caption></caption>
+                <image source="ch1-figure-4" width="29%">
+                    <description>
+                        <p>A right angle at L, with LN vertical and LM horizontal. A vertical line through M, parallel to LN, carries the points Q and R above M. An arc of the circle with center N through L rises from L and cuts the vertical line through M at Q and again higher up at R.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Enfin si i'ay
+                <md>
+                    <mrow>z^2\propto az-bb:</mrow>
+                </md>
+                ie fais NL esgale à <m>\frac{1}{2}a</m>, &amp; LM esgale à <m>b</m> cõme deuãt, puis, au lieu de ioindre les poins MN, ie tire MQR parallele a LN. &amp; du centre N par L ayant descrit vn cercle qui la couppe aux poins Q &amp; R, la ligne cherchée <m>z</m> est MQ, oubiẽ MR, car en ce cas elle s'exprime en deux façons, a sçauoir <m>z\propto \frac{1}{2}a+\sqrt{\frac{1}{4}aa-bb}</m>, &amp; <m>z\propto \frac{1}{2}a-\sqrt{\frac{1}{4}aa-bb}</m>.
+            </p>
+            <p>
+                Et si le cercle, qui ayant son centre au point N, passe par le point L, ne couppe ny ne touche la ligne droite MQR, il n'y a aucune racine en l'Equation, de façon qu'on peut assurer que la construction du problesme proposé est impossible.
+            </p>
+            <p>
+                <!-- page 16 (PDF 38); 1637 page 304 -->
+                Au reste ces mesmes racines se peuuent trouuer par vne infinité d'autres moyens, &amp; i'ay seulement veulu mettre ceux cy, comme fort simples, affin de faire voir qu'on peut construire tous les Problesmes de la Geometrie ordinaire, sans faire autre chose que le peu qui est compris dans les quatre figures que i'ay expliquées. Ce que ie ne croy pas que les anciens ayent remarqué. car autrement ils n'eussent pas pris la peine d'en escrire tant de gros liures, ou le seul ordre de leurs propositions nous fait connoistre qu'ils n'ont point eu la vraye methode pour les trouuer toutes, mais qu'ils ont seulement ramassé celles qu'ils ont rencontrées.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-pappus">
+            <title>Exemple tiré de Pappus</title>
+            <p>
+                Et on le peut voir aussy fort clairement de ce que Pappus a mis au commencement de son septiesme liure, ou aprés s'estre aresté quelque tems a denombrer tout ce qui auoit esté escrit en Geometrie par ceux qui l'auoient precedé, il parle enfin d'vne<!-- The apostrophe is faint or missing on PDF 38. --> question, qu'il dit que ny Euclide, ny Apollonius, ny aucun autre n'auoient sceu entierement resoudre. &amp; voycy ses mots.
+            </p>
+            <!-- Original: a marginal note in italic beside the Latin quotation, PDF 38 -->
+            <aside>
+                <p>
+                    <em>Ie cite plutost la version latine que le texte grec affin que chascun l'entende plus aysement.</em>
+                </p>
+            </aside>
+            <p>
+                <foreign xml:lang="la">Quem autem dicit (Apollonius) in tertio libro locum ad tres, &amp; quatuor lineas ab Euclide perfectum non esse, neque ipse perficere poterat, neque aliquis alius: sed neque paululum quid addere iis, quæ Euclides scripsit, per ea tantum conica, quæ usque ad Euclidis tempora præmonstrata sunt, &amp;c.</foreign>
+            </p>
+            <p>
+                Et vn peu aprés il explique ainsi qu'elle est cete question.
+            </p>
+            <p>
+                <foreign xml:lang="la">At locus ad tres, &amp; quatuor lineas, in quo (Apollonius) magnifice se iactat, &amp; ostentat, nulla habita gratia ei, qui prius scripserat, est hujusmodi. Si positione datis tribus
+                <!-- page 19 (PDF 41); 1637 page 305 -->
+                rectis lineis ab uno &amp; eodem puncto, ad tres lineas in datis angulis rectæ lineæ ducantur, &amp; data sit proportio rectanguli contenti duabus ductis ad quadratum reliquæ: punctum contingit positione datum solidum locum, hoc est unam ex tribus conicis sectionibus. Et si ad quatuor rectas lineas positione datas in datis angulis lineæ ducantur; &amp; rectanguli duabus ductis contenti ad contentum duabus reliquis proportio data sit: similiter punctum datum coni sectionem positione continget. Si quidem igitur ad duas tantum locus planus ostensus est. Quod si ad plures quam quatuor, punctum continget locos non adhuc cognitos, sed lineas tantum dictas; quales autem sint, vel quam habeant proprietatem, non constat: earum unam, neque primam, &amp; quæ manifestissima videtur, composuerunt ostendentes utilem esse. propositiones autem ipsarum hæ sunt.</foreign>
+            </p>
+            <p>
+                <foreign xml:lang="la">Si ab aliquo puncto ad positione datas rectas lineas quinque ducantur rectæ lineæ in datis angulis, &amp; data sit proportio solidi parallelepipedi rectanguli, quod tribus ductis lineis continetur ad solidum parallelepipedum rectangulum, quod continetur reliquis duabus, &amp; data quapiam linea, punctum positione datam lineam continget. Si autem ad sex, &amp; data sit proportio solidi tribus lineis contenti ad solidum, quod tribus reliquis continetur; rursus punctum continget positione datam lineam. Quod si ad plures quam sex, non adhuc habent dicere, an data sit proportio cuiuspiã contenti quatuor lineis ad id quod reliquis continetur, quoniam non est aliquid contentum pluribus quam tribus dimensionibus.</foreign>
+            </p>
+            <p>
+                Ou ie vous prie de remarquer en passant, que le scrupule, que faisoient les anciens d'vser des termes de l'Arithmetique en la Geometrie, qui ne pouuoit proceder,
+                <!-- page 20 (PDF 42); 1637 page 306 -->
+                que de ce qu'ils ne voyoient pas assés clairement leur rapport, causoit beaucoup d'obscurité, &amp; d'embaras, en la façon dont ils s'expliquoient. car Pappus poursuit en cete sorte.
+            </p>
+            <p>
+                <foreign xml:lang="la">Acquiescunt autem his, qui paulo ante talia interpretati sunt. neque unum aliquo pacto comprehensibile significantes quod his continetur. Licebit autẽ per coniunctas proportiones hæc, &amp; dicere, &amp; demonstrare universe in dictis proportionibus, atque his in hunc modum. Si ab aliquo puncto ad positione datas rectas lineas ducantur rectæ lineæ in datis angulis, &amp; data sit proportio coniuncta ex ea, quam habet una ductarum ad unam, &amp; altera ad alteram, &amp; alia ad aliam, &amp; reliqua ad datam lineam, si sint septem; si vero octo, &amp; reliqua ad reliquam: punctum continget positione datas<!-- A mark like an accent stands over the second a of "datas" on PDF 42; read as a speck. --> lineas. Et similiter quotcumque sint impares vel pares multitudine; cum hæc, ut dixi, loco ad quatuor lineas respondeant, nullum igitur posuerunt ita ut linea nota sit, &amp;c.</foreign>
+            </p>
+            <p xml:id="ch1-fac-question">
+                La question donc qui auoit esté commencée a resoudre par Euclide, &amp; poursuiuie par Apollonius, sans auoir esté acheuée par personne, estoit telle. Ayant trois ou quatre ou plus grand nombre de lignes droites données par position; premierement on demande vn point, duquel on puisse tirer autant d'autres lignes droites, vne sur chascune des données, qui façent auec elles des angles donnés, &amp; que le rectangle contenu en deux de celles, qui seront ainsi tirées d'vn mesme point, ait la proportion donnée auec le quarré de la troisiesme, s'il n'y en a que trois; oubien auec le rectangle des deux autres, s'il y en a quatre; oubien, s'il y en a cinq, que le parallelepipede composé de trois ait la proportion donnée auec le parallelepipede
+                <!-- page 23 (PDF 45); 1637 page 307 -->
+                composé des deux qui restent, &amp; d'vne autre ligne donnée. Ou s'il y en a six, que le parallelepipede cõposé de trois ait la proportion donnée auec le parallelepipede des trois autres. Ou s'il y en a sept, que ce qui se produist lorsqu'on en multiplie quatre l'vne par l'autre, ait la raison donnée auec ce qui se produist par la multiplication des trois autres, &amp; encore d'vne autre ligne donnée; Ou s'il y en a huit, que le produit de la multiplication de quatre ait la proportion donnée auec le produit des quatre autres. Et ainsi cete question se peut estendre a tout autre nombre de lignes. Puis a cause qu'il y a tousiours vne infinité de diuers poins qui peuuent satisfaire a ce qui est icy demandé, il est aussy requis de connoistre, &amp; de tracer la ligne, dans laquelle ils doiuent tous se trouuer. &amp; Pappus dit que lorsqu'il n'y a que trois ou quatre lignes droites données, c'est en vne des trois sections coniques. mais il n'entreprend point de la determiner, ny de la descrire. non plus que d'expliquer celles ou tous ces poins se doiuent trouuer, lorsque la question est proposée en vn plus grand nombre de lignes. Seulement il aiouste que les anciens en auoient imaginé vne qu'ils monstroient y estre vtile, mais qui sembloit la plus manifeste, &amp; qui n'estoit pas toutefois la premiere. Ce qui m'a donné occasion d'essayer si par la methode dont ie me sers on peut aller aussy loin qu'ils ont esté.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-reponse">
+            <title>Response à la question de Pappus</title>
+            <p>
+                Et premierement i'ay connu que cete question n'estant proposée qu'en trois, ou quatre, ou cinq lignes, on peut tousiours trouuer les poins cherchés par la Geometrie simple; c'est a dire en ne se seruant que de la reigle &amp; du
+                <!-- page 24 (PDF 46); 1637 page 308 -->
+                compas, ny ne faisant autre chose, que ce qui a desia esté dit; excepté seulement lorsqu'il y a cinq lignes données, si elles sont toutes paralleles. Auquel cas, comme aussy lorsque la question est proposée en six, ou 7, ou 8, ou 9 lignes, on peut tousiours trouuer les poins cherchés par la Geometrie des solides; c'est a dire en y employant quelqu'vne des trois sections coniques. Excepté seulement lorsqu'il y a neuf lignes données, si elles sont toutes paralleles. Auquel cas derechef, &amp; encore en 10, 11, 12, ou 13 lignes on peut trouuer les poins cherchés par le moyen d'vne ligne courbe qui soit d'vn degré plus composée que les sections coniques. Excepté en treize si elles sont toutes paralleles, auquel cas, &amp; en quatorze, 15, 16, &amp; 17 il y faudra employer vne ligne courbe encore d'vn degré plus composée que la precedente. &amp; ainsi a l'infini.
+            </p>
+            <p>
+                Puis iay trouué aussy, que lorsqu'il ny a que trois ou quatre lignes données, les poins cherchés se rencontrent tous, non seulement en l'vne des trois sections coniques, mais quelquefois aussy en la circonference d'vn cercle, ou en vne ligne droite. Et que lorsqu'il y en a cinq, ou six, ou sept, ou huit, tous ces poins se rencontrent en quelque vne des lignes, qui sont d'vn degré plus composées que les sections coniques, &amp; il est impossible d'en imaginer aucune qui ne soit vtile a cete question; mais ils peuuent aussy derechef se rencontrer en vne section conique, ou en vn cercle, ou en vne ligne droite. Et s'il y en a neuf, ou 10, ou 11, ou 12, ces poins se rencontrent en vne ligne, qui ne peut estre que d'vn degré plus composée que les precedentes; mais toutes celles
+                <!-- page 27 (PDF 49); 1637 page 309 -->
+                qui sont d'vn degré plus composées y peuuent seruir, &amp; ainsi a l'infini.
+            </p>
+            <p>
+                Au reste la premiere, &amp; la plus simple de toutes aprés les sections coniques, est celle qu'on peut descrire par l'intersection d'vne Parabole, &amp; d'vne ligne droite, en la façon qui sera tantost expliquée. En sorte que ie pense auoir entierement satisfait a ce que Pappus nous dit auoir esté cherché<fn xml:id="ch1-corrected-9">The original prints <q>chetché</q>, an apparent typo for <q>cherché</q>.</fn> en cecy par les anciens. &amp; ie tascheray d'en mettre la demonstration en peu de mots. car il m'ennuie desia d'en tant escrire.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure, 1637 page 309 (PDF 49) -->
+            <figure xml:id="ch1-figure-pappus">
+                <caption></caption>
+                <image source="ch1-figure-5" width="87%">
+                    <description>
+                        <p>The figure for the problem of Pappus. A horizontal line carries the points E, A, B and G from left to right. A line through E rises to S and falls to F at the lower left; a line through A rises to R and falls to D at the bottom; a line through G rises to T and falls to the lower right. A dotted line from the top passes through T, S, R and B and ends at the point C below the horizontal line. Dotted lines join C to F, to D and to H, a point on the line through G, so that CB, CD, CF and CH are the lines drawn from C to the given lines.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Soient AB, AD, EF, GH, &amp;c. plusieurs lignes donnees par position, &amp; qu'il faille trouuer vn point, comme C, duquel ayant tiré d'autres lignes droites sur les données, comme CB, CD, CF, &amp; CH, en sorte que les angles CBA, CDA, CFE, CHG, &amp;c. soient donnés,
+                <!-- page 28 (PDF 50); 1637 page 310 -->
+                &amp; que ce qui est produit par la multiplication d'vne partie de ces lignes, soit esgal a ce qui est produit par la multiplication des autres, oubien qu'ils ayent quelque autre proportion donnée, car cela ne rend point la question plus difficile.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-termes">
+            <title>Commẽt on doit poser les termes pour venir à l'Equation en cet exemple</title>
+            <p xml:id="ch1-fac-cd">
+                Premierement ie suppose la chose comme desia faite, &amp; pour me demesler de la cõfusion de toutes ces lignes, ie considere l'vne des données, &amp; l'vne de celles qu'il faut trouuer, par exemple AB, &amp; CB, comme les principales, &amp; ausquelles ie tasche de rapporter ainsi toutes les autres. Que le segment de la ligne AB, qui est entre les poins A &amp; B, soit nommé <m>x</m>. &amp; que BC soit nommé <m>y</m>. &amp; que toutes les autres lignes données soient prolongées, iusques a ce qu'elles couppent ces deux, aussy prolongées s'il est besoin, &amp; si elles ne leur sont point paralleles. comme vous voyés icy qu'elles couppent la ligne AB aux poins A, E, G, &amp; BC aux poins R, S, T. Puis a cause que tous les angles du triangle ARB sont donnés, la proportion, qui est entre les costés AB, &amp; BR, est aussy donnée, &amp; ie la pose comme de <m>z</m> à <m>b</m>, de façon qu'AB estant <m>x</m>, RB sera <m>\frac{bx}{z}</m>, &amp; la toute CR sera <m>y+\frac{bx}{z}</m>, à cause que le point B tombe entre C &amp; R; car si R tomboit entre C &amp; B, CR seroit <m>y-\frac{bx}{z}</m>; &amp; si C tomboit entre B &amp; R, CR seroit <m>-y+\frac{bx}{z}</m>. Tout de mesme les trois angles du triangle DRC sont donnés, &amp; par consequent aussy la proportion qui est entre les costés CR, &amp; CD, que ie pose comme de <m>z</m> à <m>c</m>: de façon que CR estant <m>y+\frac{bx}{z}</m>,
+                <!-- page 31 (PDF 53); 1637 page 311.  The page opens with the figure, given after this paragraph. -->
+                CD sera <m>\frac{cy}{z}+\frac{bcx}{zz}</m>. Aprés cela pourceque les lignes AB, AD, &amp; EF sont données par position, la distance qui est entre les poins A &amp; E est aussy donnée, &amp; si on la nomme K<!-- Printed as a capital K on PDF 53, though the formulas that follow use k. -->, on aura EB esgal a <m>k+x</m>; mais ce seroit <m>k-x</m>, si le point B tomboit entre E &amp; A; &amp; <m>-k+x</m>, si E tomboit entre A &amp; B. Et pourceque les angles du triangle ESB sont tous donnés, la proportion de BE a BS est aussy donnée, &amp; ie la pose comme <m>z</m> à <m>d</m>, sibienque BS est <m>\frac{dk+dx}{z}</m>, &amp; la toute CS est <m>\frac{zy+dk+dx}{z}</m>; mais ce seroit <m>\frac{zy-dk-dx}{z}</m>, si le point S tomboit entre B &amp; C; &amp; ce seroit <m>\frac{-zy+dk+dx}{z}</m>, si C tomboit entre B &amp; S. De plus les trois angles du triangle FSC sont donnés, &amp; en suite la
+                <!-- page 32 (PDF 54); 1637 page 312 -->
+                proportion de CS à CF, qui soit comme de <m>z</m> à <m>e</m>, &amp; la toute CF sera <m>\frac{ezy+dek+dex}{zz}</m>. En mesme façon AG que ie nomme <m>l</m> est donnée, &amp; BG est <m>l-x</m>, &amp; a cause du triangle BGT la proportion de BG a BT est<!-- Printed with a broken letter, like "efr", on PDF 54. --> aussy donnée, qui soit comme de <m>z</m> à <m>f</m>. &amp; BT sera <m>\frac{fl-fx}{z}</m>, &amp; <m>\mathrm{CT}\propto \frac{zy+fl-fx}{z}</m>. Puis derechef la proportion de TC a CH est donnée, a cause du triangle TCH, &amp; la posant comme de <m>z</m> à <m>g</m>, on aura <m>\mathrm{CH}\propto \frac{+gzy+fgl-fgx}{zz}</m>.
+            </p>
+            <!-- Original: unnumbered and uncaptioned figure at the head of 1637 page 311 (PDF 53): the figure of page 309 printed again -->
+            <figure xml:id="ch1-figure-pappus-again">
+                <caption></caption>
+                <image source="ch1-figure-6" width="84%">
+                    <description>
+                        <p>The figure of the problem of Pappus printed again, as on page 309 of the 1637 edition: the horizontal line through E, A, B and G, the lines through E (from S to F), through A (from R to D) and through G (from T), the dotted line through T, S, R and B to C, and the dotted lines from C to F, D and H.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Et ainsi vous voyés, qu'en tel nombre de lignes données par position qu'on puisse auoir, toutes les lignes tirées dessus du point C a angles donnés suiuant la teneur de la question, se peuuent tousiours exprimer chascune par trois termes; dont l'vn est composé de la quantité inconnue <m>y</m>, multipliée, ou diuisee par quelque autre connue; &amp; l'autre de la quantité inconnue <m>x</m>, aussy multipliée ou diuisée par quelque autre connuë, &amp; le troisiesme<fn xml:id="ch1-corrected-10">The original prints <q>trosiesme</q>, an apparent typo for <q>troisiesme</q>.</fn> d'vne quantité toute connuë. Excepté seulement si elles sont paralleles; oubien a la ligne AB, auquel cas le terme composé de la quantité <m>x</m> sera nul; oubien a la ligne CB, auquel cas celuy qui est composé de la quantité <m>y</m> sera nul; ainsi qu'il est trop manifeste pour que ie m'areste a l'expliquer. Et pour les signes <m>+</m>, &amp; <m>-</m>, qui se ioignent à ces termes, ils peuuent estre changés en toutes les façons imaginables.
+            </p>
+            <p>
+                Puis vous voyés aussy, que multipliant plusieurs de ces lignes l'vne par l'autre, les quantités <m>x</m> &amp; <m>y</m>, qui se trouuent dans le produit, n'y peuuent auoir que chascune autant de dimensions, qu'il y a eu de lignes, a l'explication
+                <!-- page 35 (PDF 57); 1637 page 313 -->
+                desquelles elles seruent, qui ont esté ainsi multipliées: ensorte qu'elles n'auront iamais plus de deux dimensions, en ce qui ne sera produit que par la multiplication de deux lignes; ny plus de trois, en ce qui ne sera produit que par la multiplication de trois, &amp; ainsi a l'infini.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch1-fac-plan-cinq">
+            <title>Commẽt on trouue que ce problesme est plan, lorsqu'il n'est point proposé en plus de 5 lignes</title>
+            <p>
+                De plus, a cause que pour determiner le point C, il n'y a qu'vne seule condition qui soit requise, à sçauoir que ce qui est produit par la multiplication d'vn certain nombre de ces lignes soit esgal, ou (ce qui n'est de rien plus malaysé) ait la proportion donnée, à ce qui est produit par la multiplication des autres; on peut prendre a discretion l'vne des deux quantités inconnues <m>x</m> ou <m>y</m>, &amp; chercher l'autre par cete Equation. en laquelle il est euident que lorsque la question n'est point proposée en plus de cinq lignes, la quantité <m>x</m> qui ne sert point a l'expression de la premiere peut tousiours n'y auoir que deux dimensions. de façon que prenant vne quantité connuë pour <m>y</m>, il ne restera que <m>xx\propto +\text{ ou }-ax+\text{ ou }-bb</m>. &amp; ainsi on pourra trouuer la quantité <m>x</m> auec la reigle &amp; le compas, en la façon tantost expliquée. Mesme prenant successiuement infinies diuerses grandeurs pour la ligne <m>y</m>, on en trouuera<fn xml:id="ch1-corrected-11">The original prints <q>trounera</q>, an apparent typo for <q>trouuera</q>.</fn> aussy infinies pour la ligne <m>x</m>, &amp; ainsi on aura vne infinité de diuers poins, tels que celuy qui est marqué C, par le moyen desquels on descrira la ligne courbe demandée.
+            </p>
+            <p>
+                Il se peut faire aussy, la question estant proposée en six, ou plus grand nombre de lignes; s'il y en a entre les données, qui soient paralleles a BA, ou BC, que l'vne des deux quantités <m>x</m> ou <m>y</m> n'ait que deux dimensions en
+                <!-- page 36 (PDF 58); 1637 page 314 -->
+                l'Equation, &amp; ainsi qu'on puisse trouuer<fn xml:id="ch1-corrected-12">The original prints <q>trouuuer</q>, an apparent typo for <q>trouuer</q>.</fn> le point C auec la reigle &amp; le compas. Mais au contraire si elles sont toutes paralleles, encore que la question ne soit proposée qu'en cinq lignes, ce point C ne pourra ainsi estre trouué, a cause que la quantité <m>x</m> ne se trouuant point en toute l'Equation, il ne sera plus permis de prendre vne quantité connuë pour celle qui est nommée <m>y</m>, mais ce sera elle qu'il faudra chercher. Et pource quelle aura trois dimensions, on ne la pourra trouuer qu'en tirant la racine d'vne Equation cubique. ce qui ne se peut generalement faire sans qu'on y employe pour le moins vne section conique. Et encore qu'il y ait iusques a neuf lignes données, pourvû qu'elles ne soient point toutes paralleles, on peut tousiours faire que l'Equation ne monte que iusques au quarré de quarré. au moyen dequoy on la peut aussy tousiours resoudre par les sections coniques, en la façon que i'expliqueray cy aprés. Et encore qu'il y en ait iusques a treize, on peut tousiours faire qu'elle ne monte que iusques au quarré de cube. en suite de quoy on la peut resoudre par le moyen d'vne ligne, qui n'est que d'vn degré plus composée que les sections coniques, en la façon que i'expliqueray aussy cy aprés. Et cecy est la premiere partie de ce que i'auois icy a demonstrer; mais auant que ie passe a la seconde il est besoin que ie die quelque chose en general de la nature des lignes courbes.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
