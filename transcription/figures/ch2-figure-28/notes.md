@@ -1,0 +1,10 @@
+# ch2-figure-28 (first oval, p. 358, reprint of the p. 352 figure)
+
+- **The overlay can't be used.** The crop's paper is mid-grey, darker than the ink threshold of 210, so `./fig sample` reads every column as ink and the overlay in `compare.png` is solid red. The "8% / 100%" match figures mean nothing for the same reason. I measured everything from `./fig zoom` images (left, right, low, fend, top) and compared `redraw.png` with the scan by eye. I did not re-run `init` with a lower `--ink` because I may only write diagram.xml and notes.md. Re-running it (say `--ink 160`) would make the overlay usable for review.
+- **Horizontal line:** from (20,294.5) to (1079,301). It rises slightly, as printed. A (425,298.2), 5 (571), 7 (778), G (838, a dot) and V (885.6) lie on it.
+- **Slanting line:** (51.6,21) to R (882,636.8), slope 0.741, through A. 6 and 8 are placed on it.
+- **Parallels 56 and 78:** traced, not forced parallel. As printed, 56 has slope about −1.16 and 78 about −1.25. 56 starts a few units below the slanting line, with the small gap the scan shows. 78 is drawn from 8 to 7.
+- **Arcs:** each is a circle arc fitted to three or more measured points. The two partner arcs (the ones that bulge left) fit centres near G, at (836,298) r 295 and (834,300.5) r 129. The arcs through 5 and 7 fit centres at (82.8,298) r 488 and (133,300) r 645, which are not the same point. I traced those as drawn and did not force them to a common centre F.
+- **Oval:** a closed dashed spline through measured dots. A true ellipse came out up to about 8 units low near V, because the printed oval is blunter on the right. The upper-left point 1 is about 10 units above the slanting line, not on it.
+- **Labels:** upright roman F, A, G, V, R. The label next to 8 on the slanting line prints as "3". The text names this point 8 (line A68R, parallels 56 and 78), so the label reads 8. Labels are set smaller than the scan's type.
+- **Left out:** a small tick near (687,464) between 8 and R, probably a worn mark. Also a speck under G at (837,261) and other stray specks.

@@ -1,0 +1,15 @@
+figure: ch2-figure-7
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation tree, group 'given'"
+    scan_shows: "The pin at G is part of the turning ruler's pivot, not one of the fixed lines."
+    redraw_shows: "The group is described as 'The fixed lines: G A, horizontal, and the vertical ...', but the pin is listed as its third child. A listener hears about a pin under a heading that promises only lines. The pin would fit better under 'ruler', or the group text should mention it."
+    confidence: high
+  - kind: annotation
+    severity: minor
+    where: "annotation 'ruler': 'with shading under it between C and L'"
+    scan_shows: "The dotted row under the heavy edge of the ruler starts at about x = 545, well left of C (x about 581), and runs to about x = 677 near L."
+    redraw_shows: "The drawing matches the scan (the dashed row runs from x = 549 to 678), but the text says the shading starts at C. 'From a little before C to L' would be accurate."
+    confidence: medium
+summary: "The geometry matches the scan within a line's width everywhere I zoomed (C crossing, L/K joint and hook, pin at G, NL, the stray dot, the curve's arch and its foot on GA). The same parts cross in the same places, and the labels are all correct. I found only two small wording points in the annotations."

@@ -1,0 +1,15 @@
+figure: ch2-figure-5
+findings:
+  - kind: place
+    severity: must-fix
+    where: "the curve AF between F (667,431) and the ruler GH (886,134)"
+    scan_shows: "Past F, AF comes down as one smooth convex arc to the left side of GH near y = 80. Its slope steepens steadily, with no change of bending (zoom 'af')."
+    redraw_shows: "Past F, the spline is lumpy. It kinks at about (709,391), then runs in a shoulder and a nearly straight step around (730-770, 387-355), then bends again near (825,276) and finishes in a straight run into GH. It bends both ways and does not read as a smooth arc. The control points lie within about 10 units of the scan, but the shape a reader sees is wavy."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the curve AD past D, from (493,330) down to the ruler EF (657,90); also its left flank near (160-220, 287-329)"
+    scan_shows: "A smooth convex arc from D down to the left side of EF near y = 80, and a smooth rise from Y to its peak."
+    redraw_shows: "Slight shoulders: a flattening near (600-630, 250-200) before a straight steep run into EF, and a faint corner on the left flank near (180,305). The positions are close to the scan's, but the curve is less smooth than the printed one."
+    confidence: medium
+summary: "All parts, labels, crossings and annotations match the scan: the rulers, the hinge, the arc AB, the three arches from Y, and the three dotted lines, which rise vertically from A before fanning out, just as printed. The one real problem is shape: the curve AF past F is wavy instead of a smooth convex arc (must-fix), and AD is a little lumpy (minor)."

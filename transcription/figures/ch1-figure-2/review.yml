@@ -1,0 +1,9 @@
+figure: ch1-figure-2
+findings:
+  - kind: place
+    severity: minor
+    where: "the upper shoulders of the semicircle FIH, about x = 150-180 and x = 380-400 (y about 230-250)"
+    scan_shows: "The printed arc is a little flatter and fuller than a true circle: its top is at y about 270, and its shoulders are higher. It passes about (160, 244), (170, 250), (200, 259) and (390, 232)."
+    redraw_shows: "A true circle, radius 211.5 about K (266.2, 56.4). Its top is at y about 268, and it passes (160, 239), (170, 245), (200, 257) and (390, 228). So it runs about 4-5 units, a little more than a line's width, inside the scan's arc at both shoulders. It matches within 1-3 units near F, I, the top and H, and it still meets GI at I (135, 222)."
+    confidence: medium
+summary: "I found nothing a reader would read differently from the scan. F, G, K, H and I, the diameter FH, the semicircle from F through I to H, the slightly slanted GI from G to I and all five labels match the scan in place and topology. The annotations are correct and state every incidence the text uses. The one difference is that the true circle sits a few units inside the scan's slightly flattened arc at its upper shoulders, which you would only see side by side."

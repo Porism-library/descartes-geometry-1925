@@ -1,0 +1,21 @@
+figure: ch2-figure-20
+findings:
+  - kind: topology
+    severity: minor
+    where: "the upper end of the line from G through C, at L, near (577, 491)"
+    scan_shows: "The line from G runs up into the vertical A K, hooking up slightly at the end, and touches it at about (578, 492)."
+    redraw_shows: "The line stops at (577, 491.5), and the rendering leaves a thin gap (about 2 to 3 units) before the vertical at x = 581. The gap is small, but the text places L on the vertical, where the line ends, so the line should reach the vertical stroke."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the curve E C between y = 240 and y = 265, above E"
+    scan_shows: "The curve thickens smoothly toward its lower end, with no break in the stroke."
+    redraw_shows: "The curve is drawn as three overlapping splines of width 3, 4 and 5. Where they join (about y = 241 to 261), the heavier pieces start as separate strokes set slightly to the right, so there is a visible step or doubled edge in the line."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the figure-level annotation and the PC annotation"
+    scan_shows: "The line P C is the normal to the curve E C at C. It is the line the surrounding text finds through A P."
+    redraw_shows: "The top annotation calls the figure 'the normal to the curve E C at C', but nothing says which line is the normal. PC is just 'The line from P to C', so a listener cannot find the normal."
+    confidence: medium
+summary: "The redraw is faithful in parts, places, labels and crossings: the curves cross at C, the K curve ends in a short stub below C, the dot beside C and the dot after G are there, and C B and C M are dotted. Three minor points remain: the line from G stops just short of the vertical at L, the thickening of the curve E C shows a step, and the annotations never name P C as the normal."

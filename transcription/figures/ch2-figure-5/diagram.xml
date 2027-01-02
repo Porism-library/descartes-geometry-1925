@@ -1,0 +1,163 @@
+<diagram dimensions="(1300,800)" margins="(0,0,0,0)">
+  <coordinates bbox="(0,0,1300,800)">
+    <definition>Y=(62,71)</definition>
+    <definition>A=(428.5,62)</definition>
+    <definition>B=(382.4,245.9)</definition>
+    <definition>C=(497,60.5)</definition>
+    <definition>D=(493.5,329.5)</definition>
+    <definition>E=(663,59.5)</definition>
+    <definition>F=(667.5,431)</definition>
+    <definition>G=(889,59)</definition>
+    <definition>H=(897,568)</definition>
+    <definition>N=(1208.3,59.5)</definition>
+
+    <!-- fixed ruler YZ, lying on AN, with its rounded end at Y -->
+    <group at="ruler-YZ">
+      <line endpoints="((76,62),(1295,58.5))" thickness="2.5"/>
+      <path start="(1292,47.5)" stroke="black" thickness="2.5">
+        <lineto point="(56,51)"/>
+        <cubic-bezier controls="((46,51),(42,55),(42,62))"/>
+        <lineto point="(42,71)"/>
+        <cubic-bezier controls="((43,77),(50,81),(57.5,82))"/>
+      </path>
+    </group>
+    <circle at="hinge" center="Y" radius="4.5" stroke="black" thickness="2"/>
+
+    <!-- hinged ruler YX -->
+    <group at="ruler-YX">
+      <line endpoints="((72.5,80),(975,614.5))" thickness="2.5"/>
+      <line endpoints="((67.5,63),(982.5,604.5))" thickness="2.5"/>
+    </group>
+
+    <!-- BC, fixed at right angles to YX at B -->
+    <group at="ruler-BC">
+      <line endpoints="(B,(524.5,0))" thickness="2.5"/>
+      <line endpoints="((389.4,253),(537.8,0))" thickness="2.5"/>
+    </group>
+
+    <!-- CD, sliding on YZ, perpendicular to it -->
+    <group at="ruler-CD">
+      <line endpoints="((498,415),(492,62))" thickness="2.5"/>
+      <polygon points="((510,415),(503,70.3),(559,70.3))" stroke="black" thickness="2.5"/>
+      <path start="(559,70.3)" stroke="black" thickness="2.5">
+        <cubic-bezier controls="((562,70.3),(564,67),(564,62))"/>
+      </path>
+    </group>
+
+    <!-- DE, sliding on YX, parallel to BC -->
+    <group at="ruler-DE">
+      <line endpoints="((508,309.4),(691,0))" thickness="2.5"/>
+      <line endpoints="((514.7,319),(703.3,0))" thickness="2.5"/>
+      <polygon points="((514.7,319),(566,350.5))" stroke="black" thickness="2.5"/>
+      <path start="(566,350.5)" stroke="black" thickness="2.5">
+        <cubic-bezier controls="((569,352.5),(570,355),(569,358.5))"/>
+      </path>
+    </group>
+
+    <!-- EF, sliding on YZ -->
+    <group at="ruler-EF">
+      <line endpoints="((670,542),(658,62))" thickness="2.5"/>
+      <polygon points="((681,542),(669,70.3),(737,70.3))" stroke="black" thickness="2.5"/>
+      <path start="(737,70.3)" stroke="black" thickness="2.5">
+        <cubic-bezier controls="((740,70.3),(741,67),(741,62))"/>
+      </path>
+    </group>
+
+    <!-- FG, sliding on YX -->
+    <group at="ruler-FG">
+      <line endpoints="((680.6,402.5),(914.5,0))" thickness="2.5"/>
+      <line endpoints="((684,420),(927,0))" thickness="2.5"/>
+      <polygon points="((686,421),(734.5,449))" stroke="black" thickness="2.5"/>
+      <path start="(734.5,449)" stroke="black" thickness="2.5">
+        <cubic-bezier controls="((737.5,451),(738.5,454),(737.5,457.5))"/>
+      </path>
+    </group>
+
+    <!-- GH, sliding on YZ -->
+    <group at="ruler-GH">
+      <line endpoints="((897.5,688),(885.5,61))" thickness="2.5"/>
+      <polygon points="((909,688),(894,70.3),(955,70.3))" stroke="black" thickness="2.5"/>
+      <path start="(955,70.3)" stroke="black" thickness="2.5">
+        <cubic-bezier controls="((958,70.3),(959.5,67),(959.5,62))"/>
+      </path>
+    </group>
+
+    <!-- the circle AB, centred at Y -->
+    <arc at="curve-AB" center="(62.5,70)" radius="365" range="(-1.2,28.8)" degrees="yes" stroke="black" thickness="2.5"/>
+
+    <!-- the curves traced by D, F and H -->
+    <spline at="curve-AD" points="((58.7,82.5),(61,105),(65,125),(70,145),(87,190),(116,240),(160,287.5),(187.5,310),(220,329),(258.7,347.5),(300,358.5),(345,363.5),(400,359.5),D,(592.5,253),(634.4,184.4),(657,90))" stroke="black" thickness="2.5"/>
+    <spline at="curve-AF" points="((58.7,82.5),(60.2,105),(62.5,125),(66,145),(80.6,190),(100,240),(135,300),(182.8,353),(260,410),(345.3,450.6),(490,473.5),F,(726,386.7),(762.5,356.5),(790,326),(817.5,292),(843.8,247),(886,134))" stroke="black" thickness="2.5"/>
+    <spline at="curve-AH" points="((58.7,82.5),(59.3,110),(62,145),(72,190),(85,240),(108.7,300),(180,420),(308.8,536),(507.8,621.3),(700,628),H,(1061,443),(1137,342.5),(1172.6,260),(1198,180),(1206.8,110),N)" stroke="black" thickness="3"/>
+
+    <!-- dotted lines rising from A -->
+    <spline at="dots-1" points="((432,85),(434,146),(449,194),(510,363.4),(604.7,621),(644,729.5))" stroke="black" thickness="4.5" dash="2.5 6"/>
+    <spline at="dots-2" points="((433,86),(443,132.5),(480,197.5),(510,242),(683.8,466.6),(878,721))" stroke="black" thickness="4.5" dash="2.5 6"/>
+    <spline at="dots-3" points="((437,83),(449.8,117),(489,170),(620,297),(867.7,538.7),(1100,775))" stroke="black" thickness="4.5" dash="2.5 6"/>
+
+    <label at="lab-Y" anchor="(27.5,105)" alignment="c"><m>\mathrm{Y}</m></label>
+    <label at="lab-Z" anchor="(1256,85)" alignment="c"><m>\mathrm{Z}</m></label>
+    <label at="lab-X" anchor="(1017.5,622.5)" alignment="c"><m>\mathrm{X}</m></label>
+    <label at="lab-A" anchor="(426,27)" alignment="c"><m>\mathrm{A}</m></label>
+    <label at="lab-C" anchor="(480,27)" alignment="c"><m>\mathrm{C}</m></label>
+    <label at="lab-E" anchor="(649.5,26)" alignment="c"><m>\mathrm{E}</m></label>
+    <label at="lab-G" anchor="(875,25)" alignment="c"><m>\mathrm{G}</m></label>
+    <label at="lab-N" anchor="(1203.5,24)" alignment="c"><m>\mathrm{N}</m></label>
+    <label at="lab-B" anchor="(364.5,281.5)" alignment="c"><m>\mathrm{B}</m></label>
+    <label at="lab-D" anchor="(482,363.5)" alignment="c"><m>\mathrm{D}</m></label>
+    <label at="lab-F" anchor="(647.5,460.5)" alignment="c"><m>\mathrm{F}</m></label>
+    <label at="lab-H" anchor="(876,601)" alignment="c"><m>\mathrm{H}</m></label>
+  </coordinates>
+
+  <annotations>
+    <annotation ref="figure" text="Descartes's instrument of hinged rulers. A fixed ruler Y Z and a ruler Y X hinged to it at Y; six rulers B C to G H alternately perpendicular to one and the other; the circle A B and the curves A D, A F, A H they trace; three dotted lines. Four parts.">
+      <annotation ref="frame" text="The two hinged rulers, opening the angle X Y Z.">
+        <annotation ref="ruler-YZ" text="The ruler Y Z, drawn as a double line, fixed along the line A N at the bottom. It carries A, C, E, G and N, in that order from Y.">
+          <annotation ref="lab-Z"/>
+        </annotation>
+        <annotation ref="ruler-YX" text="The ruler Y X, drawn as a double line, rising from Y to the upper right. It carries B, D, F and H, in that order from Y.">
+          <annotation ref="lab-X"/>
+        </annotation>
+        <annotation ref="hinge" text="The hinge Y, a small circle at the left end, where Y X turns on Y Z.">
+          <annotation ref="lab-Y"/>
+        </annotation>
+      </annotation>
+      <annotation ref="pushers" text="The rulers that push one another as the angle opens, in order from B C to G H.">
+        <annotation ref="ruler-BC" text="The ruler B C, joined at right angles to Y X at B, running down across Y Z at C.">
+          <annotation ref="pt-B" text="B, on Y X, where B C is joined to it; the arc A B ends here."><annotation ref="lab-B"/></annotation>
+          <annotation ref="pt-C" text="C, on Y Z, where B C meets C D."><annotation ref="lab-C"/></annotation>
+        </annotation>
+        <annotation ref="ruler-CD" text="The ruler C D, sliding along Y Z at right angles to it, with a foot on Y Z; it rises from C past D.">
+          <annotation ref="pt-D" text="D, where C D meets Y X; the curve A D passes through it."><annotation ref="lab-D"/></annotation>
+        </annotation>
+        <annotation ref="ruler-DE" text="The ruler D E, sliding along Y X, parallel to B C, with a foot on Y X; it runs down from D across Y Z at E.">
+          <annotation ref="pt-E" text="E, on Y Z, where D E meets E F."><annotation ref="lab-E"/></annotation>
+        </annotation>
+        <annotation ref="ruler-EF" text="The ruler E F, sliding along Y Z at right angles to it, with a foot on Y Z; it rises from E past F.">
+          <annotation ref="pt-F" text="F, where E F meets Y X; the curve A F passes through it."><annotation ref="lab-F"/></annotation>
+        </annotation>
+        <annotation ref="ruler-FG" text="The ruler F G, sliding along Y X, parallel to B C, with a foot on Y X; it runs down from F across Y Z at G.">
+          <annotation ref="pt-G" text="G, on Y Z, where F G meets G H."><annotation ref="lab-G"/></annotation>
+        </annotation>
+        <annotation ref="ruler-GH" text="The ruler G H, sliding along Y Z at right angles to it, with a foot on Y Z; it rises from G past H.">
+          <annotation ref="pt-H" text="H, where G H meets Y X; the curve A H passes through it."><annotation ref="lab-H"/></annotation>
+        </annotation>
+      </annotation>
+      <annotation ref="curves" text="The lines described by B, D, F and H as the angle opens.">
+        <annotation ref="curve-AB" text="The circle A B, a short arc centred at Y, from A on Y Z up to B on Y X.">
+          <annotation ref="pt-A" text="A, on Y Z, where the arc A B starts."><annotation ref="lab-A"/></annotation>
+        </annotation>
+        <annotation ref="curve-AD" text="The curve A D, the lowest of three arches rising from Y: it peaks above and to the left of B, passes through D and comes down to the ruler E F."/>
+        <annotation ref="curve-AF" text="The curve A F, the middle arch from Y: it passes through F and comes down to the ruler G H."/>
+        <annotation ref="curve-AH" text="The curve A H, the largest arch from Y: it passes through H and comes down to Y Z at N.">
+          <annotation ref="pt-N" text="N, on Y Z, where the curve A H comes down."><annotation ref="lab-N"/></annotation>
+        </annotation>
+      </annotation>
+      <annotation ref="dotted" text="Three dotted lines rising together from just above A and fanning out to the upper right, across the rulers.">
+        <annotation ref="dots-1" text="The steepest dotted line, passing just right of D and crossing the curve A H above."/>
+        <annotation ref="dots-2" text="The middle dotted line, passing just above and to the left of F, crossing the ruler E F just above F, and ending above the curve A H."/>
+        <annotation ref="dots-3" text="The lowest dotted line, passing below F, running up along the lower edge of the ruler Y X and crossing the rulers Y X and G H at H, ending at the top right."/>
+      </annotation>
+    </annotation>
+  </annotations>
+</diagram>

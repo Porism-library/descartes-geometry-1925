@@ -224,10 +224,71 @@
         <!-- Original: unnumbered and uncaptioned figure in footnote [50], PDF 55 -->
         <figure xml:id="ch1-figure-footnote-50">
             <caption></caption>
-            <image source="ch1-figure-7" width="20%">
+            <image width="20%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-7.pdf, which stays beside it. -->
                 <description>
                     <p>Three horizontal parallel lines, labeled at their ends from top to bottom E and F, C and D, A and B. A vertical line from a point P above them meets the top line at R and the bottom line at L; the part PR is marked y, the gap between the top and middle lines 3, and the gap between the middle and bottom lines 4. Two slanting lines run down from P: one ends on the top line at N, the other crosses the top line, meets the middle line at M, and ends on the bottom line.</p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch1-figure-7-diagram">
+                    <diagram dimensions="(317,208)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,317,208)">
+                        <definition>P=(103,177)</definition>
+                        <definition>R=(103,92.4)</definition>
+                        <definition>Lp=(103,28.7)</definition>
+                        <definition>N=(246.9,92.4)</definition>
+                        <definition>M=(210,65.4)</definition>
+                        <definition>Q=(245.6,28.7)</definition>
+
+                        <group at="parallels">
+                          <line at="EF" endpoints="((71.9,92.4),(284.8,92.4))" thickness="2.2"/>
+                          <line at="CD" endpoints="((71,65.4),(287.3,65.4))" thickness="2.2"/>
+                          <line at="AB" endpoints="((71.9,28.7),(280.6,28.7))" thickness="2.2"/>
+                        </group>
+                        <line at="PL" endpoints="(P,Lp)" thickness="2.4"/>
+                        <line at="PN" endpoints="(P,N)" thickness="2.2"/>
+                        <line at="PM" endpoints="(P,Q)" thickness="2.2"/>
+
+                        <label at="lab-E" anchor="(60,101.5)" alignment="c"><m>\mathrm{E}</m></label>
+                        <label at="lab-F" anchor="(293.1,101.3)" alignment="c"><m>\mathrm{F}</m></label>
+                        <label at="lab-C" anchor="(59,73.8)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="lab-D" anchor="(286.5,74.4)" alignment="c"><m>\mathrm{D}</m></label>
+                        <label at="lab-A" anchor="(57.3,36.5)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(284.6,37.5)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-P" anchor="(88,178.8)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="lab-R" anchor="(113.4,101.9)" alignment="c"><m>\mathrm{R}</m></label>
+                        <label at="lab-L" anchor="(114.1,36.9)" alignment="c"><m>\mathrm{L}</m></label>
+                        <label at="lab-N" anchor="(258.4,101.3)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-M" anchor="(220.4,74.8)" alignment="c"><m>\mathrm{M}</m></label>
+                        <label at="lab-y" anchor="(92.5,137)" alignment="c"><m>y</m></label>
+                        <label at="lab-3" anchor="(92.9,77.5)" alignment="c"><m>3</m></label>
+                        <label at="lab-4" anchor="(92.9,41.9)" alignment="c"><m>4</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Three horizontal parallel lines E F, C D and A B, and a point P above them with three lines drawn from P to the parallels: P L perpendicular, P M at 45 degrees, P N at 30 degrees. Two parts.">
+                          <annotation ref="parallels" text="The three given parallels, top to bottom E F, C D, A B. C D is 3 units below E F, and A B is 4 units below C D.">
+                            <annotation ref="EF" text="Line E F, the top parallel. It carries R and N."><annotation ref="lab-E"/><annotation ref="lab-F"/></annotation>
+                            <annotation ref="CD" text="Line C D, the middle parallel, 3 units below E F. It carries M."><annotation ref="lab-C"/><annotation ref="lab-D"/></annotation>
+                            <annotation ref="AB" text="Line A B, the bottom parallel, 4 units below C D. It carries L."><annotation ref="lab-A"/><annotation ref="lab-B"/></annotation>
+                          </annotation>
+                          <annotation ref="lines-from-P" text="The point P and the three lines drawn from it.">
+                            <annotation ref="P-pt" text="P, the point sought, above the parallels, at the top left."><annotation ref="lab-P"/></annotation>
+                            <annotation ref="PL" text="P L, perpendicular to the parallels, at 90 degrees. It meets E F at R and ends on A B at L. P R is y, R to C D is 3, C D to L is 4, so P L is y plus 7.">
+                              <annotation ref="R-pt" text="R, where P L meets E F. P R is marked y."><annotation ref="lab-R"/><annotation ref="lab-y"/></annotation>
+                              <annotation ref="gap-3" text="The piece of P L between E F and C D, marked 3."><annotation ref="lab-3"/></annotation>
+                              <annotation ref="gap-4" text="The piece of P L between C D and A B, marked 4."><annotation ref="lab-4"/></annotation>
+                              <annotation ref="L-pt" text="L, the foot of P L on A B."><annotation ref="lab-L"/></annotation>
+                            </annotation>
+                            <annotation ref="PM" text="P M, at 45 degrees to the parallels, running down to the right. It crosses E F, meets C D at M, and ends on A B, unlettered there.">
+                              <annotation ref="M-pt" text="M, where P M meets C D."><annotation ref="lab-M"/></annotation>
+                            </annotation>
+                            <annotation ref="PN" text="P N, at 30 degrees to the parallels, the shallower slanting line. It ends on E F at N; P N is 2 y.">
+                              <annotation ref="N-pt" text="N, the end of P N on E F."><annotation ref="lab-N"/></annotation>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -292,10 +353,62 @@
             <!-- Original: unnumbered and uncaptioned figure, 1637 page 298 (PDF 26) -->
             <figure xml:id="ch1-figure-multiplication">
                 <caption></caption>
-                <image source="ch1-figure-1" width="45%">
+                <image width="45%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>A horizontal line through the points D, A and B, in that order from left to right, and a second line falling from upper left to B, through E and C. The segment DE and the segment AC, parallel to it, join the two lines.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-1-diagram">
+                        <diagram dimensions="(671,421)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,671,421)">
+                            <definition>L0=(22.3,46)</definition>
+                            <definition>B=(637.5,55.6)</definition>
+                            <definition>T=(142,396.3)</definition>
+                            <definition>E=(246.3,324.4)</definition>
+                            <definition>D=(212,54.5)</definition>
+                            <definition>C=(387.8,222.5)</definition>
+                            <definition>A=(363.6,53)</definition>
+
+                            <line at="DB" endpoints="(L0,B)" thickness="3.5"/>
+                            <line at="EB" endpoints="(T,B)" thickness="2.8"/>
+                            <line at="DE" endpoints="(D,E)" thickness="2.6"/>
+                            <line at="AC" endpoints="(A,C)" thickness="2.6"/>
+
+                            <label at="lab-D" anchor="(215.2,24.9)" alignment="c"><m>\mathrm{D}</m></label>
+                            <label at="lab-A" anchor="(363.2,26.5)" alignment="c"><m>\mathrm{A}</m></label>
+                            <label at="lab-B" anchor="(646,35.6)" alignment="c"><m>\mathrm{B}</m></label>
+                            <label at="lab-E" anchor="(257.5,343.8)" alignment="c"><m>\mathrm{E}</m></label>
+                            <label at="lab-C" anchor="(405.6,243.8)" alignment="c"><m>\mathrm{C}</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Multiplication and division by lines. A horizontal line through D, A and B, a second line falling from upper left to B through E and C, and two parallel segments D E and A C joining them. Four parts.">
+                              <annotation ref="DB" text="The horizontal line, through D, A and B from left to right. A B is the unit; B D is one of the lines to be multiplied.">
+                                <annotation ref="pt-D" text="D, at the foot of D E, which stops just short of the line as drawn.">
+                                  <annotation ref="lab-D"/>
+                                </annotation>
+                                <annotation ref="pt-A" text="A, at the foot of A C.">
+                                  <annotation ref="lab-A"/>
+                                </annotation>
+                                <annotation ref="pt-B" text="B, at the right, where the two lines meet.">
+                                  <annotation ref="lab-B"/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="EB" text="The slanting line, falling from upper left to B, through E and C. B C is the other line to be multiplied and B E the product; in the division, B C is the quotient of B E by B D.">
+                                <annotation ref="pt-E" text="E, where D E meets this line.">
+                                  <annotation ref="lab-E"/>
+                                </annotation>
+                                <annotation ref="pt-C" text="C, at the top of A C, which stops just short of this line as drawn.">
+                                  <annotation ref="lab-C"/>
+                                </annotation>
+                                <annotation ref="pt-B" text="B, where this line ends on the horizontal line."/>
+                              </annotation>
+                              <annotation ref="AC" text="The segment A C, joining A to C."/>
+                              <annotation ref="DE" text="The segment D E, joining D to E, parallel to C A."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -315,10 +428,45 @@
             <!-- Original: unnumbered and uncaptioned figure, 1637 page 298 (PDF 26) -->
             <figure xml:id="ch1-figure-square-root">
                 <caption></caption>
-                <image source="ch1-figure-2" width="37%">
+                <image width="37%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-2.pdf, which stays beside it. -->
                     <description>
                         <p>A semicircle on the diameter FH, with the points F, G, K and H on the diameter from left to right, K at its middle. A perpendicular raised at G meets the semicircle at I.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-2-diagram">
+                        <diagram dimensions="(542,292)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,542,292)">
+                            <definition>F=(54.7,57.5)</definition>
+                            <definition>H=(477.7,55.3)</definition>
+                            <definition>G=(141.5,57)</definition>
+                            <definition>K=(266.2,56.4)</definition>
+                            <definition>I=(135,222.3)</definition>
+                            <line at="FH" endpoints="(F,H)" thickness="4.5"/>
+                            <arc at="circle" center="K" radius="211.5" range="(0,180)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <line at="GI" endpoints="(G,I)" thickness="3"/>
+                            <label at="lab-F" anchor="(40,29)" alignment="c"><m>\mathrm{F}</m></label>
+                            <label at="lab-G" anchor="(134,27)" alignment="c"><m>\mathrm{G}</m></label>
+                            <label at="lab-K" anchor="(260,27)" alignment="c"><m>\mathrm{K}</m></label>
+                            <label at="lab-H" anchor="(498.5,50.5)" alignment="c"><m>\mathrm{H}</m></label>
+                            <label at="lab-I" anchor="(129,246)" alignment="c"><m>\mathrm{I}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Extracting a square root: a straight line FH made of FG, the unit, and GH, a semicircle FIH on it with centre K, and the perpendicular GI raised at G, which is the root sought. Three parts.">
+                              <annotation ref="FH" text="The straight line FH, the diameter, with F, G, K and H on it from left to right.">
+                                <annotation ref="F" text="F, the left end of FH. FG is the unit."><annotation ref="lab-F"/></annotation>
+                                <annotation ref="G" text="G, where FG, the unit, is joined in a straight line to GH, the line whose root is sought."><annotation ref="lab-G"/></annotation>
+                                <annotation ref="K" text="K, dividing FH into two equal parts; the centre of the circle. No dot is printed; the letter stands below the line."><annotation ref="lab-K"/></annotation>
+                                <annotation ref="H" text="H, the right end of FH."><annotation ref="lab-H"/></annotation>
+                              </annotation>
+                              <annotation ref="circle" text="The circle FIH, drawn from the centre K, as a semicircle above FH from F through I to H."/>
+                              <annotation ref="GI" text="The line GI, raised from G at right angles to FH up to the circle: GI is the square root of GH.">
+                                <annotation ref="G" text="G, the foot of GI on FH."/>
+                                <annotation ref="I" text="I, where the perpendicular from G meets the circle."><annotation ref="lab-I"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -386,10 +534,49 @@
             <!-- Original: unnumbered and uncaptioned figure, 1637 page 302 (PDF 34) -->
             <figure xml:id="ch1-figure-circle-nlm">
                 <caption></caption>
-                <image source="ch1-figure-3" width="50%">
+                <image width="50%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-3.pdf, which stays beside it. -->
                     <description>
                         <p>A right triangle NLM with the right angle at L, LN vertical and LM horizontal. A dotted circle with center N passes through L and cuts the line MN, prolonged beyond N, at O, and the line MN between N and M at P.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-3-diagram">
+                        <diagram dimensions="(679,450)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,679,450)">
+                            <definition>N=(221.5,242)</definition>
+                            <definition>L=(221.5,57)</definition>
+                            <definition>M=(651,58)</definition>
+                            <definition>r=181</definition>
+                            <definition>u=(M-N)/sqrt((M-N)[0]^2+(M-N)[1]^2)</definition>
+                            <definition>O=N-r*u</definition>
+                            <definition>P=N+r*u</definition>
+                            <circle at="circle" center="N" radius="r" stroke="black" thickness="6" dash="5 5.5"/>
+                            <line at="LN" endpoints="(L,N)" thickness="3"/>
+                            <group at="LM">
+                              <line endpoints="(L,(600.5,57.5))" thickness="3.5"/>
+                              <line endpoints="((604.5,57.5),M)" thickness="3.5"/>
+                            </group>
+                            <line at="OM" endpoints="(O,M)" thickness="4"/>
+                            <label at="lab-O" anchor="(50,338)" alignment="c"><m>\mathrm{O}</m></label>
+                            <label at="lab-N" anchor="(225,263)" alignment="c"><m>\mathrm{N}</m></label>
+                            <label at="lab-P" anchor="(425,187)" alignment="c"><m>\mathrm{P}</m></label>
+                            <label at="lab-L" anchor="(224,30)" alignment="c"><m>\mathrm{L}</m></label>
+                            <label at="lab-M" anchor="(658,30)" alignment="c"><m>\mathrm{M}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Descartes' construction of the root of a quadratic: a right triangle N L M, right-angled at L, with a dotted circle about N through L. The base M N, prolonged, meets the circle at O and P. Three parts.">
+                              <annotation ref="triangle" text="The right triangle N L M, right angle at L.">
+                                <annotation ref="LN" text="The side L N, vertical, equal to one half a. N is at its top, L at its foot."><annotation ref="lab-N"/><annotation ref="lab-L"/></annotation>
+                                <annotation ref="LM" text="The side L M, horizontal, equal to b, running right from L to M."><annotation ref="lab-M"/></annotation>
+                              </annotation>
+                              <annotation ref="OM" text="The base M N, prolonged beyond N to O so that N O equals N L. The whole O M is z. Along it, from upper left: O, N, P, M.">
+                                <annotation ref="O" text="O, on the circle, at the upper left end of the prolonged base."><annotation ref="lab-O"/></annotation>
+                                <annotation ref="P" text="P, where the base M N crosses the circle between N and M. N P equals N L, and the rest P M is y."><annotation ref="lab-P"/></annotation>
+                              </annotation>
+                              <annotation ref="circle" text="A dotted circle with centre N through L, so its radius is N L. It passes through O and P."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -410,10 +597,52 @@
             <!-- Original: unnumbered and uncaptioned figure, 1637 page 303 (PDF 37) -->
             <figure xml:id="ch1-figure-circle-mqr">
                 <caption></caption>
-                <image source="ch1-figure-4" width="29%">
+                <image width="29%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-4.pdf, which stays beside it. -->
                     <description>
                         <p>A right angle at L, with LN vertical and LM horizontal. A vertical line through M, parallel to LN, carries the points Q and R above M. An arc of the circle with center N through L rises from L and cuts the vertical line through M at Q and again higher up at R.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-4-diagram">
+                        <diagram dimensions="(396,608)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,396,608)">
+                            <definition>L=(70.6,47)</definition>
+                            <definition>Ntop=(70.6,315)</definition>
+                            <definition>N=(71.5,320)</definition>
+                            <definition>M=(291.6,47.3)</definition>
+                            <definition>Q=(291.6,158.5)</definition>
+                            <definition>R=(293.1,479.4)</definition>
+                            <definition>Vtop=(296.3,584.5)</definition>
+
+                            <line at="LN" endpoints="(L,Ntop)" thickness="4.5"/>
+                            <line at="LM" endpoints="(L,M)" thickness="4.5"/>
+                            <polygon at="MQR" points="(M,Q,R,Vtop)" stroke="black" thickness="4"/>
+
+                            <arc at="arc" center="N" radius="273" range="(-90,55.6)" degrees="yes" stroke="black" thickness="4.5"/>
+
+                            <label at="lab-L" anchor="(57,24.4)" alignment="c"><m>\mathrm{L}</m></label>
+                            <label at="lab-N" anchor="(45.3,302.6)" alignment="c"><m>\mathrm{N}</m></label>
+                            <label at="lab-M" anchor="(320,35.6)" alignment="c"><m>\mathrm{M}</m></label>
+                            <label at="lab-Q" anchor="(317,145)" alignment="c"><m>\mathrm{Q}</m></label>
+                            <label at="lab-R" anchor="(317.5,493)" alignment="c"><m>\mathrm{R}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Construction for z squared equals a z minus b b. A right angle at L with L N upright and L M level; a line M Q R upright through M, parallel to L N; and an arc of the circle with centre N through L, cutting M Q R at Q and R. Four parts.">
+                              <annotation ref="LN" text="The line L N, equal to one half a, drawn upright from L. The point N, at its upper end, is the centre of the circle.">
+                                <annotation ref="lab-L"/>
+                                <annotation ref="lab-N"/>
+                              </annotation>
+                              <annotation ref="LM" text="The line L M, equal to b, level from L to M, at right angles to L N.">
+                                <annotation ref="lab-M"/>
+                              </annotation>
+                              <annotation ref="MQR" text="The line M Q R, drawn upright from M parallel to L N, carrying Q and then R above M. M Q and M R are the two values of z.">
+                                <annotation ref="Q" text="Q, the lower point where the circle cuts M Q R."><annotation ref="lab-Q"/></annotation>
+                                <annotation ref="R" text="R, the upper point where the circle cuts M Q R."><annotation ref="lab-R"/></annotation>
+                              </annotation>
+                              <annotation ref="arc" text="An arc of the circle with centre N passing through L. It rises from L, cuts M Q R at Q, bulges to the right of it, and cuts it again at R, ending above and to the left of R."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -490,10 +719,88 @@
             <!-- Original: unnumbered and uncaptioned figure, 1637 page 309 (PDF 49) -->
             <figure xml:id="ch1-figure-pappus">
                 <caption></caption>
-                <image source="ch1-figure-5" width="87%">
+                <image width="87%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-5.pdf, which stays beside it. -->
                     <description>
                         <p>The figure for the problem of Pappus. A horizontal line carries the points E, A, B and G from left to right. A line through E rises to S and falls to F at the lower left; a line through A rises to R and falls to D at the bottom; a line through G rises to T and falls to the lower right. A dotted line from the top passes through T, S, R and B and ends at the point C below the horizontal line. Dotted lines join C to F, to D and to H, a point on the line through G, so that CB, CD, CF and CH are the lines drawn from C to the given lines.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-5-diagram">
+                        <diagram dimensions="(1217,883)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1217,883)">
+                            <definition>E=(389.5,481)</definition>
+                            <definition>A=(605.5,482)</definition>
+                            <definition>B=(683.2,482)</definition>
+                            <definition>G=(991,481.6)</definition>
+                            <definition>S=(613.5,606.2)</definition>
+                            <definition>R=(645.7,548.5)</definition>
+                            <definition>T=(546.5,729)</definition>
+                            <definition>C=(777.5,311.5)</definition>
+                            <definition>F=(87.5,307.5)</definition>
+                            <definition>D=(377,101)</definition>
+                            <definition>H=(1075,419.7)</definition>
+
+                            <polygon at="line-AB" points="((209.5,480.5),E,A,B,G,(1170.4,486.6))" stroke="black" thickness="3.5"/>
+                            <polygon at="line-EF" points="((15.5,268),F,E,S)" stroke="black" thickness="3.2"/>
+                            <group at="line-AD">
+                              <line endpoints="((322.5,13),(576,433.5))" thickness="2.4"/>
+                              <line endpoints="((582.5,444.5),R)" thickness="2.4"/>
+                            </group>
+                            <polygon at="line-GH" points="(T,G,(1193.2,370.7))" stroke="black" thickness="3"/>
+
+                            <line at="line-CB" endpoints="((472.75,859.6),C)" thickness="5" dash="5 6"/>
+                            <line at="line-CF" endpoints="(F,C)" thickness="4.5" dash="4.5 6.5"/>
+                            <polygon at="line-CD" points="((382.5,101),(666,253.4),(682,255.5),(701,268.8),(760,299),C)" stroke="black" thickness="4.5" dash="4.5 6.5"/>
+                            <line at="line-CH" endpoints="(C,H)" thickness="4.5" dash="4.5 6.5"/>
+
+                            <label at="lab-E" anchor="(382.5,507.8)" alignment="c" scale="1.9"><m>\mathrm{E}</m></label>
+                            <label at="lab-A" anchor="(587.8,504.5)" alignment="c" scale="1.9"><m>\mathrm{A}</m></label>
+                            <label at="lab-B" anchor="(691.7,504.5)" alignment="c" scale="1.9"><m>\mathrm{B}</m></label>
+                            <label at="lab-G" anchor="(993,520.3)" alignment="c" scale="1.9"><m>\mathrm{G}</m></label>
+                            <label at="lab-S" anchor="(631.6,613.9)" alignment="c" scale="1.9"><m>\mathrm{S}</m></label>
+                            <label at="lab-R" anchor="(663.3,554.8)" alignment="c" scale="1.9"><m>\mathrm{R}</m></label>
+                            <label at="lab-T" anchor="(506,737.7)" alignment="c" scale="1.9"><m>\mathrm{T}</m></label>
+                            <label at="lab-C" anchor="(792.2,292.5)" alignment="c" scale="1.9"><m>\mathrm{C}</m></label>
+                            <label at="lab-F" anchor="(98.4,275.8)" alignment="c" scale="1.9"><m>\mathrm{F}</m></label>
+                            <label at="lab-D" anchor="(337.5,102.5)" alignment="c" scale="1.9"><m>\mathrm{D}</m></label>
+                            <label at="lab-H" anchor="(1096,398)" alignment="c" scale="1.9"><m>\mathrm{H}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure for the problem of Pappus. Four given lines, AB, AD, EF and GH, drawn solid, and the point C with the dotted lines CB, CD, CF and CH drawn from it to them. Two parts.">
+                              <annotation ref="given" text="The four given lines, solid.">
+                                <annotation ref="line-AB" text="Line AB, nearly horizontal across the middle, carrying E, A, B and G from left to right.">
+                                  <annotation ref="E-pt" text="E, where line EF crosses AB."><annotation ref="lab-E"/></annotation>
+                                  <annotation ref="A-pt" text="A, where line AD crosses AB."><annotation ref="lab-A"/></annotation>
+                                  <annotation ref="B-pt" text="B, where the dotted line CB meets AB."><annotation ref="lab-B"/></annotation>
+                                  <annotation ref="G-pt" text="G, where line GH crosses AB."><annotation ref="lab-G"/></annotation>
+                                </annotation>
+                                <annotation ref="line-AD" text="Line AD, steep, from R above AB through A down to below D. A short break in it below A as printed.">
+                                  <annotation ref="R-pt" text="R, the upper end of AD, on the dotted line through C."><annotation ref="lab-R"/></annotation>
+                                  <annotation ref="A-pt" text="A, on AB."/>
+                                  <annotation ref="D-pt" text="D, low on AD, where the dotted line from C reaches it."><annotation ref="lab-D"/></annotation>
+                                </annotation>
+                                <annotation ref="line-EF" text="Line EF, rising from the lower left through F and E to S.">
+                                  <annotation ref="F-pt" text="F, near the lower left, where the dotted line from C meets EF."><annotation ref="lab-F"/></annotation>
+                                  <annotation ref="E-pt" text="E, on AB."/>
+                                  <annotation ref="S-pt" text="S, the upper end of EF, on the dotted line through C."><annotation ref="lab-S"/></annotation>
+                                </annotation>
+                                <annotation ref="line-GH" text="Line GH, falling from T at the top through G to the lower right, past H.">
+                                  <annotation ref="T-pt" text="T, the upper end of GH, on the dotted line through C."><annotation ref="lab-T"/></annotation>
+                                  <annotation ref="G-pt" text="G, on AB."/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="from-C" text="The point C, below AB, and the four dotted lines drawn from it to the given lines.">
+                                <annotation ref="C-pt" text="C, the point sought, where the four dotted lines meet."><annotation ref="lab-C"/></annotation>
+                                <annotation ref="line-CB" text="Dotted line CB, coming down from the top through T, S, R and B to C; it is the line from C to AB, and is produced beyond B to cut GH at T, EF at S and AD at R."/>
+                                <annotation ref="line-CD" text="Dotted line CD, from C down to the left to D on AD, with a slight bend as printed."/>
+                                <annotation ref="line-CF" text="Dotted line CF, from C leftward, nearly horizontal, to F on EF."/>
+                                <annotation ref="line-CH" text="Dotted line CH, from C up to the right toward GH; it ends at H, just short of GH as printed.">
+                                  <annotation ref="H-pt" text="H, the end of CH near GH."><annotation ref="lab-H"/></annotation>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -515,10 +822,89 @@
             <!-- Original: unnumbered and uncaptioned figure at the head of 1637 page 311 (PDF 53): the figure of page 309 printed again -->
             <figure xml:id="ch1-figure-pappus-again">
                 <caption></caption>
-                <image source="ch1-figure-6" width="84%">
+                <image width="84%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-6.pdf, which stays beside it. -->
                     <description>
                         <p>The figure of the problem of Pappus printed again, as on page 309 of the 1637 edition: the horizontal line through E, A, B and G, the lines through E (from S to F), through A (from R to D) and through G (from T), the dotted line through T, S, R and B to C, and the dotted lines from C to F, D and H.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-6-diagram">
+                        <diagram dimensions="(1167,883)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1167,883)">
+                            <definition>E=(362.5,479.8)</definition>
+                            <definition>A=(580,478.8)</definition>
+                            <definition>B=(656,478.4)</definition>
+                            <definition>G=(959.5,477.8)</definition>
+                            <definition>C=(750,307.5)</definition>
+                            <definition>S=(587.7,603.4)</definition>
+                            <definition>R=(619.5,541.5)</definition>
+                            <definition>T=(521.5,726.5)</definition>
+                            <definition>F=(61,309)</definition>
+                            <definition>D=(344,102.3)</definition>
+                            <definition>H=(1065,417.8)</definition>
+
+                            <line at="line-AB" endpoints="((185,482),(1147.5,477.4))" thickness="4.5"/>
+                            <line at="line-EF" endpoints="((14,286),S)" thickness="3.5"/>
+                            <line at="line-AD" endpoints="((288.4,13.4),R)" thickness="3.5"/>
+                            <polygon at="line-GT" points="(T,G,(1166.6,359.7))" stroke="black" thickness="3.5"/>
+
+                            <line at="line-CB" endpoints="((449.7,855.8),C)" thickness="4.5" dash="4 7"/>
+                            <line at="line-CF" endpoints="(F,C)" thickness="4.5" dash="4 7"/>
+                            <line at="line-CD" endpoints="(D,C)" thickness="4.5" dash="4 7"/>
+                            <line at="line-CH" endpoints="(C,H)" thickness="4.5" dash="4 7"/>
+
+                            <label at="lab-E" anchor="(357,506)" alignment="c"><m>\mathrm{E}</m></label>
+                            <label at="lab-A" anchor="(562,500)" alignment="c"><m>\mathrm{A}</m></label>
+                            <label at="lab-B" anchor="(666,501)" alignment="c"><m>\mathrm{B}</m></label>
+                            <label at="lab-G" anchor="(965.4,513.4)" alignment="c"><m>\mathrm{G}</m></label>
+                            <label at="lab-S" anchor="(608,610)" alignment="c"><m>\mathrm{S}</m></label>
+                            <label at="lab-R" anchor="(638,552)" alignment="c"><m>\mathrm{R}</m></label>
+                            <label at="lab-T" anchor="(482.5,734)" alignment="c"><m>\mathrm{T}</m></label>
+                            <label at="lab-F" anchor="(72,280)" alignment="c"><m>\mathrm{F}</m></label>
+                            <label at="lab-D" anchor="(309.6,107.5)" alignment="c"><m>\mathrm{D}</m></label>
+                            <label at="lab-C" anchor="(765.6,290)" alignment="c"><m>\mathrm{C}</m></label>
+                            <label at="lab-H" anchor="(1067.6,390.6)" alignment="c"><m>\mathrm{H}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="The problem of Pappus with four given lines. A point C, and from it dotted lines drawn at given angles to each given line, meeting them at B, D, F and H. Two parts: the given lines, and the lines from C.">
+                              <annotation ref="given" text="The four lines given by position: A B, A D, E F and G H.">
+                                <annotation ref="line-AB" text="The line A B, drawn horizontal, through E, A, B and G, in that order from left to right as drawn. On it x is measured from A to B.">
+                                  <annotation ref="E" text="E, where the line E F crosses A B. The distance A E is called k."><annotation ref="lab-E"/></annotation>
+                                  <annotation ref="A" text="A, where the line A D crosses A B."><annotation ref="lab-A"/></annotation>
+                                  <annotation ref="B" text="B, where the dotted line from C crosses A B."><annotation ref="lab-B"/></annotation>
+                                  <annotation ref="G" text="G, where the line G H crosses A B. The distance A G is called l."><annotation ref="lab-G"/></annotation>
+                                </annotation>
+                                <annotation ref="line-AD" text="The line A D, rising from lower left through D and A to R, where it stops on the dotted line C B.">
+                                  <annotation ref="D" text="D, on A D, where the dotted line from C meets it."/>
+                                  <annotation ref="A" text="A, on A B."/>
+                                  <annotation ref="R" text="R, the upper end of A D, on the dotted line C B."><annotation ref="lab-R"/></annotation>
+                                </annotation>
+                                <annotation ref="line-EF" text="The line E F, rising from lower left through F and E to S, where it stops on the dotted line C B.">
+                                  <annotation ref="F" text="F, on E F, where the dotted line from C meets it."/>
+                                  <annotation ref="E" text="E, on A B."/>
+                                  <annotation ref="S" text="S, the upper end of E F, on the dotted line C B."><annotation ref="lab-S"/></annotation>
+                                </annotation>
+                                <annotation ref="line-GT" text="The line through G, falling from T at upper left through G and H to the right edge.">
+                                  <annotation ref="T" text="T, the upper end of the line, on the dotted line C B."><annotation ref="lab-T"/></annotation>
+                                  <annotation ref="G" text="G, on A B."/>
+                                  <annotation ref="H" text="H, on this line, where the dotted line from C meets it."/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="from-C" text="The point C and the four dotted lines drawn from it.">
+                                <annotation ref="C" text="C, the point sought, below A B and to the right as drawn."><annotation ref="lab-C"/></annotation>
+                                <annotation ref="line-CB" text="The dotted line C B, the ordinate y, running from C up through B, R, S and T and beyond T. Its triangles with the given lines are A R B, E S B and B G T.">
+                                  <annotation ref="B" text="B, on A B."/>
+                                  <annotation ref="R" text="R, on A D."/>
+                                  <annotation ref="S" text="S, on E F."/>
+                                  <annotation ref="T" text="T, on the line through G."/>
+                                </annotation>
+                                <annotation ref="line-CD" text="The dotted line C D, from C down to the left to D on A D, making the triangle D R C."><annotation ref="lab-D"/></annotation>
+                                <annotation ref="line-CF" text="The dotted line C F, drawn horizontal, from C to F on E F, making the triangle F S C."><annotation ref="lab-F"/></annotation>
+                                <annotation ref="line-CH" text="The dotted line C H, from C up to the right to H on the line through G, making the triangle T C H."><annotation ref="lab-H"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

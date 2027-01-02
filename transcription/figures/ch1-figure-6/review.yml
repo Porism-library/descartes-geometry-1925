@@ -1,0 +1,15 @@
+figure: ch1-figure-6
+findings:
+  - kind: style
+    severity: minor
+    where: "the dotted line C F where the line A D crosses it, near x = 450-478, y = 307"
+    scan_shows: "the row of dots stops short on both sides of the solid line A D, leaving a gap of about 25 units around the crossing (the dotted line is broken where it crosses)"
+    redraw_shows: "the dots run straight on through the crossing with A D, with no gap"
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the end of the dotted line C H at H, near x = 1056-1065, y = 415-418"
+    scan_shows: "the last dot of C H sits about 5-8 units short of the line through G, just below and to the left of it, so the dotted line almost but not quite reaches it"
+    redraw_shows: "C H runs right up to the line through G at H (1065, 417.8). This follows the text, which has H on that line, so it is a deliberate tidying of a printing slip"
+    confidence: low
+summary: "Faithful redraw: every line, dotted line and label of the scan is there in place, the incidences (E, A, B, G on AB; R, S, T on CB; D, F, H at the ends of the dotted lines from C) match, and the annotations are correct against the text. The only differences are a break in the dotted line CF at the AD crossing that the redraw leaves out, and the printed CH stopping just short of H."

@@ -1,0 +1,21 @@
+figure: ch2-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "base line just left of G, x = 91 to 98, y = 33"
+    scan_shows: "A short stub of base-line ink at the feet of GL and the curve, from about x = 91 to 98, then the faint piece to x = 107 and the gap to x = 117."
+    redraw_shows: "No base-line ink between x = 78 and x = 99.5; the gap left of G is wider by about 13 units, and G's lines meet in empty space. The printed breaks look like print defects anyway, so a continuous D to A line would be just as faithful."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "top of the curve's arch, near (195, 134)"
+    scan_shows: "The arch peaks at about x = 197.5, y = 134."
+    redraw_shows: "The spline seems to peak a little further left, at about x = 192 to 193. That is within a line's width or two, and I measured it only by eye from redraw.png."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "the point annotations pt-D, pt-G, pt-E, pt-A, pt-F, pt-H, pt-I, pt-C, pt-B, pt-K, pt-N, pt-L"
+    scan_shows: "The figure prints no dots, so the points exist only as labels and line ends."
+    redraw_shows: "diagram.xml has no element with at=\"pt-...\", only <definition>s and the lab-* labels. The walk still lists '[pt-D + lab-D]', so the tool seems to accept this. But if a ref has to name a drawn handle, these stops highlight nothing but the label. Check that the build does not warn about refs that cannot be resolved."
+    confidence: low
+summary: "Every line, the curve, all twelve labels and every incidence (I on DF, C on HB, GL and CK, N on CK, K, L and B on FA, E and G on the base) match the scan, and the annotations are right and follow the text. The only differences are small: the width of the break in the base line beside G, a possible slight leftward shift of the arch's peak, and the point refs that are never drawn."

@@ -1,0 +1,15 @@
+figure: ch2-figure-32
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of the curve C Y (ref CY)"
+    scan_shows: "From C down to Y, the curve C Y lies slightly left of (inside) its chord: it is at about x = 423 at y = 217 where the chord is at 425, and at x = 433 at y = 170 where the chord is at 439. It then turns right as it nears Y. The face is hollow on the right, not bulging outward."
+    redraw_shows: "The drawn curve matches the scan. The annotation says 'bowed slightly right', which a listener will likely hear as bulging to the right (outward, convex). 'curving to the right as it nears Y' or 'hollow toward the right' would be accurate."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "left end of the axis, near G, x = 49 to 70"
+    scan_shows: "Only G C runs to the far left end (about x = 49, y = 141). The unlettered ray from G and the axis seem to join it about 20 units to the right (about x = 70, y = 143), so they meet just short of the end point."
+    redraw_shows: "G C, the ray G P and the axis all start exactly at G = (49.2, 141.7)."
+    confidence: low
+summary: "The redraw is faithful. Every line, curve, the dotted line, every label and every incidence (the curves through C, A and Y, the lower faces meeting the chord at its foot, and the rays meeting at F and at H) lies within a few units of the scan. The only issues are ambiguous wording in the C Y annotation and a doubtful small difference in where the lines join near G."

@@ -1,0 +1,9 @@
+figure: ch1-figure-7
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation nodes P-pt, R-pt, gap-3, gap-4, L-pt, M-pt, N-pt"
+    scan_shows: "The points P, R, L, M, N and the pieces of PL marked 3 and 4 are parts the text speaks of."
+    redraw_shows: "These annotation refs have no element with a matching `at` in diagram.xml. Each node groups only its label, so nothing is highlighted for the point or the piece of line itself. The wording and tree structure are correct, and every incidence the text uses is stated (R and N on EF, M on CD, L on AB, PR = y, 3, 4, PN = 2y, the angles 90/45/30). Whether PreFigure accepts refs with no element, or warns, is not certain."
+    confidence: low
+summary: "The redraw is faithful. All three parallels, PL, PM and PN, the crossings, where each line ends, the angles (45° and 30° check out from the coordinates) and all 14 labels match the scan within a line's width. The only note is about annotation refs for points and gaps that have no matching drawn element."
