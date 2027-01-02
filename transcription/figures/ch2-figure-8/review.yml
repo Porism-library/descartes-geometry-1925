@@ -1,0 +1,9 @@
+figure: ch2-figure-8
+findings:
+  - kind: annotation
+    severity: minor
+    where: "label L, near (748, 452)"
+    scan_shows: "L is printed right beside the dotted line C B at about y = 450, between B and K, roughly 25 units below where the line N M crosses C B (about (732, 477)). The text around the figure does not say which line L lies on."
+    redraw_shows: "The label sits in the same place, but the annotation puts L in the N M group as 'near where this line crosses C B'. That reads L as a point of N M. If L is a point on C B, as its printed position suggests, it belongs with C B, or the annotation should just say it lies beside C B between B and K."
+    confidence: low
+summary: "I zoomed in on the centre (A, B, I, K, L, M, N), on S and T, on C, and on G and H. Every line, where it ends, every crossing, the oval (through C, I and A, passing just right of S and G and crossing G H twice), the heavy dot and all sixteen labels match the scan to within about a line's width, and the lines that are dotted in the scan are dotted in the redraw. The only doubt is minor and low-confidence: which line the annotations put L on."

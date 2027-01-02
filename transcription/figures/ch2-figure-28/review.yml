@@ -1,0 +1,15 @@
+figure: ch2-figure-28
+findings:
+  - kind: annotation
+    severity: minor
+    where: "line-AR child R, label R near (773, 525); line end at (882, 637)"
+    scan_shows: "The letter R is printed below the slanting line near x = 773. The line runs on about 110 units past it, up to x = 882."
+    redraw_shows: "The line and the label are drawn as the scan has them. But the annotation says 'R, at the upper end of the slanting line', and the point R is defined at (882, 636.8), far from its label. A listener is told that R marks the end of the line, which the picture does not show. Better: 'R, marked beside the slanting line toward its upper end.'"
+    confidence: medium
+  - kind: missing
+    severity: minor
+    where: "a short stroke at about (687, 464), right of 8, just below the slanting line"
+    scan_shows: "A small isolated tick, about 8 units long, slanting the same way as 7 8. It is most likely a speck of ink or a flaw in the print, not part of the construction."
+    redraw_shows: "Nothing there."
+    confidence: low
+summary: "The redraw matches the scan closely. The axis, the slanting line AR, the parallels 5 6 and 7 8 (with the same small gap at 6), the four arcs, the four crossings marked 1 on the dotted oval, the dot at G, and every label are in place within a line's width. The only findings are a loose annotation for R and a tick in the scan that is probably a stray mark."

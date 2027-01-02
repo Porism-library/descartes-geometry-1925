@@ -1,0 +1,15 @@
+figure: ch2-figure-4
+findings:
+  - kind: place
+    severity: minor
+    where: "the parabola where it crosses the ordinate OI, near x = 145-146"
+    scan_shows: "the curve crosses OI at about y = 65-66 (zoom 135 55 20 20), passing (139, 70) just before"
+    redraw_shows: "the spline crosses OI at about y = 62 (between (144.5,63.5) and (152.5,53.8)), some 3-4 units lower, so the arc from B to D drops a little faster than printed; topology unchanged"
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "lower branch of the parabola, near y = 16"
+    scan_shows: "the lower branch passes about (141, 16) and (153.7, 27.5)"
+    redraw_shows: "it passes (143.8, 16.2) and (154.4, 30), about 2-3 units to the right, and the tail runs a little past the scan's end at the bottom edge (blue in overlay near x = 118-122, y = 0)"
+    confidence: medium
+summary: "Faithful: all lines, the parabola, the six labels, the crossing at B, O on the line above I, and the meeting at E match the scan, and the annotations are correct. The only differences are small shifts of the parabola near OI and on its lower branch."

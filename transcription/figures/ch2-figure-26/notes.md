@@ -1,0 +1,28 @@
+# ch2-figure-26 (fourth oval): notes
+
+- **The overlay can't be used.** The scan's paper is mid-grey, darker than the ink cutoff. So `./fig sample` reads every column as one solid run, and the overlay in `compare.png` is red all over (about 12% match, a number that means nothing here). Only `./fig` could be run, so I couldn't set the figure up again with a lower `--ink`. Instead I measured every position from `./fig zoom` images at 3 to 8 pixels per unit and from `grid.png`, and compared `redraw.png` with the scan by eye. A reviewer who can re-init with `--ink 160` or so would get a real overlay.
+- **Axis:** y = 366, from x = 16 to 958. Along it:
+  - Z = 94, where the oval crosses
+  - H = 184, a dot
+  - F = 470
+  - A = 534, where the line crosses
+  - 5 = 620
+  - 7 = 786
+- **Circles.** The centres are H and F, as the text says. The radii are fitted to several points on each arc:
+  - about F: 151 (through 5 and 6) and 316 (through 7 and 8)
+  - about H: 139, and a large arc of 284
+  - Each is drawn as an arc, with its measured gap on the left. As drawn, the large arc about H passes through F.
+- **The points 4 have no dots.** They are where the circles cross: upper and lower left at (186, 366±139), upper and lower right at (428, 366±145). These agree with the scan to within about 3 units.
+- **The line through A** is a polyline (70,30) → A → (964,687). The scan's two halves differ in slope by about 0.02, so it is not quite straight.
+- **Short segment** from (704,482) down to 7: it stops short of the line through A, as printed.
+- **Dotted oval:** a spline traced from measured dots, through Z, the four points 4 and A.
+- **Left out:**
+  - an ink blob where the line through A crosses the large arc about H, near (465,319)
+  - a stray slash left of H, near (152,346)
+  - a blot, a tick and a small curl at the lower-left end of the line through A
+  - I took these to be blemishes or printer's marks, not parts of the drawing.
+- **Labels:**
+  - The A is printed with no crossbar, like a Λ. The text calls it A, so it is set as upright A.
+  - Z, H, F and R are set upright. The digits 4, 5, 6, 7 and 8 are clear.
+  - R has no point of its own. It is lettered above the line beyond 8, and the diagram does the same.
+  - The scan's labels are larger than the redraw's type.

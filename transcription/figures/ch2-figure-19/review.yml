@@ -1,0 +1,15 @@
+figure: ch2-figure-19
+findings:
+  - kind: place
+    severity: minor
+    where: "the left shoulder of the half ellipse, x = 50 to 220"
+    scan_shows: "A full, evenly rounded shoulder: the arc passes about (47,121), (70,145), (101,170), (141,190), (187,206), (250,220), rising smoothly to its top near x = 290."
+    redraw_shows: "The spline's control points lie on the scan's arc, but between them the drawn curve looks a few units low and flatter (roughly 5 to 12 units under the scan around x = 50 to 200), with a straighter run into a flatter top. Read by eye from redraw.png against the grid, so the size is uncertain; the overlay cannot show it because the scan's grey background counts as ink everywhere."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "the annotation ref=\"C\""
+    scan_shows: "The point C, where the ellipse, C M, C P and the dotted C B meet."
+    redraw_shows: "The annotation refers to ref=\"C\", but no element in diagram.xml has at=\"C\" (C is only a <definition>). The walk shows the stop as [C + lab-C], so the stop is there and it reads correctly. Still, check that the build really attaches ref=\"C\" to something. If it doesn't, add an at=\"C\" point or point the ref at lab-C."
+    confidence: low
+summary: "The redraw is faithful. Every line, the dot on C M, the dotted C B and B A, all seven labels and every meeting point sit within about a line's width of the scan. The only doubts are a possibly flatter left shoulder of the ellipse and an annotation ref (C) that points to a definition rather than a drawn element."

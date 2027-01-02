@@ -1,0 +1,15 @@
+figure: ch1-figure-3
+findings:
+  - kind: place
+    severity: minor
+    where: "the dotted circle, right side, x = 400 to 410, y = 190 to 240"
+    scan_shows: "The circle's rightmost dots sit at about x = 408-410 (left edge about x = 42, top about y = 419, bottom about y = 56), so its centre is near (225, 237) with a radius of about 182-184."
+    redraw_shows: "Centre (221.5, 242), radius 181. The rightmost point is at x = 402.5, about 6-7 units inside the scan's dots at y = 213-235. The top is about 4 units high. P still lands within about 4 units of the scan's crossing at about (391, 166)."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the circle radius r versus N L"
+    scan_shows: "The circle is centred at N and passes through L, so N O = N P = N L, as the text requires."
+    redraw_shows: "r = 181, but N L = 242 - 57 = 185. The circle's lowest point is y = 61, about 4 units above L. It still touches L visually because the stroke is 6 wide. O and P are built with r = 181, so N O = N P = 181, not N L. The annotations ('through L', 'N O equals N L', 'N P equals N L') hold only to within 2%. Setting r = 185 (or the distance N to L) would make them exact."
+    confidence: high
+summary: "All parts of the printed figure are there: triangle N L M, the dotted circle, the line O M, the gap in L M near M, and the labels O, N, P, L, M. They are in the right places with the right topology. The only problems are that the circle is drawn slightly small (radius 181 where N L is 185), so it sits a few units inside the scan's dots on the right, and N O and N P are not exactly equal to N L."

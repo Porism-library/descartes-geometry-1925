@@ -1,0 +1,27 @@
+figure: ch2-figure-21
+findings:
+  - kind: place
+    severity: minor
+    where: "the line from C to G where it meets the bottom line, x = 790 to 830"
+    scan_shows: "The line from C reaches the bottom line at about x = 793, y = 53. From there to x = 830 the two run together as one thicker stroke. G is printed under that merged stretch."
+    redraw_shows: "CG ends at G = (820, 50.3). It stays 3 to 7 units above the bottom line until about x = 815, so the meeting point is about 25 units further right and the merged stretch is shorter. Because the angle is so shallow, this shows only side by side."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the tree under CG: NP and dots-P"
+    scan_shows: "The two dotted lines on the right both come down to P. The second one starts just below and to the right of C, not on CG."
+    redraw_shows: "Both dotted lines sit under 'The line from C down to G'. dots-P has nothing to do with CG, and the opening text ('lines from C to M, P and G. Six parts.') does not mention the two dotted lines, so a listener finds them only by opening CG. They would sit better as their own top-level parts, or grouped with P or CP."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the curve annotation, C to x = 560"
+    scan_shows: "The curve meets the line FC at about (281, 155) and runs on it to C. Past C it runs just above the line, rejoins it by x = 470 to 560, and then leaves it level, below the line, toward (660, 257). So it crosses from above the line to below it."
+    redraw_shows: "The drawing matches the scan. The annotation says only 'running close along the line from F through C, and beyond it turning level'. 'beyond it' is ambiguous, and it never says the curve crosses to the other side of the line near x = 560."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the point Q and the upper pair of lines near C"
+    scan_shows: "Q is printed above the pair of nearly parallel strokes just right of C. The transcription's description calls one of them 'the short line through C and Q'."
+    redraw_shows: "The annotation names no line CQ. It places Q only as 'printed above the line just to the right of C' and treats the pair as the line FC plus the curve. This reading fits the ink, but it differs from the description in job.yml. Check which reading the book's text intends; the scan alone does not settle it."
+    confidence: low
+summary: "The lines, dotted lines, curve, gaps in the bottom line at A and P, and all nine labels match the scan within a line's width, including where the curve meets and leaves the line FC. The only differences are that CG meets the bottom line about 25 units too far right, and some small points about how the annotations group and describe the parts."

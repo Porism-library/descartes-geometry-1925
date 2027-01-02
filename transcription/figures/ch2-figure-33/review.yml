@@ -1,0 +1,15 @@
+figure: ch2-figure-33
+findings:
+  - kind: place
+    severity: minor
+    where: "the finely dotted line from P toward C, its lower end, near x = 385-398, y = 80-96"
+    scan_shows: "The finely dotted line runs from (354,170) down only to about (385,96); its lowest dot stops roughly 15 units above the base line and about 10 units left of P, leaving a clear gap before P. The thicker dotted line P-N starts on its own at about (399,79)."
+    redraw_shows: "dot-PC runs all the way down to (398,80), right next to the foot of dot-PN at P, so the two dotted lines look as though they meet at P."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotations for pt-P, P-lines and dot-PC"
+    scan_shows: "The fine dotted line points toward P but stops short of it (see the finding above). Only the solid C-P line and the dotted P-N line actually reach P."
+    redraw_shows: "'P, where the line from C and the two dotted lines meet the horizontal line', 'Three lines meeting at P', and dot-PC 'rising from P'. This is true of the redraw as it is drawn, but the scan does not show the fine dotted line touching P. If the redraw's dot-PC is shortened to match the scan, these should say it points toward P and stops short of it."
+    confidence: low
+summary: "The redraw matches the scan closely: every line, the curve (above F C between C and about x = 530, then crossing it and flattening), the dotted perpendicular C M, C P, C G through N, and all nine labels are in place. The only difference is that the fine dotted line from C toward P is carried down to P, where the scan stops it about 15 units short."

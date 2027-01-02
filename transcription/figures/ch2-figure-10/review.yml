@@ -1,0 +1,9 @@
+figure: ch2-figure-10
+findings:
+  - kind: place
+    severity: minor
+    where: "the dotted line C H, its last stretch from about x = 1000 to H (x = 1088)"
+    scan_shows: "The dots run nearly straight at a slope of about 0.33: about (1016, 420), (1057, 434), (1077, 441). The last dot is at about (1086, 443), roughly 9 units below the stroke of G H, so the dotted line stops just short of the solid line."
+    redraw_shows: "The spline steepens after (1000, 413.8), to a slope of about 0.45, and runs to H = (1087.8, 453.6) on G H. Near x = 1060-1080 it sits 6-8 units above the scan's dots and ends touching G H. That H lies on G H is what the text means, so this is a difference of position only, seen side by side."
+    confidence: medium
+summary: "The redraw is faithful. All 16 labels, the four solid given lines, the four dotted lines from C, the dotted I K, I L and I B, and the dotted oval through C, I and A are in place, with the same ends, crossings and incidences as the scan (R, S and T on C B, L and K on C B, the oval crossing G H above and just right of G). The only difference is that the last stretch of C H rises slightly too steeply into H."

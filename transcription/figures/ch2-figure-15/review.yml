@@ -1,0 +1,21 @@
+figure: ch2-figure-15
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of line-FG (the line GA), and F at x = 16, y = 55"
+    scan_shows: "The bottom line GA starts at about x = 37. F is the left end of the rising line from F, just left of and barely below where GA starts. It sits on GA's extension but not on the drawn line."
+    redraw_shows: "Drawn correctly: the rising line starts at F (16.5, 55) and GA starts at (37.5, 58). But the line-FG annotation says GA 'from left to right carries F, A, M, P and G, as drawn'. That contradicts the line-F annotation, which puts F 'just beyond the left end of the line GA'. A listener gets two different accounts of where F is. Possibly must-fix, because one of the two statements is wrong for the drawing. I rate it minor because F lies within a line's width of GA's extension."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotations of line-F and the curve, x = 265 to 540"
+    scan_shows: "The curve from A reaches the line from F at about x = 265 and runs along it up to C. Past C it rises just above the line, with Q above both. Near x = 500 to 540 it crosses back below the line and flattens out, ending at about (632, 257). The straight line ends higher, at about (632, 296)."
+    redraw_shows: "The geometry matches: the curve is above the line from C to about x = 535, then crosses below it. The annotations only say the line 'meets the curve at C and runs on close beside it'. They leave out that the curve runs along the line below C and crosses it near x = 535, and they do not say which of the two upper-right ends is the curve. The text does not rely on either incidence."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the curve between C and the crossing, x = 380 to 470"
+    scan_shows: "The curve runs very close above the straight line: about 7 to 8 units apart at x = 420 to 430, and merging into one thick stroke from about x = 465."
+    redraw_shows: "The gap is a little wider: about 11 units at x = 420 to 430 and still about 8 units at x = 470. The two strokes stay separate until the crossing near x = 535, so the narrow merged stretch of the scan looks like two distinct lines."
+    confidence: medium
+summary: "The redraw matches the scan closely. It has every line, dotted line and label in the right place, the same crossings (including where the curve crosses the line from F at the upper right), and N lies on CG. The only issues are an annotation that puts F on the line GA while another annotation puts it beyond GA's end, annotations that leave out where the curve runs along and crosses the line from F, and a slightly wide gap between those two lines just before they cross."

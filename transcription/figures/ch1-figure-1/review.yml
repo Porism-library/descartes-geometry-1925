@@ -1,0 +1,3 @@
+figure: ch1-figure-1
+findings: []
+summary: "I checked the redraw part by part against the crop. All four lines and five labels are where the scan has them, and the ends match: DE stops about 3 units above the horizontal line, AC's foot touches it, AC's top stops just short of the slanting line at C, DE meets that line at E, and both lines end at B. The annotations agree with the text (BD times BC gives BE; BE divided by BD gives BC; DE is parallel to CA). The two specks, one near the top end of the slanting line and one right of A, and the swelling at that top end are printing noise, so the redraw correctly leaves them out."

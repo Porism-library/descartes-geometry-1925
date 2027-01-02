@@ -1,0 +1,15 @@
+figure: ch2-figure-11
+findings:
+  - kind: place
+    severity: minor
+    where: "the dotted line FC, between x = 150 and x = 350"
+    scan_shows: "The dotted line leaves F at about (93, 358) and rises quickly to y = 352.5 by x = 250. From there it runs almost level to C, so it bends slightly near F."
+    redraw_shows: "A straight line from F (90, 360.6) to C. At x = 250 it is at y = 357.5, about 5 units below the scan's dots. It matches the scan again beyond x = 500."
+    confidence: medium
+  - kind: missing
+    severity: minor
+    where: "below the line IK, between I and K, near (681, 437)"
+    scan_shows: "One isolated dot sits below the dotted line IK, between the labels I and K. It belongs to no line and is probably a printing speck."
+    redraw_shows: "Nothing there."
+    confidence: low
+summary: "Every line, the hyperbola, all 17 labels and every crossing and incidence match the scan: S and R on TC, L and K on BC, I where IK, BI and IM meet, O where MOP meets the hyperbola, H where CH, the hyperbola and TG meet. The annotations are correct. The only differences are a slight bend in FC near F and a stray speck, both minor."

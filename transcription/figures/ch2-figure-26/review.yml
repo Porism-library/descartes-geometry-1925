@@ -1,0 +1,15 @@
+figure: ch2-figure-26
+findings:
+  - kind: place
+    severity: minor
+    where: "the short line from 7 toward 8, at 7 (x = 786, y = 366)"
+    scan_shows: "The short line thickens just above the axis at 7, and a thin stroke in line with it runs on below the axis for about 12 units, to about (797, 350), just left of the numeral 7. This may be the line running past 7, or it may be part of the printed 7 or a smudge."
+    redraw_shows: "The line stops exactly at 7 on the axis and keeps one width, with no thickening and nothing below the axis."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation tree, seg-7-8"
+    scan_shows: "The short line runs from 7 on the axis toward 8 and does not reach the line through A."
+    redraw_shows: "The node seg-7-8 sits among the children of the line through A, beside 6, 8 and R, though the line does not lie on it and does not touch it. It is already described under 7 on the axis. Putting it under the axis group, or making it a part of its own, would match the figure better."
+    confidence: medium
+summary: "The redraw is faithful. I zoomed in on every point marked 4, on F and A, on 7, on the oval's right side and on all the labels. Each curve's place, the ends of each arc, the crossings and the label placements match the scan to within about a line's width. The only differences are a doubtful short stroke continuing the line past 7, and one annotation node that I would have grouped differently."

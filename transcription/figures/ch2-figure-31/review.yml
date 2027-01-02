@@ -1,0 +1,15 @@
+figure: ch2-figure-31
+findings:
+  - kind: place
+    severity: minor
+    where: "the second ray where it meets the curve C A C, near (418, 199)"
+    scan_shows: "The ray from G stops on C A C at about (418, 198); the continuing ray toward F starts a little to the right, at about (426, 200), with a small break between the two, so it begins just inside the lens rather than exactly on the curve."
+    redraw_shows: "Both segments meet exactly at P on C A C, with no break."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "the lens group and the chord C M C"
+    scan_shows: "The chord C M C is a single nearly straight stroke from the upper C to the lower C."
+    redraw_shows: "The lens annotation calls it 'the straight chord C M C', but the CMC annotation calls it 'nearly straight'. The two descriptions disagree slightly. Neither is wrong about the figure."
+    confidence: medium
+summary: "The redraw matches the scan closely: every line, curve, dotted line and label is present and in place, with the same crossings (the second ray crosses C H before F; the dotted line runs from the chord and stops short of H). The only findings are a tiny break at the point of refraction and a wording mismatch in the annotations."

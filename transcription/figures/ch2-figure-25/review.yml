@@ -1,0 +1,9 @@
+figure: ch2-figure-25
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations T3 and T4 (left points 3, near (397,636) and (396,292)) and circle-HS8"
+    scan_shows: "The text says the left points 3 are where the circle about H with radius S8 cuts the circle through 7. In the printed figure the S8 arc stops just short of them, at about (447,681) and (448,239), and only the circle through 7 reaches the left 3s."
+    redraw_shows: "The drawing matches the scan. The annotations for T3 and T4 say only 'where the circle through 7 ends on the oval', and the S8 circle's entry says it stops short. So a listener at T3 or T4 is never told that, by the text, these are the S8 circle's crossings with the circle through 7. Suggest adding that to T3 and T4 (for example: 'by the construction, where the circle about H of radius S 8 meets the circle through 7; as drawn the S 8 arc stops just short')."
+    confidence: medium
+summary: "The redraw matches the scan closely in every part I checked: the axis and slanting line with their ends, the two circles about F and the two about H with their arc ends, the lines 6–5 and 8–7 (6–5 stops short of 5 as printed), the dotted oval through A, Y and the four 3s, all labels, and the heavier strokes. The only finding is a minor one: the annotations for the left points 3 could say which crossing the text means there."

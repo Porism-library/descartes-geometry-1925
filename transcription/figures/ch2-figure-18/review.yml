@@ -1,0 +1,21 @@
+figure: ch2-figure-18
+findings:
+  - kind: place
+    severity: minor
+    where: "the curve CE between E and A, from about y = 125 down to y = 70 (x about 538 to 558)"
+    scan_shows: "Below E the curve falls to A in one smooth arc that bows slightly outward: about x = 550.5 at y = 100 and x = 557.5 at y = 80, with no bend at E or just below it."
+    redraw_shows: "The spline bends visibly at about (539, 121) and then runs almost straight. It sits about 3 units to the left of the scan's line around y = 80 to 100, so there is a small wiggle just below E that the scan does not have."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the curve CE between C and E, at about (400, 284)"
+    scan_shows: "The curve bends smoothly and evenly from C down to E. At x = 370 it lies at y ≈ 305.6."
+    redraw_shows: "The curve has a faint corner at the control point (400, 283.8). Between C and that point it runs a little straighter and higher, at y ≈ 302 at x = 370. The points match the scan, but the bend is uneven."
+    confidence: medium
+  - kind: topology
+    severity: minor
+    where: "lower end of the circle, at x ≈ 542 on the horizontal line"
+    scan_shows: "The arc stops on the top of the horizontal line, at about y = 49, and does not go through it."
+    redraw_shows: "The arc's range starts at 0°, so it ends at y = 44.5. That is below the line, which is at y ≈ 47 there, so a short stub pokes through under the base."
+    confidence: medium
+summary: "The redraw is faithful in its parts, labels, places, line styles, incidences and annotations: C and E are where circle and curve cross, the circle is centred on P, the ordinates are dotted and PE is dotted. The only differences are small shape irregularities in the curve CE, one just below E and one near (400, 284), and a tiny overshoot where the circle meets the horizontal line."

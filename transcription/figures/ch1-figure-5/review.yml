@@ -1,0 +1,9 @@
+figure: ch1-figure-5
+findings:
+  - kind: annotation
+    severity: minor
+    where: "line-GH node and H-pt, near (1075, 420)"
+    scan_shows: "The text names GH as a given line and CH as the line drawn from C to it (angle CHG); H stands for the foot of CH on GH, though the printed dotted line stops about 14 units short of GH."
+    redraw_shows: "H appears only under line-CH ('ends at H, just short of GH as printed'). The line-GH node lists T and G but not H, so a listener walking GH does not find H there. The statement is accurate; this is a grouping choice."
+    confidence: medium
+summary: "I checked every line end, crossing, the break in AD, the jog in CD and the dotted line ends at F, D and H against zooms of the scan. All agree within about a line's width, and the labels, dash styles and stroke weights match. The only finding is a minor annotation grouping: H is not listed under GH."

@@ -1,0 +1,15 @@
+figure: ch2-figure-6
+findings:
+  - kind: missing
+    severity: minor
+    where: "the blob between the curve and the line A B, near (627, 347)"
+    scan_shows: "A solid, upright oval of ink, about 6 units wide and 30 tall, standing alone between the dotted curve below E-C and the vertical line. It has no outline, touches nothing and has no counterpart in the text, so it is almost certainly a smudge or show-through rather than part of the figure."
+    redraw_shows: "Nothing there."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "the ruler group, the annotation 'from below G up through C and L'"
+    scan_shows: "C, where the side K N meets the dotted curve, is about 8 units above the thin upper line of the ruler. The ruler runs just below C, not through it. The redraw places C the same way, at (567, 409), with the thin line at y about 401."
+    redraw_shows: "The ruler's annotation says it passes 'through C'. The curve's annotation says the curve comes down through C and then 'crosses the ruler', which implies C is off the ruler. The two statements slightly disagree. 'Just below C' would match both the drawing and the curve's annotation."
+    confidence: medium
+summary: "The redraw is faithful. Every line, the ruler's two strokes with the gap and wave at A B, the heavy K L and L B strokes, the dotted N L with its curl, the dotted edge up to L, C B, the pin at G, the dotted curve and all eight labels match the scan in place, shape and crossings, within a line's width. There are only two doubtful minor points: an omitted ink blob that is probably a blemish, and the ruler's annotation wording 'through C'."

@@ -1,0 +1,21 @@
+figure: ch2-figure-12
+findings:
+  - kind: style
+    severity: minor
+    where: "right end of the horizontal line AB, x = 1125 to 1142, y = 527"
+    scan_shows: "The line swells into a dark, pointed blob at its right end (about 1130-1142), which reads almost like a small arrowhead or a spear tip; it is most likely the engraver's swelling, not a real arrow."
+    redraw_shows: "A plain square end, with thickness 4 all along the segment to the right of G."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "dotted line CF, gaps near x = 259-284 and x = 347-366, y = 355.5; dotted CT, gap near (583,754)-(592,735)"
+    scan_shows: "The dotted lines break for a few dot spacings at these places (probably irregular printing)."
+    redraw_shows: "The dotted lines run evenly with no gaps."
+    confidence: low
+  - kind: missing
+    severity: minor
+    where: "isolated speck near (737, 888), above and to the right of T"
+    scan_shows: "A single tiny dot, smaller than the dots of the dotted lines and not on any line. It is almost certainly dirt on the page."
+    redraw_shows: "Nothing there (which is probably right)."
+    confidence: low
+summary: "The redraw matches the scan closely: every line, the circle, the ticks on AD and CF, the break in AB beside G, every end point and incidence (R, S and T on CB; the circle crossing CB below S, crossing TG and just to the right of G), and all sixteen labels are where the scan puts them, and the annotations are correct and complete. The only differences are small style points: the swollen right tip of AB, gaps in the printed dotted lines, and a speck of dirt."

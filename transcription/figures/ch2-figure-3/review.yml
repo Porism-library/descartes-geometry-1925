@@ -1,0 +1,9 @@
+figure: ch2-figure-3
+findings:
+  - kind: style
+    severity: minor
+    where: "the short detached stroke left of D, x = 22 to 31, y = 85 to 91"
+    scan_shows: "a short mark that bows slightly upward, like a small arc, thicker at the right end"
+    redraw_shows: "a straight segment from (22,90.2) to (30,85.2)"
+    confidence: low
+summary: "Faithful. The axis, the ordinates CD and AE, the tangent from upper left through D and E to P, the curve through D and A running below the axis, the detached stroke, and all five labels match the scan in place, in where they end and in what crosses what; the annotations are correct. The only difference is that the detached stroke is drawn straight, where the scan's mark may bow slightly."

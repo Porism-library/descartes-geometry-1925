@@ -1,0 +1,9 @@
+# ch2-figure-10: notes
+
+- **The overlay could not be used.** This crop's grey paper is darker than the ink threshold (210). So `./fig sample` reads every column as one ink run 838 units long, and `compare.png` is red all over (scan ink within 3 units of the redraw: 7%, which says nothing). To fix this, set the folder up again with a lower `--ink` (say 160). I could not: that needs `python3 fig.py init`, which this session cannot run. Every position was therefore read by eye from `./fig zoom` images (zoom/centre, left, lower, right, top, bottom). Expect errors of about 1 to 3 units, not a line's width.
+- I started from the ch2-figure-9 redraw, the same figure printed on p. 327, which has the same 1220 x 910 size. This crop is a different printing, and its points sit 2 to 5 units away from that one's, so I measured every point again and kept only the structure and the annotations.
+- Measured: C (791,352.5), A (623,522), B (702.6,520.6), E (379.6,525.5), G (987.1,517.3), D (379,152), F (83,359.6), R (664.8,588.6), S (628.8,656), T (558.8,787.5), I (646,455.6), K (737,453.5), L (716,492.8). H is put on the line GH where the dotted CH ends (1087.8,453.6).
+- The line AB sags slightly left of E, so it is drawn as a polygon through E, A, B and G. The dotted CB is not quite straight: above T it bends a little to the left. It is drawn as a polygon C–T–top end. CH is slightly curved, drawn as a spline.
+- The dotted oval is traced from dots in the zooms. It passes through I as drawn, and just to the right of G, not through it.
+- Labels: all upright capitals A–T as the text reads them. None is worn or in doubt.
+- The text does not fix any positions beyond which point lies on which line. The annotations give N as the vertex only "when the section is a parabola", and M as the centre of a circle, ellipse or hyperbola, as the text says.

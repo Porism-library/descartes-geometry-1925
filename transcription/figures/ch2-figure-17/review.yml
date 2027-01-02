@@ -1,0 +1,9 @@
+figure: ch2-figure-17
+findings:
+  - kind: label
+    severity: minor
+    where: "labels P, G, M, A along the bottom line, y = 0 to 20"
+    scan_shows: "The crop is cut at the bottom line itself (y = 1). None of P, G, M, A is in the crop, so the printed letters must sit on the far side of the cut, below the line (as the text and the book's other figures suggest)."
+    redraw_shows: "P, G, M and A are set above the bottom line, inside the figure, next to the line ends (P just left of the end of C P, M just left of the dotted C M, A just left of the vertical). The letters and their order are right, but they may be on the opposite side of the line from the print. The crop cannot settle it; check the full page scan if it is available."
+    confidence: low
+summary: "Every line, curve, dotted line and the two short strokes at C match the scan in place, shape, ending and crossing, and the annotations are correct and complete against the text. The only doubt is the side of the bottom line the labels P, G, M, A are on, since the crop cuts them off."

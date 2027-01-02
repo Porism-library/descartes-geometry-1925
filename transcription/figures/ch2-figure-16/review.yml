@@ -1,0 +1,15 @@
+figure: ch2-figure-16
+findings:
+  - kind: place
+    severity: minor
+    where: "the curve near G, between about (20,75) and (40,110), and near A, about (565,75)"
+    scan_shows: "The curve leaves G nearly upright and bends round in one smooth arc; near A it comes down smoothly into the foot of the dotted vertical."
+    redraw_shows: "The spline goes through the same points, but you can see a slight knee where the near-vertical start at G turns into the long arc (around x = 25, y = 85), and another, smaller one near (569,72) above A. Placement is within a line's width. Only a side-by-side look shows the difference."
+    confidence: low
+  - kind: missing
+    severity: minor
+    where: "just above GA near x = 205, y = 52"
+    scan_shows: "A tiny short horizontal mark sits just above the line GA. It is probably a printing speck, not part of the figure."
+    redraw_shows: "No mark there. This is probably right, but it is noted in case the mark is meant."
+    confidence: low
+summary: "The redraw is faithful. Every line, the dotted CB and BA, the labels G, P, M, A, C, B, E, CP stopping just short of GA, and the annotations (CM = x, PA = v, CP = s, MA the segment of the diameter) all match the scan and the text. The two findings are cosmetic and low-confidence. The overlay image was not usable, because the scan's grey background shows as red all over, so positions were checked against the grid and zooms instead."

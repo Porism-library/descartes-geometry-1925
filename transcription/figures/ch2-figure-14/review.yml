@@ -1,0 +1,15 @@
+figure: ch2-figure-14
+findings:
+  - kind: place
+    severity: minor
+    where: "upper end of the ruler G L, near N (x 666-686, y 886-898)"
+    scan_shows: "The solid ruler stops at about (666, 886), some 20 units short of N. Only a faint fleck continues toward the dot at N, where the parabola meets the curve N I o."
+    redraw_shows: "The ruler runs solid all the way to N = (686, 898.4)."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation of pt-N"
+    scan_shows: "The curve N I o continues above N up to the top right of the figure (about x 727, y 1160)."
+    redraw_shows: "The pt-N annotation says 'the curve N I o starts from it', but the curve-NIo annotation (and the drawing) has the curve coming from the top right through N. Something like 'the curve N I o passes through it' would agree with both."
+    confidence: high
+summary: "The redraw matches the scan closely: all four parallels, G A, the ruler with its dotted prolongation, the dotted parabola through C and N, the curves C E G and c E G c crossing at G and E, the opposite curves crossing at I, and all the labels, each on the correct side. The only differences are the ruler running fully into N and one annotation wording that contradicts another."

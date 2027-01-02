@@ -1,0 +1,9 @@
+figure: ch2-figure-22
+findings:
+  - kind: place
+    severity: minor
+    where: "point F and the top of the dotted F G, near x = 222, y = 298-307"
+    scan_shows: "F sits almost on the ruler: the solid C E meets the ruler at about (233, 291), and the top of the dotted F G is one dot/blob at about (222, 298) touching the left side of C E, only about 7 units above the ruler. Below that, the dots begin under the ruler."
+    redraw_shows: "F = (223, 307.1) is on C E but about 9 units higher, so the dotted F G runs through several dots above the ruler before crossing it. A reader still reads it the same way (F on C A just above the ruler, F G falling to G)."
+    confidence: medium
+summary: "The redraw is faithful: every line, its dash style, where it ends, every crossing and all eight labels (C, D, B, H, F, E, G, A) match the scan. The annotations are correct and cover what the text uses. The only difference is that F and the top of F G sit a few units higher than in the print. Two stray ink specks in the scan, at about (332, 553) and (620, 447), are rightly left out."

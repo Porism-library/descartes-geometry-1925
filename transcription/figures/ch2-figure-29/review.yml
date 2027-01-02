@@ -1,0 +1,15 @@
+figure: ch2-figure-29
+findings:
+  - kind: style
+    severity: minor
+    where: "upper of the two lines beyond C (F C continued), x = 384 to 401, y about 196 to 203"
+    scan_shows: "The upper line from C is broken just past C: solid to about x = 384, then a gap holding one isolated dot near (389, 198), then the line resumes at about x = 401. The lower line (C O) also has a short gap near x = 468. Most likely faults in the printing, not deliberate dashes."
+    redraw_shows: "Both lines solid without a break."
+    confidence: low
+  - kind: style
+    severity: minor
+    where: "line C G, x = 477 to 484, y about 155"
+    scan_shows: "A short gap in C G just right of where P N meets it (past N), probably a printing fault."
+    redraw_shows: "C G solid all the way to G."
+    confidence: low
+summary: "Every line, dotted perpendicular, label and incidence in the scan appears in the redraw in the right place: C M, C P, P Q stopping short of F C, P N meeting C G at N, the two rays past C that merge and split, and the hook on the axis. The annotations match the text. The only differences are small breaks in the printed strokes, which are probably faults in the printing."
